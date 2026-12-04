@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#101821"><link rel="icon" href="data:,"><title>加密阅读</title><style>*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:#101821;color:#edf3f5;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}main{width:min(100%,430px);border:1px solid #364953;border-radius:14px;background:#18242f;padding:clamp(20px,5vw,34px)}h1{font-size:28px;margin:0 0 6px}p{color:#b9c9d1;margin:0 0 20px}label{display:block;font-weight:650;margin-bottom:6px}input,button{width:100%;min-height:47px;font:inherit;padding:9px 12px;border-radius:7px}input{border:1px solid #667e87;background:#111b23;color:#f2f7f8}button{margin:14px 0 8px;background:#a0e6d3;color:#102922;border:0;font-weight:700;cursor:pointer}button:disabled{opacity:.65;cursor:wait}input:focus-visible,button:focus-visible{outline:3px solid #eace88;outline-offset:3px}#status{min-height:1.6em;font-size:15px;margin:4px 0 0;color:#becec9}#status.error{color:#ffbe9e}</style></head><body><main><h1>加密阅读</h1><p>输入口令，在这台设备上打开内容。</p><form id="reader-form" autocomplete="off"><label for="passphrase">阅读口令</label><input id="passphrase" type="password" autocomplete="off" spellcheck="false" autocapitalize="characters" autocorrect="off" maxlength="90" aria-describedby="status"><button id="unlock" type="submit" disabled>解锁阅读</button></form><p id="status" role="status" aria-live="polite"></p><noscript>本页需要启用 JavaScript 才能在设备上解密。</noscript></main><script>(function installReader() {
+  const form = document.getElementById('reader-form');
+  const code = document.getElementById('passphrase');
+  const submit = document.getElementById('unlock');
+  const status = document.getElementById('status');
+  let running = false;
+  let sealed = null;
+
+  function message(text, error) {
+    status.textContent = text;
+    status.classList.toggle('error', error);
+  }
+
+  if (!window.isSecureContext || !window.crypto || !window.crypto.subtle) {
+    message('此浏览器无法在本地解密。请使用系统浏览器，通过 HTTPS 打开本页。', true);
+    return;
+  }
+  submit.disabled = false;
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (running) return;
+    const password = code.value.normalize('NFKC').toUpperCase()
+      .replace(/[\s\-\u2010-\u2015]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
+    if (!/^[0-9A-HJKMNP-TV-Z]{25}$/.test(password)) {
+      message('请输入五组口令，每组五个字符。可以直接粘贴。', true);
+      code.focus();
+      return;
+    }
+
+    running = true;
+    submit.disabled = true;
+    form.setAttribute('aria-busy', 'true');
+    try {
+      if (!sealed) {
+        message('正在读取加密文件…', false);
+        const response = await fetch('./payload.bin', {
+          credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error'
+        });
+        if (!response.ok) throw Error('load');
+        const bytes = new Uint8Array(await response.arrayBuffer());
+        if (bytes.length < 53 || new TextDecoder().decode(bytes.subarray(0, 8)) !== 'PVRDR001') {
+          throw Error('load');
+        }
+        sealed = bytes;
+      }
+      message('正在此设备上解锁…', false);
+      const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password),
+        'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({
+        name: 'PBKDF2', salt: sealed.subarray(8, 24), iterations: 600000, hash: 'SHA-256'
+      }, material, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      let clear;
+      try {
+        clear = await crypto.subtle.decrypt({
+          name: 'AES-GCM', iv: sealed.subarray(24, 36), additionalData: sealed.subarray(0, 36), tagLength: 128
+        }, key, sealed.subarray(36));
+      } catch {
+        message('解锁失败。请核对口令后重试；若口令无误，请刷新后再试。', true);
+        code.focus();
+        code.select();
+        return;
+      }
+      const html = new TextDecoder('utf-8', {fatal: true}).decode(clear);
+      new Uint8Array(clear).fill(0);
+      code.value = '';
+      document.open();
+      document.write(html);
+      document.close();
+    } catch {
+      message('暂时无法打开加密文件。请检查网络连接，稍后重试。', true);
+    } finally {
+      running = false;
+      submit.disabled = false;
+      form.removeAttribute('aria-busy');
+    }
+  });
+})();</script></body></html>
