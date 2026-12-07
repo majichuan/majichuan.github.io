@@ -428,12 +428,15 @@ dialog.querySelector('[data-close]').onclick=()=>dialog.close();dialog.onclose=(
 </section>
 
 <section class="module" id="rivals">
-<p class="topic">竞品与商家选择</p><h2>一笔抖店订单，三家工具分别把学员送到哪里？</h2>
-<p class="intro">招聘方在优先条件里点名<strong>小鹅通、千聊</strong>。这能确定面试的比较对象。两家都有购后交付能力，真正值得问的是：商家已经把招生、上课和续班放在哪里？更换其中哪一步能省下钱，又会牵动哪些既有流程？</p>
-<table class="decision-table"><caption>同一笔订单，从客户最想解决的问题开始选</caption><thead><tr><th scope="col">机构眼下的难题</th><th scope="col">优先演示</th><th scope="col">让客户当场验什么</th></tr></thead><tbody>
-<tr><th scope="row">已经在 ClassIn 上课，逐单拉班很费时</th><td data-label="优先演示">ClassIn 小店的商品与班级绑定</td><td data-label="当场验证">一笔正常单、一笔账号不匹配的订单。先看能否进对班，再算教务少处理了几分钟。</td></tr>
-<tr><th scope="row">抖店已卖出，运营经常找不到哪位家长还没领课</th><td data-label="优先演示">小鹅通的发送、点击与兑换记录</td><td data-label="当场验证">能否找出一笔未兑换订单，让家长补领，并保留后续企微、会员或训练营服务。</td></tr>
-<tr><th scope="row">老师靠内容和作业点评续班，已在千聊经营学员</th><td data-label="优先演示">千聊的领课、作业与会员路径</td><td data-label="当场验证">用一名老学员演示如何继续学习和交作业，再估算搬迁原有课程、权益的成本。</td></tr></tbody></table>
+<div id="competitor-comparison" aria-labelledby="shop-rival-title"><p class="topic">竞品与商家选择</p><h2 id="shop-rival-title">同样能卖课，机构为什么选 ClassIn 小店？</h2>
+<p class="intro"><strong>小店最有说服力的场景，是机构已经在 ClassIn 上直播，却还要从订单里导出名单、再把学员拉进班。</strong>商家可以在正在上课的教室或回放中展示下一期商品，把商品规格绑定到原有班级。这个优势取决于商家在哪里教课、是否反复招生。对以录播会员或线下课包为主的商家，采购理由会变。</p>
+<p>小店招聘材料在负责人经历中举例提到小鹅通、千聊。下面用官方操作说明比较相同采购任务，优势与短板是按客户场景作出的判断；哪家最常导致输单，还要看一线记录。</p>
+<table class="decision-table"><caption>小店与两个重点对照对象：分别可能赢在哪里、输在哪里</caption><thead><tr><th scope="col">对手与最大差别</th><th scope="col">ClassIn 小店何时更有优势</th><th scope="col">小店的短板与客户留下的理由</th></tr></thead><tbody>
+<tr><th scope="row"><strong>小鹅通</strong><br>同样承接抖店订单。小鹅通可以跟踪短信、点击和兑换，按规则加企微、分配线索给销售。<br><a href="https://sem.xiaoe-tech.com/moreNews/articleDetail-6398.html">小鹅通抖店操作说明</a></th><td data-label="小店何时占优">机构已经在 ClassIn 开固定班或滚动班时，可把商品直接绑到授课班级；体验课结束时还能在教室内卖下一期。值得验证的收益是少核对一次名单、少手工补一次班。</td><td data-label="小店短板与对方优势">机构若主要想找回未兑换的家长、分配销售跟进，并已在小鹅通经营私域，换店会牵动现有流程。小店自动入班也有前提：商品要绑对班、购课手机号要与学习账号匹配；部分微信入口还需跳转浏览器。</td></tr>
+<tr><th scope="row"><strong>千聊</strong><br>讲师可复用同一套课程内容，在抖音、小红书、视频号等渠道分别配置商品；会员、专栏和训练营可承接后续经营。<br><a href="https://pc.qlchat.com/official/knowledge/doc/2000025955550911">千聊跨渠道建课说明</a> · <a href="https://pc.qlchat.com/official/faq">千聊产品说明</a></th><td data-label="小店何时占优">名师的主要转化时刻若发生在 ClassIn 直播体验课中，现场展示商品、按购买规格送到下一期班级，更贴近原有师生操作。可用同一位学员从听课、下单到下一期到课完整走一遍。</td><td data-label="小店短板与对方优势">录播专栏或会员是主体时，买家未必需要分班；课堂入口带来的价值会缩小。课程内容、学习记录和既有会员权益已在千聊沉淀时，商家会把搬迁工时和老学员能否继续学习算进决策。</td></tr>
+</tbody></table>
+<p class="key"><strong>有赞教育放在哪里？</strong> 若采购单包括线上卖课、多校区排课、签到扣课时，有赞教育值得单独比较。它能按老师、班级或教室排课，并通过签到消课；这时客户关心的是教务和剩余课时能否对上。只需把线上订单送进现有 ClassIn 班级时，优先看上表两家。公开材料尚不足以说明有赞是小店日常的主要竞标对手。 <a href="https://www.youzan.com/intro/edu/function">有赞教育功能</a> · <a href="https://help.youzan.com/displaylist/detail_13_13-1-34865">签到与消课说明</a></p>
+<p class="refs"><a href="https://shop.classin.cn/help/bind-class/">ClassIn 商品绑定班级</a><a href="https://shop.classin.cn/help/student-enrollment/">手机号匹配与进班异常</a><a href="https://shop.classin.cn/help/private-domain-selling/student-parent-operations/">课堂及回放内购买</a></p></div>
 <details class="deep"><summary>展开三家的领课、异常补救与续班路径</summary>
 <p>设想一家机构在抖店分两期卖周末摄影小班的名额。家长付了钱，学生要在周六进到正确的班。这里有三个可以分别核对的结果：家长拿到课程权益、学生进入班级、学生实际到课。</p>
 <div class="tri">
@@ -446,7 +449,7 @@ dialog.querySelector('[data-close]').onclick=()=>dialog.close();dialog.onclose=(
 <p><strong>优先验证已有 ClassIn 教室、持续招生、每期开班仍要人工对名单的机构。</strong>请教务拿上一期的记录，数出每百笔已付订单需要人工拉班的笔数和工时。试用一期后再比同口径，并看机构下一期是否愿意自己配置。若瓶颈在招生量，进班更快也很难单独促成购买。</p>
 <p><strong>对运营顺畅的竞品老客户，先把迁移成本算进去。</strong>千聊披露的涤心书院案例中，老师用视频号示范书法，购课学员进作业群接受点评，之后在学习圈继续练习。要争取这种客户，应先确认历史作业、老师点评和会员权益怎样延续。能省下的教务成本若不足以覆盖迁移，就调整销售优先级。<a href="https://pc.qlchat.com/official/knowledge/doc/2000025955550768">千聊发布的涤心书院案例</a></p>
 <details class="deep"><summary>客户问“哪家便宜”，怎样报出同口径价格？</summary><p>先固定同一招生渠道、交易额和交付范围，再算一年内的软件费、服务费、短信、教学资源、迁移和日常人力。ClassIn 的 <strong>2,000 元/年</strong>买公域虚拟商品交付功能，含 1 万条短信。小鹅通 AI 基础版标价 <strong>6,800 元/年</strong>，属于整套软件的订阅，抖店履约权益需按版本核实。千聊还要区分官方店和自营店：以自然年店铺累计收益不超过 150 万元这一档为例，官方抖店服务费为 5%，讲师自营抖店为 3%；另核订阅、抖音侧费用和达人佣金。报价功能、渠道、计费基数都对齐之后，才能比较谁能给这家机构省钱。</p><p class="refs"><a href="https://shop.classin.cn/help/public-domain-selling/">ClassIn 公域收费</a><a href="https://www.xiaoe-tech.com/server_price">小鹅通定价</a><a href="https://pc.qlchat.com/official/knowledge/doc/2000026176913925">千聊分渠道收费</a></p></details>
-<details class="deep"><summary>为什么还会听到 Teams、有赞教育和课堂街？</summary><p>2020 年创始人谈到 Microsoft Teams 和 Google Classroom，比较的是教学平台。机构要做多校区排课时，有赞教育有相邻方案；讲师要在公域挂课时，课堂街也能进入选型清单。这些是按用途展开的比较，同单竞争频率仍需销售记录验证。</p><p class="refs"><a href="https://www.incecap.com.cn/news/detail/79">创始人谈教学竞争</a><a href="https://help.youzan.com/displaylist/detail_13_13-2-45506">有赞多校区</a><a href="https://admin.ketangjie.com/protocol/register_agreement">课堂街商家协议</a></p></details>
+<details class="deep"><summary>为什么还会听到 Teams 和课堂街？</summary><p>2020 年创始人谈到 Microsoft Teams 和 Google Classroom，比较的是教学平台。讲师要在公域挂课时，课堂街也能进入选型清单。这些是按用途展开的比较，同单竞争频率仍需销售记录验证。</p><p class="refs"><a href="https://www.incecap.com.cn/news/detail/79">创始人谈教学竞争</a><a href="https://admin.ketangjie.com/protocol/register_agreement">课堂街商家协议</a></p></details>
 <p class="key"><strong>业务面反问</strong>　“最近一次机构在我们和小鹅通或千聊之间做选择，原来在哪里卖课、在哪里上课？最后是因为哪一步更省事而签约，或因为哪一项迁移成本决定留下？”</p>
 </section>
 
