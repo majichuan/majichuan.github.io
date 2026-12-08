@@ -63,6 +63,25 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 }
 .section-links { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin: .65rem 0 1.15rem; }
 .section-links a { font-size: .92rem; font-weight: 600; }
+
+#matrix-detail {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .35rem 1rem;
+  margin: 1rem 0;
+}
+#matrix-detail summary { color: var(--navy); }
+#matrix-detail[open] summary { border-bottom: 1px solid var(--line); }
+#matrix-detail table { line-height: 1.52; }
+@media (min-width: 781px) {
+  #matrix-detail table { table-layout: fixed; }
+  #matrix-detail thead th:first-child { width: 17%; }
+}
+@media (max-width: 780px) {
+  #matrix-detail { padding-inline: .7rem; }
+  #matrix-detail .mobile-stack td + td { margin-top: .3rem; }
+}
 </style></head>
 <body id="top"><header class="top"><div class="topin"><a class="brand" href="#top">ClassIn 小店</a><nav aria-label="现场交流章节"><a href="#company">公司全景</a><a href="#product">操作路径</a><a href="#competition">竞品对照</a><a href="#growth">增长</a><a href="#revenue">商业化</a><a href="#month">首月取舍</a></nav><button type="button" id="full">全屏</button></div></header>
 <div class="hero"><div class="shell">
@@ -149,7 +168,14 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <nav class="section-links" aria-label="增长的四个问题"><a href="#merchant-profile">目标商家</a><a href="#channel-plan">渠道顺序</a><a href="#competition">竞品与试用理由</a><a href="#ai-pilot">AI 提效与获客</a></nav>
   <h3 id="merchant-profile">同一位老师，记清三件事</h3>
   <p><strong>客户关系</strong>按这次接触前的状态记录，分为已开小店、只用 ClassIn 教室、首次接触翼鸥。<strong>经营场景</strong>看老师要做什么，例如私域招固定班、老生续班、一对一预约或公域售课。<strong>获客来源</strong>记录首次有效接触来自客户经理、同行、合作方还是老师主动咨询。</p>
-  <p class="note">例如，一位摄影老师一直在抖店卖课，由一位老商家引荐，第一次接触翼鸥。他是「外部新商家」，来源记「小店商家引荐」，抖店记在学员下单渠道。同一商家只计一次，后续协助成交的人另作记录。</p>
+  <p class="note">一位在抖店卖课的摄影老师，由老商家引荐，第一次接触翼鸥。他算一位外部新商家，来源记「同行引荐」，学员下单渠道记「抖店」。</p>
+  <h4 id="merchant-follow-up">同样开店后还没出单，今天先联系谁？</h4>
+  <p>我会问老师四件事：<strong>下次什么时候招生？准备去哪里找学员？谁决定用什么工具收款？上次招生，哪一步最费劲？</strong></p>
+  <div class="pair">
+    <article class="panel"><h4>下周开班，有家长群，商品页已有访问</h4><p>今天就和老师查店铺能否交易。若可交易，请他拿最近一位家长的报名过程走一遍，找到停在选课、下单还是支付的那一步，再跟到首笔有效交易。</p></article>
+    <article class="panel"><h4>暑期才开班，眼下还没开始找学员</h4><p>先记下开始招生的日期，约在发招生通知前联系。届时问清第一批学员从哪里来，再一起准备报名页。</p></article>
+  </div>
+  <p>翼鸥的商家群让我们联系到老师，老师的家长群才是他招生的渠道。已开店的老师该由谁跟进，可以对照<a href="#merchant-matrix">商家分布与跟进表</a>。</p>
   <h3 id="channel-plan">哪些渠道先投，合作推进到哪一步？</h3>
   <div class="table-wrap"><table class="mobile-stack">
     <thead><tr><th scope="col">投入顺序</th><th scope="col">去哪里找谁</th><th scope="col">拿什么结果判断</th></tr></thead>
@@ -201,14 +227,30 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
     </ul>
   </details>
 
-  <h3 id="merchant-value">已开店的老师，什么时候值得一对一谈付费？</h3>
-  <p>我在学而思做体验课增长时，和团队根据家长已有的报课行为排跟进顺序。换到小店，我会在商家群找近期有真实班期、能决定收款方式的老师。第一次发课可以一起操作；已经卖过课的老师，我会和销售一起核订单、报实价，再跟到买后使用和下期复用。</p>
-  <div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">商家现在的情况</th><th scope="col">带什么证据来</th><th scope="col">我会怎样分配人手</th></tr></thead><tbody>
-    <tr><th scope="row">已上架，迟迟没有首单</th><td data-label="带什么证据来">核真实开班日、商品是否发给家长，以及当时的店铺交易权限。已有访问就查家长在哪一步退出。</td><td data-label="我会怎样分配人手">还没招生就约好班期再联系；配置有误就陪老师跑一笔。多家同类商家在同一步反复受阻，再让产品团队一起复现、评估改动。</td></tr>
-    <tr><th scope="row">老师认可价值，仍未购买</th><td data-label="带什么证据来">请采购人说明预算时间、原工具到期日、现有权益能否满足需求，以及换工具多了哪些操作。核对销售给出的正式报价。</td><td data-label="我会怎样分配人手">按预算时间跟进，权益组合不合适就试匹配的方案。多家相似商家在同类报价上遇到同一障碍时，小范围测试定价并核实实际成交。</td></tr>
-    <tr><th scope="row">已经付费，下期却很少用</th><td data-label="带什么证据来">谁完成首次配置？老师能否独立操作？上期承诺节省的工时能否核实？检查付费权益的实际使用记录。</td><td data-label="我会怎样分配人手">先陪老师解决一次真实交付，或收窄选客条件。对于成交快、服务重、很少复用的客户，重算继续跟进的成本。</td></tr>
-    <tr><th scope="row">已经付费，下期愿意继续用</th><td data-label="带什么证据来">核对套餐实付、权益采用、下一班期复用和双方收益，取得商家授权后还原案例。</td><td data-label="我会怎样分配人手">让第二名销售带同一套选客条件和演示方案服务另一家同类商家。能独立复现、收益也覆盖投入，再扩大渠道。</td></tr>
-  </tbody></table></div>
+  <div id="merchant-value">
+    <h3 id="merchant-matrix">已开店的老师，第一周先跟进谁？</h3>
+    <p>我在学而思做体验课增长时，会按家长已有的报课行为安排跟进。换到小店，我会先看老师把课卖到了哪一步、买过什么套餐，再和销售对照下期班表，安排三类跟进。</p>
+    <div class="table-wrap"><table id="priority-stores" class="mobile-stack"><thead><tr><th scope="col">优先找谁</th><th scope="col">谁来跟，第一步做什么</th><th scope="col">看什么结果</th></tr></thead><tbody>
+      <tr><th scope="row">跨期动销，尚未买套餐，下期还招生</th><td data-label="谁来跟，第一步做什么">销售和运营请老师拿一张上期订单，看反复费工的地方。核实套餐权益能解决后，用他的订单演示并报实价。</td><td data-label="看什么结果">套餐实付后，老师是否真的用上当初想买的权益。</td></tr>
+      <tr><th scope="row">已开店、尚无首单，近期确定开班</th><td data-label="谁来跟，第一步做什么">运营核查店铺能否交易。还没上架就带老师做出可售商品；已上架就沿家长收到链接、访问、付款逐步排查。</td><td data-label="看什么结果">是否产生首笔有效经营，从开店到首单花了多久。</td></tr>
+      <tr><th scope="row">套餐仍有效，还没出单或没用上所购权益</th><td data-label="谁来跟，第一步做什么">原销售和运营一起回访，先问「当初买它，最想解决哪件事？」再陪老师用这项权益完成一次真实任务。</td><td data-label="看什么结果">约定权益是否用上；下次老师能否独立完成。</td></tr>
+    </tbody></table></div>
+    <p class="note">同时符合后两类的老师，由原销售和运营约一次回访，把首次经营和权益使用放在同一门课里验证。</p>
+  </div>
+
+  <details id="matrix-detail"><summary>展开完整商家分布表｜5 种经营状态 × 3 种套餐状态</summary>
+    <p>盘点日按店铺 ID 逐家归格。行看老师在约定招生周期内的经营，列看老师购买的小店套餐。每格可填实际店数、占比、跟进人和下一步；汇报商家数时，再按机构或老师主体去重。</p>
+    <div class="table-wrap"><table id="store-state-matrix" class="mobile-stack"><thead><tr><th scope="col">店铺经营状态</th><th scope="col">从未购买套餐</th><th scope="col">付费套餐当前有效</th><th scope="col">曾付费，已到期或已退订失效</th></tr></thead><tbody>
+      <tr><th scope="row">从未上架，也无有效经营</th><td data-label="从未购买套餐">问下次招生日期。有班期，就陪老师把一门课做成商品。</td><td data-label="付费套餐当前有效">问清为何购买、谁负责上架，和实际操作人完成首次配置。</td><td data-label="曾付费，已到期或已退订失效">回访上次未启动的原因。出现新班期、有人接手时再约。</td></tr>
+      <tr><th scope="row">曾上架，尚无首笔有效经营</th><td data-label="从未购买套餐">先核能否交易。无人访问查报名入口，有访问未付款就跟一次购买流程。</td><td data-label="付费套餐当前有效">陪老师跑首单，核实购买时约定的权益能否帮上忙。</td><td data-label="曾付费，已到期或已退订失效">复盘上次招生在哪一步中断。老师有新班期且障碍可解决时再跟进。</td></tr>
+      <tr><th scope="row">历史首笔有效经营发生在本期</th><td data-label="从未购买套餐">看首单怎么来、下一单哪里费力。有对应付费权益，再安排演示。</td><td data-label="付费套餐当前有效">核实到账、课程交付和权益使用，请老师自己跑下一单。</td><td data-label="曾付费，已到期或已退订失效">对齐首单、服务到期和外部履约日期，再问下期想沿用什么工具。</td></tr>
+      <tr><th scope="row">本期、以往班期均有动销</th><td data-label="从未购买套餐">核原版本与交易来源。带真实订单算每期能省的工时，验证是否值得报价。</td><td data-label="付费套餐当前有效">核实跨期复用和收益。经老师同意做成案例，交给第二位销售试同类客户。</td><td data-label="曾付费，已到期或已退订失效">核清交易时点和权限，问清停付缘由。用正式报价区分价格、权益或迁移问题。</td></tr>
+      <tr><th scope="row">过去动销过，本期无有效经营</th><td data-label="从未购买套餐">核招生节奏。淡季记下次开班日，到了招生窗口再联系。</td><td data-label="付费套餐当前有效">问清停招、换工具或操作受阻的原因；有新班期就检验权益能否恢复使用。</td><td data-label="曾付费，已到期或已退订失效">结合停付原因、下期计划与历史服务成本决定是否召回。已停业的转为结束跟进。</td></tr>
+    </tbody></table></div>
+    <p><strong>先核四件事。</strong>只统计仍开通且记录可核实的店；潜在线索、已关店和资料待核单列。有效经营看店内实收或外部实付后由小店成功交付，测试单、取消单、零元领课和全额退款单剔除。套餐看老师向翼鸥的实付与服务有效期，佣金、单购服务和赠送体验单列。到期商家出现本期交易时，先核订单来源、成交日和当时权限；历史零元店逐家查原版本。</p>
+    <p>按老师自己的招生节奏安排回访。下一期尚未开始招生的记「待观察」；到了约定日期，再看老师有没有继续用小店。停了一期又回来的老师，可在跨期动销一格另标「回流」。</p>
+  </details>
+  <p><strong>从个案决定下一步。</strong>有意愿却暂未购买，先核决策人、预算和原工具到期日；多家同类老师在正式报价遇到同一障碍，再测试定价。若频繁卡在同一步，交给产品一起复现。成交后持续需要大量代办的商家，重新核算服务成本。</p>
 
   <details><summary>先核能否交易，再判断付费意愿｜体验、套餐与单购服务</summary>
     <ul>
@@ -237,7 +279,12 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <h2 id="month-title">首月安排｜下一批销售时间投给谁？</h2>
   <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>，同时与一个外部教师社群试做一期招生。月底用实际付费、每店服务工时和已到观察期的复用结果，决定下一轮投入。</p>
   <ol class="decision-list">
-    <li><strong>第一周，核清交易条件和采购人。</strong>和客户经理、运营、产品及财务还原一笔实收、一笔交付异常和一次报价。分开核对历史零元店与新认证店，确定有效经营、套餐实付、退款及服务成本的口径。找出下期确实要招生且能决定收款方式的老师。</li>
+    <li id="first-week"><strong>第一周，按商家眼下要解决的事分工。</strong>
+      <p>我会和运营按班期核经营记录、和销售核套餐，再请产品确认历史零元店与新认证店的交易权限。根据<a href="#merchant-matrix">商家分布与跟进表</a>，每家店指定一位牵头人，约好下次回访。</p>
+      <p><b>跨期卖课、还没买套餐、下期继续招生：</b>我和销售一起用上期订单核算付费权益的价值，再正式报价，跟到套餐实付和买后首次使用。</p>
+      <p><b>近期开班、还没首单：</b>运营陪老师走完一次真实报名，查商品有没有发出去、家长在哪一步停下，记录是否完成首次有效经营和所用天数。</p>
+      <p><b>已经付费、还没动销或没用上所购权益：</b>原销售和运营对齐当初的购买目的，一起帮老师完成那件事，回访时看他能否独立再用一次。</p>
+    </li>
     <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部与一个垂直师训社群合办报名页实操，跟到老师发出商品和首笔真实交易。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
     <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
   </ol>
