@@ -319,10 +319,15 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <div class="nextstage" id="ai-pilot">
     <h3>AI 能帮多少老师发出第一门课，又能带来多少新商家？</h3>
     <div class="pair ai-pair">
-      <article><h4>产品提效｜课件到可售商品</h4>
-        <p>邀请近期有招生计划的老师带同类课件，在相同时间内分别手工填商品页、用 AI 起草标题和介绍。两组都由老师确认价格、班期和教学承诺后发布。按参与商家看上架率、真正发给学员的比例，再比较耗时与返工次数。</p>
-        <p>我做过增长分析 Agent 和 Excel 分析 Skill，这里会先用草稿试验验证需求。小店公开接口文档将商品写入列在二期规划，自动发布的可用范围需与产品团队核实。</p>
-        <p class="sources"><a href="https://shop.classin.cn/help/openapi/scopes/" target="_blank" rel="noopener noreferrer">ClassIn 商品权限说明</a></p>
+      <article id="ai-listing-test"><h4>产品提效｜同一位老师用 AI，能省多少上架工夫？</h4>
+        <p>请几位近期要招生的老师，各带两份班型、资料完整度相近的课程材料。每个人都在 ClassIn 小店做两张商品页：一张手工填写，一张用 AI 起草后自己审改。随机分配哪份用 AI，并让一半老师先手工、另一半先用 AI。</p>
+        <p>从拿到材料计到<strong>价格、班期、教学承诺都核实，商品页可发布</strong>。逐人比较两次实际投入的分钟数，把读稿、改错、返工都算上。再跟到真实招生，看老师是否发布、发给学员，下期是否主动再用。</p>
+        <details id="ai-listing-value"><summary>以前建课的耗时怎么用？怎样验证值得付费？</summary>
+          <p><strong>算老师换工具的账。</strong>请他回看上期操作记录，或现场演示原平台的做法，按相同起止点比较。若只能口述，就注明是估计。这个差值反映整个流程换到小店后省了多少；同一位老师在小店内两种做法的差值，才用来估计 AI 起草的贡献。</p>
+          <p><strong>把体验和付费分开核实。</strong>问“哪一步最省心，哪一段反而要多检查？”按每次净省的小时数 × 每期上架次数 × 实际工时单价估算时间价值，结合迁移成本让老师算值不值。有可交付的权益和正式报价时，再跟到实付与复用；若权益随套餐出售，另问 AI 对购买决定起了什么作用。</p>
+          <p><strong>首轮用来决定是否扩大验证。</strong>未完成的任务也记下卡点和已花时间，关键字段出错要单列。可先用我做 Agent 和 Skill 的经验搭草稿原型，由老师确认发布。自动写入和上架的开放范围需与产品团队核实。</p>
+        </details>
+        <p class="sources"><a href="https://shop.classin.cn/help/openapi/scopes/" target="_blank" rel="noopener noreferrer">ClassIn 商品权限说明</a> · <a href="https://www.nngroup.com/articles/between-within-subjects/" target="_blank" rel="noopener noreferrer">同人对照与顺序效应</a></p>
       </article>
       <article><h4>平台获客｜助手入口到首次交易</h4>
         <p>先问老师上周用哪款助手、用了几次、有没有用来准备招生材料。WorkBuddy 有公开的连接器机制；千问办公、豆包作为候选，先看目标老师的实际使用和平台给出的合作条件。</p>
