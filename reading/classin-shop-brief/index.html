@@ -55,7 +55,22 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 .ai-stages h4 { margin: 0 0 .6rem; line-height: 1.45; }
 .ai-stages details { border-top: 1px solid var(--line); border-bottom: 0; }
 .ai-stages summary { font-size: .9rem; }
-#ai-platform-acquisition { border-top: 1px solid var(--line); padding-top: .25rem; }
+.ai-links { display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; margin: 1rem 0 1.5rem; font-weight: 620; }
+#ai-platform-acquisition, #ai-next { margin-top: 2rem; }
+#ai-platform-evidence { margin: .7rem 0; }
+.ai-decisions { margin: .7rem 0; display: grid; grid-template-columns: max-content 1fr; }
+.ai-decisions dt, .ai-decisions dd { padding: .7rem 0; margin: 0; border-top: 1px solid var(--line); }
+.ai-decisions dt { color: var(--navy); font-weight: 650; padding-right: 1.4rem; }
+@media (min-width: 781px) {
+  #ai-touchpoints { table-layout: fixed; }
+  #ai-touchpoints thead th:first-child { width: 17%; }
+  #ai-touchpoints thead th:nth-child(2) { width: 45%; }
+}
+@media (max-width: 560px) {
+  .ai-decisions { display: block; }
+  .ai-decisions dt { padding-bottom: .1rem; }
+  .ai-decisions dd { border: 0; padding-top: .1rem; }
+}
 @media (max-width: 960px) {
   .ai-stages { grid-template-columns: 1fr; }
 }
@@ -104,7 +119,7 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   #matrix-detail .mobile-stack td + td { margin-top: .3rem; }
 }
 </style></head>
-<body id="top"><header class="top"><div class="topin"><a class="brand" href="#top">ClassIn 小店</a><nav aria-label="现场交流章节"><a href="#company">公司全景</a><a href="#product">操作路径</a><a href="#competition">竞品对照</a><a href="#growth">增长</a><a href="#revenue">商业化</a><a href="#month">首月取舍</a></nav><button type="button" id="full">全屏</button></div></header>
+<body id="top"><header class="top"><div class="topin"><a class="brand" href="#top">ClassIn 小店</a><nav aria-label="现场交流章节"><a href="#company">公司全景</a><a href="#product">操作路径</a><a href="#competition">竞品对照</a><a href="#growth">增长</a><a href="#revenue">商业化</a><a href="#ai-pilot">AI 提效与获客</a><a href="#month">首月取舍</a></nav><button type="button" id="full">全屏</button></div></header>
 <div class="hero"><div class="shell">
   <p class="byline">翼鸥教育 · 业务交流　 /　 马积川　 /　 2026.12.09</p>
   <h1>ClassIn 小店<span>增长与商业化方案</span></h1>
@@ -296,36 +311,13 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <details class="mathbox"><summary>现场试算 · 一家店在一个招生周期贡献多少？</summary><p>以下初始值均为演示假设，单位为元。按同一商家、同一观察周期填数，年费按服务期归属，当期实际支付的获客费用只扣一次。</p><div class="mathfields"><label>当期平台确认收入<input type="number" min="0" step="0.01" value="300" inputmode="decimal"></label><label>直接实施与服务成本<input type="number" min="0" step="0.01" value="100" inputmode="decimal"></label><label>归属该店的获客费用<input type="number" min="0" step="0.01" value="120" inputmode="decimal"></label></div><p class="calc-total">该周期单店贡献约 <strong><output aria-live="polite">80 元</output></strong></p><small>收入按真实合同及结算核定，服务成本含对应工时和直接费用。结果用于比较渠道，不含公司固定开支。首期为负时，要等后续复用和回收期证据再判断是否扩大。</small></details>
 
 </section>
-<section id="month" aria-labelledby="month-title">
-  <h2 id="month-title">首月安排｜下一批销售时间投给谁？</h2>
-  <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>。外部获客由我先做<a href="#merchant-interviews">三类新商家访谈</a>，根据老师实际找工具的经历，选一个值得合作的渠道。月底结合实际付费、服务工时和已到观察期的复用结果，决定下一轮投入。</p>
-  <ol class="decision-list">
-    <li id="first-week"><strong>第一周，按商家眼下要解决的事分工。</strong>
-      <p>我会和运营按班期核经营记录、和销售核套餐，再请产品确认历史零元店与新认证店的交易权限。根据<a href="#merchant-matrix">商家分布与跟进表</a>，每家店指定一位牵头人，约好下次回访。</p>
-      <p><b>跨期卖课、还没买套餐、下期继续招生：</b>我和销售一起用上期订单核算付费权益的价值，再正式报价，跟到套餐实付和买后首次使用。</p>
-      <p><b>近期开班、还没首单：</b>运营陪老师走完一次真实报名，查商品有没有发出去、家长在哪一步停下，记录是否完成首次有效经营和所用天数。</p>
-      <p><b>已经付费、还没动销或没用上所购权益：</b>原销售和运营对齐当初的购买目的，一起帮老师完成那件事，回访时看他能否独立再用一次。</p>
-      <div class="research-block">
-        <h3 id="merchant-interviews">外部新商家｜老师平时去哪里，选工具时听谁的？</h3>
-        <p>第一周，我会从<strong>个体老师、小微工作室、线上交付量大的知识付费 IP 团队</strong>中各约 3 位，每次约 30 分钟。优先找最近实际卖过课、首次接触翼鸥的人，既约用其他工具的，也约靠微信手工处理的。已用 ClassIn 教室但没开店的老师单列作参照。首轮访谈用来选试点渠道，转化效果留给真实招生验证。</p>
-        <div class="table-wrap"><table id="interview-questions" class="mobile-stack"><thead><tr><th scope="col">访谈顺序</th><th scope="col">我会请老师讲一件真事</th><th scope="col">如何使用这个答案</th></tr></thead><tbody>
-          <tr><th scope="row">找到有影响力的渠道</th><td data-label="我会请老师讲一件真事">“过去一周，您主动看过哪些同行群、论坛或网站？上次找卖课工具，您具体在哪看到、又找谁打听？哪条建议让您真的去试了？”</td><td data-label="如何使用这个答案">分开记录常看的地方、信任的人，以及促成试用的内容。记下具体名称和能引荐的联系人。</td></tr>
-          <tr><th scope="row">找到还没解决的难处</th><td data-label="我会请老师讲一件真事">“能拿最近卖的一门课，带我从招生走到交付吗？上次哪一步得您亲自补救？谁处理的，花了多久？”</td><td data-label="如何使用这个答案">记录现用工具、变通办法、发生频次和代价。也记下已经很顺、老师愿意继续沿用的做法。</td></tr>
-          <tr><th scope="row">听懂老师怎么看小店</th><td data-label="我会请老师讲一件真事">先听完现有做法，再演示与困难相关的一步。“换成小店以后，哪一步省事，哪一步反而麻烦？下期您愿意拿哪门课试？有什么顾虑？”</td><td data-label="如何使用这个答案">把老师的原话、顾虑和愿意采取的下一步分别记下。口头好评和实际带课试用分开跟踪。</td></tr>
-        </tbody></table></div>
-        <details id="interview-outputs"><summary>第一批人从哪里找，访谈后拿什么去谈合作？</summary>
-          <p><b>从三个入口约人。</b> 个体老师通过同行引荐；工作室从公开招生页约能决定收款方式的主理人；知识 IP 从在售训练营的商务入口约实际负责订单或交付的人。同类尽量跨来源招募，避免把一个熟人圈的偏好当成行业共识。</p>
-          <p><b>给渠道合作一张候选表。</b> 按客群记录具体渠道、被哪些独立受访者提及、是否影响过选型、谁能引荐、合作形式与成本。优先联系有真实选型案例、能触达售课决策人的群主、版主或内容负责人。按受众习惯约一次带课实操或联合发布一篇操作案例；跟到外部新商家发出商品、完成首笔有效经营，再核每家投入。</p>
-          <p><b>给产品和运营一份问题清单。</b> 按班型归纳反复出现的困难、现有替代办法和切换成本。现有功能能解决的，选一门课验证并用老师熟悉的说法写演示材料；仍需人工补救的，约产品同事复现，再按频次和影响定优先级。</p>
-        </details>
-      </div>
-    </li>
-    <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部从访谈里选一个能触达决策人的渠道，拿一门下期要卖的课测试合作效果。若只有浏览热度、找不到据此选过工具的老师，先补访再谈投入。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
-    <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
-  </ol>
-  <div class="nextstage" id="ai-pilot">
-    <h3>产品提效｜一门课从上架到进班，AI 能帮老师做哪三件事？</h3>
-    <p>三个待验证的产品设想，沿同一门课的经营顺序展开。首月先找有真实班期的老师，用他们已在用的材料和遇到过的问题做小规模试验。</p>
+<section id="ai-pilot" aria-labelledby="ai-title">
+  <h2 id="ai-title">AI 提效与获客</h2>
+  <p class="lead">对已开店的老师，目标是让每一期招生和交付更省事。对初次接触小店的老师，目标是让他带着一门真课找到工具、完成首单，并愿意在下一班期继续经营。</p>
+  <nav class="ai-links" aria-label="AI 章节目录"><a href="#ai-efficiency">三种提效场景</a><a href="#ai-platform-acquisition">五个获客入口</a><a href="#ai-next">验证与扩大投入</a></nav>
+  <div id="ai-efficiency" class="nextstage">
+    <h3>产品提效｜沿一门课验证三个经营问题</h3>
+    <p>以下是待验证的产品设想。选择有真实班期的老师，用他们已有的材料与订单检验收益。每张卡可展开查看验证方法。</p>
     <div class="ai-stages">
       <article id="ai-listing-test"><h4>建商品｜把课件变成商品草稿</h4>
         <p>老师已有课件和招生简章。设想在 WorkBuddy 等办公助手里通过 MCP 连接小店，由 AI 起草商品标题和介绍，缺少的价格或日期留给老师补。老师核实价格、班期和教学承诺后确认上架。</p>
@@ -358,17 +350,61 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
         </details>
       </article>
     </div>
-    <article id="ai-platform-acquisition"><h3>平台获客｜老师在哪里发现小店，为什么愿意开店？</h3>
-        <p>拟试同一条路径：老师用下期课程简章生成报名页草稿，自主选择是否开店收款，再把确认后的商品发给学员。发布和收款按各平台准入条件及小店交易权限实施。</p>
-        <div class="table-wrap"><table id="ai-channels" class="mobile-stack"><thead><tr><th scope="col">平台</th><th scope="col">老师从哪里发现</th><th scope="col">小店怎么试</th></tr></thead><tbody>
-          <tr><th scope="row">WorkBuddy</th><td data-label="老师从哪里发现">用户可在技能市场查看用途和示例。第三方连接器经审核、发布后可进入市场。 <a href="https://open.workbuddy.cn/docs/skill" target="_blank" rel="noopener noreferrer">技能市场</a> · <a href="https://open.workbuddy.cn/docs/connector" target="_blank" rel="noopener noreferrer">接入规则</a></td><td data-label="小店怎么试">用一门真实课程演示“简章变报名页”，观察通过市场首次认识小店的老师，有多少愿意发布并收款。</td></tr>
-          <tr><th scope="row">豆包工作</th><td data-label="老师从哪里发现">企业完成资质认证后可申请公开上架技能，经审核、随商店发版后进入「豆包推荐」目录。 <a href="https://open.doubao.com/document/doubao-developer-guide/skill-integration-guide" target="_blank" rel="noopener noreferrer">公开上架指南</a></td><td data-label="小店怎么试">若独立老师常用豆包工作准备招生材料，申请公开上架。分别跟踪在目录里发现小店的老师和由师训讲师引荐的老师。</td></tr>
-          <tr><th scope="row">千问办公</th><td data-label="老师从哪里发现">桌面端可按关键词找技能，也可在对话中请求查找。公开资源可分享详情链接。 <a href="https://docs.qwenwork.cn/features/skills" target="_blank" rel="noopener noreferrer">桌面技能广场</a> · <a href="https://docs.qwenwork.cn/features/extensions" target="_blank" rel="noopener noreferrer">资源分享</a></td><td data-label="小店怎么试">请已用千问办公的工作室用自己的话查找招生工具，验证能否找到样例。公开发布前核实适用账号和客户端，团队内部试用单独统计。</td></tr>
-        </tbody></table></div>
-        <p><strong>首月只投一个入口。</strong>先核实 WorkBuddy 对接条件，并问三类商家上次招生实际用了哪个助手。若其他平台有更多近期招生的老师，且能公开分发，优先在那里试。</p>
-        <p><strong>按首次来源算账。</strong>比较平台自然发现与师训社群引荐各带来多少首单新商家，每家花多少合作费和人工成本，再看下期是否复用。已有翼鸥客户另计。若老师普遍只取走文案，先查清他们继续用原工具收款的原因。</p>
-    </article>
   </div>
+  <article id="ai-platform-acquisition">
+    <h3>平台获客｜陌生老师从哪里第一次发现小店？</h3>
+    <p>优先试一个老师能按需求找到的技能（Skill）——「课程报名页助手」。老师用自己的简章预览报名页，再自主决定是否在小店开店收款。各平台的公开上架、授权及发布条件须分别核实。</p>
+    <div class="table-wrap"><table id="ai-touchpoints" class="mobile-stack"><thead><tr><th scope="col">发现入口</th><th scope="col">老师怎么遇见小店</th><th scope="col">投入判断</th></tr></thead><tbody>
+      <tr><th scope="row">对话里找工具</th><td data-label="老师怎么遇见小店">老师问千问办公：“帮我找一个能把周末班简章做成报名页的工具。”助手检索技能库，老师从结果里选择。</td><td data-label="投入判断">用老师自己的说法测试能否找到小店，再看是否愿意发布报名页。</td></tr>
+      <tr><th scope="row">浏览技能市场</th><td data-label="老师怎么遇见小店">老师在 WorkBuddy 技能市场或豆包工作的「豆包推荐」目录看到报名页助手。详情页并排展示课程简章和生成的报名页。</td><td data-label="投入判断">与对话搜索共用一个技能。分别跟踪目录浏览、主动搜索带来的试用和首单。</td></tr>
+      <tr><th scope="row">同行或师训讲师分享</th><td data-label="老师怎么遇见小店">讲师用自己下期要卖的课做演示，再分享工具详情链接。同行点开后可以换成自己的课来试。</td><td data-label="投入判断">适合找到第一批试用者。首次接触来自讲师或同行，就按引荐渠道核算成本。</td></tr>
+      <tr><th scope="row">专家市场</th><td data-label="老师怎么遇见小店">老师在 WorkBuddy 专家市场选择「开班招生助手」，连续完成整理班期、生成报名页和核对招生承诺。</td><td data-label="投入判断">等观察到多位老师反复连用这几步，再开发完整助手。“课程创建”需求中还要识别真正售课的人。</td></tr>
+      <tr><th scope="row">连接器市场</th><td data-label="老师怎么遇见小店">老师想在办公助手里连接售课后台，在市场看到 ClassIn 小店连接器的名称、用途和示例。MCP 可在授权后供助手调用小店能力。</td><td data-label="投入判断">适合承接已明确需要售课工具的人。首次发现的商家与已有客户回来授权分别统计。</td></tr>
+    </tbody></table></div>
+    <details id="ai-platform-evidence"><summary>三家平台的公开入口与接入条件</summary>
+      <div class="table-wrap"><table id="ai-channels" class="mobile-stack"><thead><tr><th scope="col">平台</th><th scope="col">已公开的机制</th></tr></thead><tbody>
+        <tr><th scope="row">WorkBuddy</th><td data-label="已公开的机制">分别设有技能市场和专家市场。连接器可在审核、发布后上架。 <a href="https://open.workbuddy.cn/docs/skill" target="_blank" rel="noopener noreferrer">技能</a> · <a href="https://open.workbuddy.cn/docs/expert" target="_blank" rel="noopener noreferrer">专家</a> · <a href="https://open.workbuddy.cn/docs/connector" target="_blank" rel="noopener noreferrer">连接器</a></td></tr>
+        <tr><th scope="row">豆包工作</th><td data-label="已公开的机制">企业完成资质认证后可申请公开上架技能，经审核并随商店发版后可进入「豆包推荐」目录。企业专属发布的可见范围限于组织。 <a href="https://open.doubao.com/document/doubao-developer-guide/skill-integration-guide" target="_blank" rel="noopener noreferrer">公开上架指南</a></td></tr>
+        <tr><th scope="row">千问办公</th><td data-label="已公开的机制">桌面端支持在对话中查找技能，也支持按关键词浏览技能广场。公开资源可分享详情链接。发布前需核实账号与客户端的适用条件。 <a href="https://docs.qwenwork.cn/features/skills" target="_blank" rel="noopener noreferrer">桌面技能广场</a> · <a href="https://docs.qwenwork.cn/features/extensions" target="_blank" rel="noopener noreferrer">资源分享</a></td></tr>
+      </tbody></table></div>
+    </details>
+  </article>
+  <div id="ai-next">
+    <h3>根据什么结果扩大投入？</h3>
+    <dl class="ai-decisions">
+      <dt>验证需求</dt><dd>请近期要招生的老师用真实课程走一遍。提效看含审改在内的净耗时和错误；获客看陌生老师能否找到工具，以及多少人愿意从草稿走到实际发布。</dd>
+      <dt>跟完一个班期</dt><dd>记录上架、开卖和进班是否顺利，优先改反复需要人工补救的环节。按首次来源跟到学员实付首单，用渠道、实施和支持成本除以首单新商家数；仅生成文案的人单列。</dd>
+      <dt>跨班期复制</dt><dd>跟踪老师下期能否独立再开课。对持续省时、少出错的功能，用正式报价验证套餐实付和续费。按渠道比较已到观察期的商家复用率，以及同期订阅和佣金收入能否覆盖获客、模型调用和服务成本，再决定是否扩到第二个平台。</dd>
+    </dl>
+  </div>
+</section>
+<section id="month" aria-labelledby="month-title">
+  <h2 id="month-title">首月安排｜下一批销售时间投给谁？</h2>
+  <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>。外部获客由我先做<a href="#merchant-interviews">三类新商家访谈</a>，根据老师实际找工具的经历，选一个值得合作的渠道。月底结合实际付费、服务工时和已到观察期的复用结果，决定下一轮投入。</p>
+  <ol class="decision-list">
+    <li id="first-week"><strong>第一周，按商家眼下要解决的事分工。</strong>
+      <p>我会和运营按班期核经营记录、和销售核套餐，再请产品确认历史零元店与新认证店的交易权限。根据<a href="#merchant-matrix">商家分布与跟进表</a>，每家店指定一位牵头人，约好下次回访。</p>
+      <p><b>跨期卖课、还没买套餐、下期继续招生：</b>我和销售一起用上期订单核算付费权益的价值，再正式报价，跟到套餐实付和买后首次使用。</p>
+      <p><b>近期开班、还没首单：</b>运营陪老师走完一次真实报名，查商品有没有发出去、家长在哪一步停下，记录是否完成首次有效经营和所用天数。</p>
+      <p><b>已经付费、还没动销或没用上所购权益：</b>原销售和运营对齐当初的购买目的，一起帮老师完成那件事，回访时看他能否独立再用一次。</p>
+      <div class="research-block">
+        <h3 id="merchant-interviews">外部新商家｜老师平时去哪里，选工具时听谁的？</h3>
+        <p>第一周，我会从<strong>个体老师、小微工作室、线上交付量大的知识付费 IP 团队</strong>中各约 3 位，每次约 30 分钟。优先找最近实际卖过课、首次接触翼鸥的人，既约用其他工具的，也约靠微信手工处理的。已用 ClassIn 教室但没开店的老师单列作参照。首轮访谈用来选试点渠道，转化效果留给真实招生验证。</p>
+        <div class="table-wrap"><table id="interview-questions" class="mobile-stack"><thead><tr><th scope="col">访谈顺序</th><th scope="col">我会请老师讲一件真事</th><th scope="col">如何使用这个答案</th></tr></thead><tbody>
+          <tr><th scope="row">找到有影响力的渠道</th><td data-label="我会请老师讲一件真事">“过去一周，您主动看过哪些同行群、论坛或网站？上次找卖课工具，您具体在哪看到、又找谁打听？哪条建议让您真的去试了？”</td><td data-label="如何使用这个答案">分开记录常看的地方、信任的人，以及促成试用的内容。记下具体名称和能引荐的联系人。</td></tr>
+          <tr><th scope="row">找到还没解决的难处</th><td data-label="我会请老师讲一件真事">“能拿最近卖的一门课，带我从招生走到交付吗？上次哪一步得您亲自补救？谁处理的，花了多久？”</td><td data-label="如何使用这个答案">记录现用工具、变通办法、发生频次和代价。也记下已经很顺、老师愿意继续沿用的做法。</td></tr>
+          <tr><th scope="row">听懂老师怎么看小店</th><td data-label="我会请老师讲一件真事">先听完现有做法，再演示与困难相关的一步。“换成小店以后，哪一步省事，哪一步反而麻烦？下期您愿意拿哪门课试？有什么顾虑？”</td><td data-label="如何使用这个答案">把老师的原话、顾虑和愿意采取的下一步分别记下。口头好评和实际带课试用分开跟踪。</td></tr>
+        </tbody></table></div>
+        <details id="interview-outputs"><summary>第一批人从哪里找，访谈后拿什么去谈合作？</summary>
+          <p><b>从三个入口约人。</b> 个体老师通过同行引荐；工作室从公开招生页约能决定收款方式的主理人；知识 IP 从在售训练营的商务入口约实际负责订单或交付的人。同类尽量跨来源招募，避免把一个熟人圈的偏好当成行业共识。</p>
+          <p><b>给渠道合作一张候选表。</b> 按客群记录具体渠道、被哪些独立受访者提及、是否影响过选型、谁能引荐、合作形式与成本。优先联系有真实选型案例、能触达售课决策人的群主、版主或内容负责人。按受众习惯约一次带课实操或联合发布一篇操作案例；跟到外部新商家发出商品、完成首笔有效经营，再核每家投入。</p>
+          <p><b>给产品和运营一份问题清单。</b> 按班型归纳反复出现的困难、现有替代办法和切换成本。现有功能能解决的，选一门课验证并用老师熟悉的说法写演示材料；仍需人工补救的，约产品同事复现，再按频次和影响定优先级。</p>
+        </details>
+      </div>
+    </li>
+    <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部从访谈里选一个能触达决策人的渠道，拿一门下期要卖的课测试合作效果。若只有浏览热度、找不到据此选过工具的老师，先补访再谈投入。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
+    <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
+  </ol>
   <p><strong>周会定动作，月底分资源。</strong>销售带回报价与异议，运营带回班期和采用记录，产品与研发核查共性障碍，财务核实净收入与成本。我负责决定下一轮跟哪类商家、需要修哪一步，以及什么时候复查。</p>
 </section>
 </main><footer><div class="shell"><span>马积川 · ClassIn 小店业务交流</span><a href="#top">返回开头</a></div></footer>
@@ -376,6 +412,12 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 <script>
 const links=Array.from(document.querySelectorAll('.top nav a'));
 const chapters=links.map(a=>document.querySelector(a.hash));
+function revealPlatformTable(){
+  if (location.hash !== '#ai-channels') return;
+  document.getElementById('ai-platform-evidence').open = true;
+  document.getElementById('ai-channels').scrollIntoView();
+}
+addEventListener('hashchange',revealPlatformTable);revealPlatformTable();
 let tick=false;
 function mark(){tick=false;let index=-1;chapters.forEach((s,i)=>{if(s && s.getBoundingClientRect().top<150)index=i});links.forEach((a,i)=>{if(i===index){a.setAttribute('aria-current','location');const n=a.parentElement, r=a.getBoundingClientRect(), b=n.getBoundingClientRect();if(r.left<b.left)n.scrollLeft-=b.left-r.left;else if(r.right>b.right)n.scrollLeft+=r.right-b.right}else a.removeAttribute('aria-current')})}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(mark)}},{passive:true});mark();
