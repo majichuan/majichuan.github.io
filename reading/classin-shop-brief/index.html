@@ -10,9 +10,41 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 .atlas-key,.pathline{display:grid;gap:0;margin:1.2rem 0 1.45rem;border:1px solid var(--line);border-radius:8px;overflow:hidden}.atlas-key{grid-template-columns:repeat(3,minmax(0,1fr));background:var(--surface)}.atlas-key>div,.pathline>div{padding:.9rem 1rem}.atlas-key>div+div,.pathline>div+div{border-left:1px solid var(--line)}.atlas-key b,.atlas-key span,.pathline b,.pathline span{display:block}.atlas-key span,.pathline span{margin-top:.26rem;font-size:.93rem}.pathline{grid-template-columns:repeat(4,minmax(0,1fr));background:var(--pale)}#revenue .pathline{background:var(--sand)}.pathline b{color:var(--green)}#revenue .pathline b{color:var(--gold)}.pathline>div{position:relative}.pathline>div+div:before{content:'›';color:var(--muted);position:absolute;left:-.3em;top:.84rem;background:var(--pale);line-height:1.2}#revenue .pathline>div+div:before{background:var(--sand)}.sources a,.note a,figcaption a,td a{font-size:.88rem}.company-atlas,.shot{display:flex;align-items:center;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:.8rem}.company-atlas button,.shot button{display:flex;align-items:center;justify-content:center;width:100%}.company-atlas button img{max-height:64vh;object-fit:contain;border:0}.company-atlas figcaption,.shot figcaption{width:100%;margin-top:.6rem}.route-grid article p:last-child{margin-bottom:0}.shot button img{max-height:300px;object-fit:contain;border:0}.shot-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:.5rem 0}.shot-gallery figure{margin:0}#product>.shot button img{max-height:230px}.operations-gallery{margin:1rem 0}.operations-gallery summary{font-weight:650}.route-grid ol{margin:.5rem 0}.route-grid li+li{margin-top:.6rem}.decision-list{list-style:none;padding:0;counter-reset:decision}.decision-list li{counter-increment:decision;position:relative;padding:1rem 0 1rem 3.6rem;border-top:1px solid var(--line)}.decision-list li::before{content:counter(decision,decimal-leading-zero);position:absolute;left:0;top:.72rem;color:var(--blue);font-family:Georgia,serif;font-size:1.7rem;line-height:1.4}.decision-list strong{display:block}.nextstage{background:var(--mist);padding:1rem 1.25rem;border-radius:7px}.nextstage h3{margin-top:0}.callout{background:var(--pale)}.table-wrap{max-width:100%}p.sources a{overflow-wrap:anywhere}#viewer img.zoomed{min-width:100%}#viewer button{min-height:36px}
 @media(max-width:780px){.atlas-key,.pathline{grid-template-columns:1fr}.atlas-key>div,.pathline>div{padding:.6rem .8rem}.atlas-key b,.pathline b{display:inline}.atlas-key span,.pathline span{display:inline;margin-left:.65em}.atlas-key>div+div,.pathline>div+div{border-left:0;border-top:1px solid var(--line)}.pathline>div+div:before{display:none}.shot-gallery{grid-template-columns:1fr}.company-atlas,.shot{padding:.5rem}.decision-list li{padding-left:2.7rem}.table-wrap td{overflow-wrap:anywhere}}
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+.hero-actions a.secondary { margin-left: 0; }
+#competition .route-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: .9rem 0 1.1rem;
+}
+#competition .route-grid article {
+  padding: .9rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+#competition .route-grid article :is(h3, h4):first-child { margin-top: 0; }
+@media (max-width: 780px) {
+  #competition .route-grid { grid-template-columns: 1fr; }
+  .hero-actions { align-items: flex-start; flex-direction: column; }
+  .hero-actions a { max-width: 100%; }
+}
 </style></head>
 <body id="top"><header class="top"><div class="topin"><a class="brand" href="#top">ClassIn 小店</a><nav aria-label="现场交流章节"><a href="#company">公司全景</a><a href="#product">操作路径</a><a href="#competition">竞品对照</a><a href="#growth">增长</a><a href="#revenue">商业化</a><a href="#month">首月取舍</a></nav><button type="button" id="full">全屏</button></div></header>
-<div class="hero"><div class="shell"><p class="byline">翼鸥教育 · 业务交流　 /　 马积川　 /　 2026.12.09</p><h1>ClassIn 小店<span>增长与商业化方案</span></h1><p class="intro">我的首月建议是并行验证两件事：哪些渠道能带来下一期还会用的商家，哪些已开店的老师愿意为持续收款或交付效率付费。用真实订单、续用和单店贡献决定下一轮投入。</p><div class="hero-actions"><a class="primary" href="#growth">看增长与商业化方案</a><a class="secondary" href="#product">看产品操作路径</a></div></div></div>
+<div class="hero"><div class="shell">
+  <p class="byline">翼鸥教育 · 业务交流　 /　 马积川　 /　 2026.12.09</p>
+  <h1>ClassIn 小店<span>增长与商业化方案</span></h1>
+  <p class="intro">老师和工作室是小店的客户，家长买的是老师的课。小店帮老师上架、收款、管理订单。如果老师用 ClassIn 授课，还能把报名接到对应的班级。</p>
+  <div class="hero-actions">
+    <a class="primary" href="#merchant-trial">已用小鹅通的老师，为什么愿意试？</a>
+    <a class="secondary" href="#merchant-value">已开店的老师，为什么愿意付费？</a>
+  </div>
+</div></div>
 <main class="shell"><section id="company" aria-labelledby="company-title">
 <h2 id="company-title">翼鸥教育的业务全景</h2>
 <p class="lead">同一个客户可以先用 ClassIn 上课，再用小店做招生交易。选择教学工具和售课工具的人可能不同。教研负责人关心课怎么上，主理人还要决定在哪里卖、怎么收款、成交后由谁交付。</p>
@@ -42,7 +74,7 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 <p>固定班课分三步看：<strong>订单已实付 → 学员进对班 → 首课实际出勤</strong>。出现已付未进班，先定位订单和所购规格；抖店订单多查一次是否已领券核销，再核学习手机号、规格绑班和班容。不同课型要换验收动作：录播课查学习权限与首次播放，预约课查课时到账、预约成功和实际授课。<a href="https://shop.classin.cn/help/recorded-course/" target="_blank" rel="noopener noreferrer">录播课指南</a>  ·  <a href="https://shop.classin.cn/help/appointment-course/" target="_blank" rel="noopener noreferrer">预约课指南</a></p></div>
 </section><section id="competition" aria-labelledby="competition-title">
   <h2 id="competition-title">老师为什么愿意换一种卖课方式？</h2>
-  <p class="lead"><strong>小店最容易证明价值的一种场景，是老师已经用 ClassIn 上课，每期招生后却还要核对名单。</strong>商品可以直接绑定原有班级；购买与上课手机号匹配后，学员自动进班。是否值得换，取决于这一步能省下多少工作，以及商家会失去哪些原有能力。 <a href="https://shop.classin.cn/help/student-enrollment/" target="_blank" rel="noopener noreferrer">ClassIn 进班规则</a></p>
+  <p class="lead">先弄清老师上期招生时亲自处理了什么，又希望保留什么。能找到一个反复出现的问题，再请他拿同一门课比较两种做法。</p>
   <p class="note">岗位资料把小鹅通、千聊列为相关卖课工具经验的例子。下表依据各家公开功能比较同一笔采购；实际同单竞争频次与赢单原因，需要销售记录验证。</p>
   <table class="mobile-stack mobile-stack">
     <thead><tr><th scope="col">商家的现有选择</th><th scope="col">商家为什么会留下</th><th scope="col">我会怎样判断小店的机会</th></tr></thead>
@@ -53,8 +85,25 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
       <tr><th scope="row">微信群＋表格</th><td data-label="留下的理由">单量少、家长熟、选班常要先咨询的老师，可以沿用已有的沟通方式，学习成本很低。</td><td data-label="小店的机会">保留咨询，从家长确定报名后开始试。若线上报名增加操作、教务也没省时间，就暂缓投入。</td></tr>
     </tbody>
   </table>
-  <h3>用一期续班验证切换价值</h3>
-  <p>例如，一家摄影工作室在 ClassIn 上课，教务每期从表格里逐个加人。下一期只选一个班绑定小店，原有课程照常运营。对照相近班型，记录<strong>每百笔实付订单需人工补班多少次、耗时多久、有没有学员因此错过首课</strong>。再把配置工时和实际费用算进去，看老师下期是否愿意自己再用。</p>
+  <h3 id="merchant-trial">“我已经用小鹅通了，为什么还要试？”</h3>
+  <p class="lead">我会先问老师一句话：“上期招生时，最后一件必须您亲自盯着才放心的事是什么？能拿一笔报名，带我走一遍吗？”</p>
+  <div class="route-grid">
+    <article>
+      <h4>用小鹅通卖课，第一次接触 ClassIn</h4>
+      <p>“家长报完名就能自己约时间吗？上周有一笔改约，您和家长来回说了几次？”如果老师说这一步总得亲自协调，就请他现场演示现在的做法。</p>
+      <p><strong>只试一门预约课。</strong>先核对店铺约课权限、收费与老师可约的时段。由家长购买课时、自选时段，再演示按规则取消后课时返还。和原工具比较每笔成功预约平均需要几次人工沟通，把首次配置工时和家长操作也算进去。</p>
+      <p><strong>何时继续。</strong>少了来回确认，费用也合算，再看老师下期是否愿意自己用。如果原工具已经顺畅，就结束这次试点，把时间留给确有困难的老师。</p>
+      <p class="sources"><a href="https://shop.classin.cn/help/appointment-course/student-booking/" target="_blank" rel="noopener noreferrer">学员预约与取消规则</a> · <a href="https://shop.classin.cn/help/appointment-course/publish-appointment-product/" target="_blank" rel="noopener noreferrer">商家开通与配置条件</a> · <a href="https://helpcenter.xiaoe-tech.com/" target="_blank" rel="noopener noreferrer">小鹅通帮助中心</a></p>
+    </article>
+    <article>
+      <h4>用 ClassIn 上体验课，另用工具收学费</h4>
+      <p>“家长在体验课上决定报名以后，要去哪里付款？您怎么知道他进了正确的班？”请老师挑一场近期体验课，把下一期课程的商品放到课堂里。</p>
+      <p><strong>从当场报名跟到进班。</strong>家长可在课堂里打开商品购买。先把商品规格绑到对应班级，核对购买时填写的学员手机号与上课账号，记录已付款但需教务补救的订单。</p>
+      <p><strong>何时继续。</strong>跟生源、课价相近的上期比较，每百名到课家长有几人实付、每百笔实付订单有几笔需人工补班。结合配置工时和老师下期是否主动再用，决定要不要推广到其他班。</p>
+      <p class="sources"><a href="https://shop.classin.cn/help/private-domain-selling/student-parent-operations/" target="_blank" rel="noopener noreferrer">课堂售课操作</a> · <a href="https://shop.classin.cn/help/student-enrollment/" target="_blank" rel="noopener noreferrer">学员进班规则</a></p>
+    </article>
+  </div>
+  <p><a href="#merchant-value">已经开店的老师，什么时候值得报价？ →</a></p>
 </section>
 <section id="growth" aria-labelledby="growth-title">
 <h2 id="growth-title">增长｜让更多老师用小店完成一次真实招生</h2>
@@ -80,8 +129,11 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 
 <section id="revenue" aria-labelledby="revenue-title">
 <h2 id="revenue-title">商业化｜找到商家愿意掏钱的那一步</h2>
-<p class="lead">我会先选近期要再次招生、且上期已有交易或交付的商家深访。让他拿出上期账单和本期班表，比过旧做法与新报价，再验证真实购买及后续使用。</p>
-<div class="pathline" aria-label="revenue"><div><b>核对版本</b><span>交易期限、费率与真实用量</span></div><div><b>找到购买理由</b><span>持续收款、免佣或渠道交付</span></div><div><b>记录实付和采用</b><span>报过价、已付款、用上权益</span></div><div><b>看收入与续费</b><span>对照单店贡献与合同到期批次</span></div></div><h3>同一个商家群，给三种不同的下一步</h3>
+<p class="lead">谁会为小店付费？我会请已开店的老师带上期的订单和下期的班表。能说清「我还想用它收哪几笔款、少做哪件事」，才有依据谈套餐。</p>
+<div class="pathline" aria-label="revenue"><div><b>核对版本</b><span>交易期限、费率与真实用量</span></div><div><b>找到购买理由</b><span>持续收款、免佣或渠道交付</span></div><div><b>记录实付和采用</b><span>报过价、已付款、用上权益</span></div><div><b>看收入与续费</b><span>对照单店贡献与合同到期批次</span></div></div><h3 id="merchant-value">已开店的老师，什么时候值得一对一谈付费？</h3>
+<p>在学而思做体验课增长时，我和团队根据家长过去的报课行为识别意向，安排谁先跟进。到了小店，我会从商家群里找愿意带下期课程来的老师，问清谁决定怎么收款、上期招生哪里最费时间。第一次上架的老师，我陪他发出一门课；每期都有真实订单、反复遇到同一问题的，我和销售一起算账、报正式价格，跟到实付、首次使用权益和下期复用。</p>
+<aside class="callout"><strong>先算老师的一笔账。</strong>把一个班期适用的订单数 × 每单实测节省的分钟数 ÷ 60 × 每小时人工成本，得到本期省下的工时价值。若按年报价，就合计预计各班期的工时价值，扣掉一次性配置和迁移费用，以及全年另付的服务费，再与套餐年费比较。最后请老师判断，省下的时间能否真正腾出来招生或上课。</aside>
+<h3>同一个商家群，给三种不同的下一步</h3>
 <div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">能观察到的信号</th><th scope="col">销售与运营的动作</th><th scope="col">付费依据</th></tr></thead><tbody>
 <tr><th scope="row">店已开，还没首单</th><td data-label="销售与运营的动作">在群里征集近期将开的课，由运营约老师做一次上架和报名演练。若暂时没有招生计划，记录下一班期再联系。</td><td data-label="付费依据">先查认证、版本和可用额度。有真实收款需求时，再核对持续交易所需套餐。</td></tr>
 <tr><th scope="row">已在私域连续收款</th><td data-label="销售与运营的动作">区域销售一对一对账。取同一批订单，按原版本与拟购版本分别试算佣金、套餐费及额外支出。</td><td data-label="付费依据">师生能持续交易、实际可省的佣金，或确实需要的录播容量。报正式价格，记录购买、未买的原因与下期使用。</td></tr>
@@ -106,8 +158,12 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 <li><strong>第二至三周：各跑一条能复查的路径。</strong>外部选一个师训社群，以「带下期课程做报名页」招募独立老师，跟来源、首单与单店工时。内部选近期有班期的老店，由运营核需求、销售给正式报价，跟到实付和权益使用。有条件时将条件相近的老店分批触达，对照原来做法的同窗口升单，判断增量。</li>
 <li><strong>第四周：决定扩量、修产品或收缩。</strong>线索多却没班期，调整渠道；有真实需求却反复卡在同一步，让产品与教务重走该笔订单并修复；能成交但都要销售代办，先压低实施成本。另一位销售能复用、同批商家到下一班期仍经营，且收入能覆盖投入时，再扩大资源。</li>
 </ol>
+<div class="nextstage" id="ai-pilot"><h3>AI 能让多少原本卡在上架的老师发出第一门课？</h3>
+<p><strong>先测上架。</strong>邀请近期有课要卖、还没做完商品页的老师带课件参加。按相近课型分组，一组照常手工填写，另一组由 AI 起草标题和商品介绍，老师核对班期、价格与上课承诺后发布。两组给相同时长，按参与人数比较上架率、实际发给学员的比例，再看耗时和返工次数。这一步可以先用草稿试做。</p>
+<p><strong>再测新客。</strong>WorkBuddy 连接器是可探索的入口。等合作入口可用，再单独跟踪首次经它接触小店的老师，有多少人上架、发出商品并获得首笔真实交易。若只观察到填写变快，就先按节省的工时评价这项能力。</p></div>
 <p><strong>每周交付一个决定。</strong>我负责客户选择、指标口径及资源取舍。销售带回采购与报价证据，运营带回班期与使用记录，产品和研发定位共性障碍，财务核对收入和成本。周会确认下一项动作、负责人和复核日期。</p>
-<div class="nextstage"><h3>把一次成交变成可复制的通路</h3><p>如果下一期仍有商家自主复用，我会把选客条件、演示课、配置清单和报价异议整理给第二名销售，检验他能否独立带出同类客户。愿意转介绍的老商家可以带同行旁听实操，再跟进被推荐商家的首单与复用。</p><p>季度复盘按来源比较<strong>留存的有效经营商家、净增平台收入、每家所需服务工时</strong>。商家持续用但很少升单，就重看套餐价值；渠道能带来付费、却依赖大量人工陪跑，就先改善自助配置，再扩大渠道。</p></div></section></main><footer><div class="shell"><span>马积川 · ClassIn 小店业务交流</span><a href="#top">返回开头</a></div></footer>
+<div class="nextstage"><h3>把一次成交变成可复制的通路</h3><p>如果下一期仍有商家自主复用，我会把选客条件、演示课、配置清单和报价异议整理给第二名销售，检验他能否独立带出同类客户。愿意转介绍的老商家可以带同行旁听实操，再跟进被推荐商家的首单与复用。</p><p>季度复盘按来源比较<strong>留存的有效经营商家、净增平台收入、每家所需服务工时</strong>。商家持续用但很少升单，就重看套餐价值；渠道能带来付费、却依赖大量人工陪跑，就先改善自助配置，再扩大渠道。</p></div></section>
+</main><footer><div class="shell"><span>马积川 · ClassIn 小店业务交流</span><a href="#top">返回开头</a></div></footer>
 <dialog id="viewer" aria-labelledby="image-title"><div class="dialog-head"><strong id="image-title">图片</strong><button id="close-img" type="button">关闭</button></div><div class="canvas"><img alt=""></div></dialog>
 <script>
 const links=Array.from(document.querySelectorAll('.top nav a'));
