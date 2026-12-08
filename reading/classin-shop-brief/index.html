@@ -72,6 +72,20 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   margin: 1rem 0;
 }
 #matrix-detail summary { color: var(--navy); }
+.research-block { margin: 1.1rem 0 .2rem; padding: 1.15rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 6px; }
+.research-block h3 { font-size: 1.28rem; margin: 0 0 .6rem; }
+.decision-list .research-block strong { display: inline; }
+.research-block details { border-bottom: 0; padding-bottom: 0; }
+.research-block thead th { background: var(--pale); }
+@media (min-width: 781px) {
+  #interview-questions { table-layout: fixed; }
+  #interview-questions th:nth-child(1) { width: 17%; }
+  #interview-questions th:nth-child(2) { width: 46%; }
+}
+@media (max-width: 780px) {
+  .decision-list .research-block { margin-left: -2.7rem; padding: .8rem; }
+  #interview-questions.mobile-stack tr { padding: .55rem .65rem; }
+}
 #matrix-detail[open] summary { border-bottom: 1px solid var(--line); }
 #matrix-detail table { line-height: 1.52; }
 @media (min-width: 781px) {
@@ -158,7 +172,7 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 </section>
 <section id="growth" aria-labelledby="growth-title">
   <h2 id="growth-title">增长｜找到有课要卖的人，让他愿意试一期</h2>
-  <p class="lead">首月，我会把主要销售时间给有真实班期、能决定收款方式的已开店商家，同时和一个教师社群合作，检验能否从翼鸥以外获得会持续经营的老师。</p>
+  <p class="lead">首月，我会把主要销售时间给有真实班期、能决定收款方式的已开店商家。同时访谈三类外部商家，找到他们选工具时信任的渠道，再用一次小规模合作验证能否带来持续经营的老师。</p>
   <div class="pathline" role="group" aria-label="从商家经营场景到渠道投入的四个判断">
     <div><b>商家场景</b><span>下期怎样招生、收款和交付？</span></div>
     <div><b>渠道来源</b><span>谁能引荐真正做决定的人？</span></div>
@@ -181,7 +195,7 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
     <thead><tr><th scope="col">投入顺序</th><th scope="col">去哪里找谁</th><th scope="col">拿什么结果判断</th></tr></thead>
     <tbody>
       <tr><th scope="row">首月先做<br>存量老师</th><td data-label="去哪里找谁">客户经理引荐近期招生、能决定收款的教室客户。老店则从商家群邀请主理人带下一期班表。</td><td data-label="拿什么结果判断">教室客户试一次课堂续班，跟到首次有效经营。老店对照上期订单谈权益，跟到实付和首次采用。两组单独复盘。</td></tr>
-      <tr><th scope="row">首月并行<br>外部独立老师</th><td data-label="去哪里找谁">选一个垂直师训社群、教师同行圈或工作室主理人社群，和群主合办一次「带下期课程来做报名页」。</td><td data-label="拿什么结果判断">看有多少外部老师自己决定收款、真的发给家长并收到首单。招来了听众却很少有人要招生，就换招募条件或合作社群。</td></tr>
+      <tr><th scope="row">首月并行<br>外部新商家</th><td data-label="去哪里找谁">按<a href="#merchant-interviews">三类商家访谈</a>选一个影响过工具采购的渠道。例如，多位老师都从某个同行圈找到工具，就和组织者试一次带课实操。</td><td data-label="拿什么结果判断">看参与者有多少能决定收款方式、真的把商品发给学员并产生首笔有效经营。参与者多、近期要招生的人少，就调整招募条件，再评估渠道。</td></tr>
       <tr><th scope="row">有案例后<br>同行引荐</th><td data-label="去哪里找谁">已用小店做成交易的老师，用自己的流程给同行演示。只用教室、没有开店需求的老师，可以定向引荐有售课需求的伙伴。</td><td data-label="拿什么结果判断">分别跟踪两类引荐带来的新商家首单、套餐实付和次期复用，再决定哪类权益值得投入。</td></tr>
       <tr><th scope="row">选择性试<br>机构与知识 IP</th><td data-label="去哪里找谁">沿抖音、视频号、小红书的公开招生页找到商务入口，或由教育内容服务商引荐经营负责人。</td><td data-label="拿什么结果判断">拿一门在售课确认领课、约课或销售跟进是否费力。用操作教程和同类案例承接主动搜索这些问题的老师，跟到首笔有效交付。</td></tr>
     </tbody>
@@ -277,15 +291,29 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 </section>
 <section id="month" aria-labelledby="month-title">
   <h2 id="month-title">首月安排｜下一批销售时间投给谁？</h2>
-  <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>，同时与一个外部教师社群试做一期招生。月底用实际付费、每店服务工时和已到观察期的复用结果，决定下一轮投入。</p>
+  <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>。外部获客由我先做<a href="#merchant-interviews">三类新商家访谈</a>，根据老师实际找工具的经历，选一个值得合作的渠道。月底结合实际付费、服务工时和已到观察期的复用结果，决定下一轮投入。</p>
   <ol class="decision-list">
     <li id="first-week"><strong>第一周，按商家眼下要解决的事分工。</strong>
       <p>我会和运营按班期核经营记录、和销售核套餐，再请产品确认历史零元店与新认证店的交易权限。根据<a href="#merchant-matrix">商家分布与跟进表</a>，每家店指定一位牵头人，约好下次回访。</p>
       <p><b>跨期卖课、还没买套餐、下期继续招生：</b>我和销售一起用上期订单核算付费权益的价值，再正式报价，跟到套餐实付和买后首次使用。</p>
       <p><b>近期开班、还没首单：</b>运营陪老师走完一次真实报名，查商品有没有发出去、家长在哪一步停下，记录是否完成首次有效经营和所用天数。</p>
       <p><b>已经付费、还没动销或没用上所购权益：</b>原销售和运营对齐当初的购买目的，一起帮老师完成那件事，回访时看他能否独立再用一次。</p>
+      <div class="research-block">
+        <h3 id="merchant-interviews">外部新商家｜老师平时去哪里，选工具时听谁的？</h3>
+        <p>第一周，我会从<strong>个体老师、小微工作室、线上交付量大的知识付费 IP 团队</strong>中各约 3 位经营或交付负责人，每次约 30 分钟。主访尚未开小店、最近实际卖过课的人，覆盖用其他工具和靠微信手工处理的商家。首轮九次访谈用来挑试点方向，各类渠道的实际转化要靠后续试点验证。</p>
+        <div class="table-wrap"><table id="interview-questions" class="mobile-stack"><thead><tr><th scope="col">访谈顺序</th><th scope="col">我会请老师讲一件真事</th><th scope="col">如何使用这个答案</th></tr></thead><tbody>
+          <tr><th scope="row">找到有影响力的渠道</th><td data-label="我会请老师讲一件真事">“过去一周，您主动看过哪些同行群、论坛或网站？上次找卖课工具，您具体在哪看到、又找谁打听？哪条建议让您真的去试了？”</td><td data-label="如何使用这个答案">分开记录常看的地方、信任的人，以及促成试用的内容。记下具体名称和能引荐的联系人。</td></tr>
+          <tr><th scope="row">找到还没解决的难处</th><td data-label="我会请老师讲一件真事">“能拿最近卖的一门课，带我从招生走到交付吗？上次哪一步得您亲自补救？谁处理的，花了多久？”</td><td data-label="如何使用这个答案">记录现用工具、变通办法、发生频次和代价。也记下已经很顺、老师愿意继续沿用的做法。</td></tr>
+          <tr><th scope="row">听懂老师怎么看小店</th><td data-label="我会请老师讲一件真事">先听完现有做法，再演示与困难相关的一步。“换成小店以后，哪一步省事，哪一步反而麻烦？下期您愿意拿哪门课试？有什么顾虑？”</td><td data-label="如何使用这个答案">把老师的原话、顾虑和愿意采取的下一步分别记下。口头好评和实际带课试用分开跟踪。</td></tr>
+        </tbody></table></div>
+        <details id="interview-outputs"><summary>第一批人从哪里找，访谈后拿什么去谈合作？</summary>
+          <p><b>从三个入口约人。</b> 个体老师通过同行引荐；工作室从公开招生页约能决定收款方式的主理人；知识 IP 从在售训练营的商务入口约实际负责订单或交付的人。同类尽量跨来源招募，避免把一个熟人圈的偏好当成行业共识。</p>
+          <p><b>给渠道合作一张候选表。</b> 按客群记录具体渠道、被哪些独立受访者提及、是否影响过选型、谁能引荐、合作形式与成本。优先联系有真实选型案例、能触达售课决策人的群主、版主或内容负责人。按受众习惯约一次带课实操或联合发布一篇操作案例；跟到外部新商家发出商品、完成首笔有效经营，再核每家投入。</p>
+          <p><b>给产品和运营一份问题清单。</b> 按班型归纳反复出现的困难、现有替代办法和切换成本。现有功能能解决的，选一门课验证并用老师熟悉的说法写演示材料；仍需人工补救的，约产品同事复现，再按频次和影响定优先级。</p>
+        </details>
+      </div>
     </li>
-    <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部与一个垂直师训社群合办报名页实操，跟到老师发出商品和首笔真实交易。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
+    <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部从访谈里选一个能触达决策人的渠道，拿一门下期要卖的课测试合作效果。若只有浏览热度、找不到据此选过工具的老师，先补访再谈投入。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
     <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
   </ol>
   <div class="nextstage" id="ai-pilot">
@@ -298,7 +326,7 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
       </article>
       <article><h4>平台获客｜助手入口到首次交易</h4>
         <p>先问老师上周用哪款助手、用了几次、有没有用来准备招生材料。WorkBuddy 有公开的连接器机制；千问办公、豆包作为候选，先看目标老师的实际使用和平台给出的合作条件。</p>
-        <p>有可用入口后，按来源跟踪<strong>首次接触翼鸥的商家 → 上架 → 首笔真实交易 → 次期复用</strong>，与师训社群获客比较成本。已有客户从助手登录记入活跃或提效；连接器的安装次数单独观察。</p>
+        <p>有可用入口后，按来源跟踪<strong>首次接触翼鸥的商家 → 上架 → 首笔真实交易 → 次期复用</strong>，与首月实测的外部渠道比较成本。已有客户从助手登录记入活跃或提效；连接器的安装次数单独观察。</p>
         <p class="sources"><a href="https://open.workbuddy.cn/docs/connector" target="_blank" rel="noopener noreferrer">WorkBuddy 连接器说明</a></p>
       </article>
     </div>
