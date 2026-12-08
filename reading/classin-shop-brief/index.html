@@ -34,6 +34,35 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   .hero-actions { align-items: flex-start; flex-direction: column; }
   .hero-actions a { max-width: 100%; }
 }
+.journey-figure {
+  --journey-border: #ced6d7;
+  padding: 1rem 1.1rem .9rem;
+  background: var(--surface);
+  border: 1px solid var(--journey-border);
+  border-radius: 8px;
+}
+.journey-figure > figcaption { font-weight: 700; color: var(--navy); font-size: 1.1rem; margin: 0 0 .8rem; }
+.journey-lane { --tone: var(--green); --tint: var(--pale); display: grid; grid-template-columns: 7.8rem 1fr; align-items: stretch; gap: .6rem; margin: .5rem 0; }
+.journey-lane + .journey-lane { --tone: var(--gold); --tint: var(--sand); }
+.journey-lane h4 { display: flex; align-items: center; margin: 0; border-left: 3px solid var(--tone); background: var(--tint); color: var(--tone); padding: .6rem; font-size: 1rem; }
+.journey-lane ol { list-style: none; display: flex; gap: 1.1rem; margin: 0; padding: 0; }
+.journey-lane li { flex: 1 1 0; min-width: 0; position: relative; display: grid; place-items: center; padding: .48rem .32rem; background: var(--tint); border-radius: 4px; text-align: center; font-size: .95rem; line-height: 1.48; }
+.journey-lane li + li { margin-top: 0; }
+.journey-lane li + li::before { content: '→'; position: absolute; right: calc(100% + .06rem); color: var(--tone); width: 1rem; font-weight: 650; }
+.journey-figure > p { font-size: .93rem; margin: .77rem 0 0; }
+.ai-pair article { min-width: 0; }
+.ai-pair h4 { margin: .4rem 0; }
+@media (max-width: 780px) {
+  .journey-figure { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .65rem; padding: .75rem; }
+  .journey-figure > figcaption, .journey-figure > p { grid-column: 1 / -1; }
+  .journey-lane { display: flex; flex-direction: column; gap: .47rem; margin: 0; min-width: 0; }
+  .journey-lane h4 { justify-content: center; padding: .46rem .3rem; }
+  .journey-lane ol { flex-direction: column; gap: .76rem; }
+  .journey-lane li { flex: none; min-height: 2.55rem; padding: .35rem .27rem; }
+  .journey-lane li + li::before { content: '↓'; width: auto; right: auto; top: -.78rem; line-height: .78rem; }
+}
+.section-links { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin: .65rem 0 1.15rem; }
+.section-links a { font-size: .92rem; font-weight: 600; }
 </style></head>
 <body id="top"><header class="top"><div class="topin"><a class="brand" href="#top">ClassIn 小店</a><nav aria-label="现场交流章节"><a href="#company">公司全景</a><a href="#product">操作路径</a><a href="#competition">竞品对照</a><a href="#growth">增长</a><a href="#revenue">商业化</a><a href="#month">首月取舍</a></nav><button type="button" id="full">全屏</button></div></header>
 <div class="hero"><div class="shell">
@@ -41,8 +70,8 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <h1>ClassIn 小店<span>增长与商业化方案</span></h1>
   <p class="intro">老师和工作室是小店的客户，家长买的是老师的课。小店帮老师上架、收款、管理订单。如果老师用 ClassIn 授课，还能把报名接到对应的班级。</p>
   <div class="hero-actions">
-    <a class="primary" href="#merchant-trial">已用小鹅通的老师，为什么愿意试？</a>
-    <a class="secondary" href="#merchant-value">已开店的老师，为什么愿意付费？</a>
+    <a class="primary" href="#growth">增长｜先找哪些老师？</a>
+    <a class="secondary" href="#revenue">商业化｜老师何时愿意付费？</a>
   </div>
 </div></div>
 <main class="shell"><section id="company" aria-labelledby="company-title">
@@ -73,31 +102,34 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 <div class="panel"><h3>我会怎样验收一次交付</h3>
 <p>固定班课分三步看：<strong>订单已实付 → 学员进对班 → 首课实际出勤</strong>。出现已付未进班，先定位订单和所购规格；抖店订单多查一次是否已领券核销，再核学习手机号、规格绑班和班容。不同课型要换验收动作：录播课查学习权限与首次播放，预约课查课时到账、预约成功和实际授课。<a href="https://shop.classin.cn/help/recorded-course/" target="_blank" rel="noopener noreferrer">录播课指南</a>  ·  <a href="https://shop.classin.cn/help/appointment-course/" target="_blank" rel="noopener noreferrer">预约课指南</a></p></div>
 </section><section id="competition" aria-labelledby="competition-title">
-  <h2 id="competition-title">老师为什么愿意换一种卖课方式？</h2>
-  <p class="lead">先弄清老师上期招生时亲自处理了什么，又希望保留什么。能找到一个反复出现的问题，再请他拿同一门课比较两种做法。</p>
-  <p class="note">岗位资料把小鹅通、千聊列为相关卖课工具经验的例子。下表依据各家公开功能比较同一笔采购；实际同单竞争频次与赢单原因，需要销售记录验证。</p>
+  <h2 id="competition-title">哪类老师最值得试 ClassIn 小店？</h2>
+  <p class="lead">我会先找已在 ClassIn 教室上体验课、还要去别处收下一期学费的老师。可以把商品接到他已有的课堂和班级里，用一期续班验证这一步值多少钱。</p>
+  <p class="note">中列列出各家公开的产品能力。右列是我会带销售验证的判断，实际赢单原因要回到商家和成交记录。</p>
   <table class="mobile-stack mobile-stack">
-    <thead><tr><th scope="col">商家的现有选择</th><th scope="col">商家为什么会留下</th><th scope="col">我会怎样判断小店的机会</th></tr></thead>
+    <thead><tr><th scope="col">商家要做的事</th><th scope="col">两种工具各能做什么</th><th scope="col">我会怎样判断是否值得试</th></tr></thead>
     <tbody>
-      <tr><th scope="row">小鹅通</th><td data-label="留下的理由">抖店买家可收到领课或加微信的短信，线索可分配给销售。已有团队依靠这套流程做课后跟进。 <a href="https://sem.xiaoe-tech.com/moreNews/articleDetail-6398.html" target="_blank" rel="noopener noreferrer">官方抖店流程</a></td><td data-label="小店的机会">若老师仍在 ClassIn 授课，先比较从已付款到进入正确班级要几步。同时核对迁移后的销售跟进能否接续。</td></tr>
-      <tr><th scope="row">千聊</th><td data-label="留下的理由">录播课内容可复用于抖音、小红书、视频号等渠道，各平台分别配置商品、审核上架。 <a href="https://pc.qlchat.com/official/knowledge/doc/2000025955550911" target="_blank" rel="noopener noreferrer">官方建课说明</a></td><td data-label="小店的机会">滚动开班的直播课可先单独试。纯录播商家要算搬课、旧学员继续学习的成本，自动进班对它的价值很有限。</td></tr>
-      <tr><th scope="row">有赞教育</th><td data-label="留下的理由">机构可以给班级排课、管理教室、签到并扣课时。 <a href="https://help.youzan.com/displaylist/detail_13_13-2-33899" target="_blank" rel="noopener noreferrer">官方排课与消课说明</a></td><td data-label="小店的机会">当招生交易与校区教务共用一笔预算时，再把有赞纳入比较。请教务拿出一张课表和一份课时余额，核对切换后能否对账。</td></tr>
-      <tr><th scope="row">微信群＋表格</th><td data-label="留下的理由">单量少、家长熟、选班常要先咨询的老师，可以沿用已有的沟通方式，学习成本很低。</td><td data-label="小店的机会">保留咨询，从家长确定报名后开始试。若线上报名增加操作、教务也没省时间，就暂缓投入。</td></tr>
+      <tr><th scope="row">体验课现场续班</th><td data-label="两种工具各能做什么">ClassIn 可在原教室挂商品，按商品规格绑定固定班或滚动班。小鹅通也支持直播中展示和购买商品。<p class="sources"><a href="https://shop.classin.cn/help/private-domain-selling/" target="_blank" rel="noopener noreferrer">ClassIn 课堂售卖</a> · <a href="https://shop.classin.cn/help/bind-class/" target="_blank" rel="noopener noreferrer">绑班规则</a> · <a href="https://api-doc.xiaoe-tech.com/recall_scene/lnline_sdk/business/livestreaming.html" target="_blank" rel="noopener noreferrer">小鹅通直播说明</a></p></td><td data-label="我会怎样判断是否值得试">先找原本就在 ClassIn 上课的老师。对照生源和价格相近的班期，看每百名到课家长中有几人实付、教务补班几次、首次配置花多久。</td></tr>
+      <tr><th scope="row">抖店卖课后交付、跟进</th><td data-label="两种工具各能做什么">ClassIn 支持学员凭抖店卡券领课、进入绑定班级。小鹅通可发领课或加微短信、把线索分配给销售，相关权益按版本开放。<p class="sources"><a href="https://shop.classin.cn/help/public-domain-selling/channels-douyin/" target="_blank" rel="noopener noreferrer">ClassIn 卡券交付</a> · <a href="https://sem.xiaoe-tech.com/moreNews/articleDetail-6398.html" target="_blank" rel="noopener noreferrer">小鹅通领课与加微</a></p></td><td data-label="我会怎样判断是否值得试">错班、漏班多的团队，拿一笔异常订单试交付。靠销售加微成交的团队，先请销售演示线索怎么接，新方案能接续再谈迁移。</td></tr>
+      <tr><th scope="row">同一门录播课在多端售卖</th><td data-label="两种工具各能做什么">千聊可在抖音、小红书、视频号、快手复用同一套课程内容，各端单独配置、审核商品。ClassIn 支持录播课经营，也能承接指定公域渠道的订单交付。<p class="sources"><a href="https://pc.qlchat.com/official/knowledge/doc/2000025955550911" target="_blank" rel="noopener noreferrer">千聊多平台说明</a> · <a href="https://shop.classin.cn/help/recorded-course/" target="_blank" rel="noopener noreferrer">ClassIn 录播课</a> · <a href="https://shop.classin.cn/help/public-domain-selling/" target="_blank" rel="noopener noreferrer">公域交付</a></p></td><td data-label="我会怎样判断是否值得试">先算搬课和维护老学员权益的成本。既有课程库运转顺畅的老师可缓跟；等他推出新班型，再从一门新课尝试合作。</td></tr>
     </tbody>
   </table>
+  <details><summary>校区教务或微信手工报名，怎样判断？</summary>
+    <p><strong>有赞教育。</strong>当机构用同一笔预算采购交易和校区教务时，再看排课、签到和扣课时。请教务拿一张课表和一份课时余额，核对换工具后能否对账。 <a href="https://help.youzan.com/displaylist/detail_13_13-2-33899" target="_blank" rel="noopener noreferrer">有赞排课与消课</a></p>
+    <p><strong>微信群＋表格。</strong>熟客少、需要先咨询选班的老师，原有流程也可能很省心。只从家长确认报名后试一单，看看老师和家长各多做或少做了什么。</p>
+  </details>
   <h3 id="merchant-trial">“我已经用小鹅通了，为什么还要试？”</h3>
   <p class="lead">我会先问老师一句话：“上期招生时，最后一件必须您亲自盯着才放心的事是什么？能拿一笔报名，带我走一遍吗？”</p>
   <div class="route-grid">
     <article>
       <h4>用小鹅通卖课，第一次接触 ClassIn</h4>
-      <p>“家长报完名就能自己约时间吗？上周有一笔改约，您和家长来回说了几次？”如果老师说这一步总得亲自协调，就请他现场演示现在的做法。</p>
+      <p>“带一门下周要卖的课来，看看从报名到约课，还要您亲自回多少条消息？”请老师选一笔真实预约或改约，演示现在怎么做。</p>
       <p><strong>只试一门预约课。</strong>先核对店铺约课权限、收费与老师可约的时段。由家长购买课时、自选时段，再演示按规则取消后课时返还。和原工具比较每笔成功预约平均需要几次人工沟通，把首次配置工时和家长操作也算进去。</p>
       <p><strong>何时继续。</strong>少了来回确认，费用也合算，再看老师下期是否愿意自己用。如果原工具已经顺畅，就结束这次试点，把时间留给确有困难的老师。</p>
       <p class="sources"><a href="https://shop.classin.cn/help/appointment-course/student-booking/" target="_blank" rel="noopener noreferrer">学员预约与取消规则</a> · <a href="https://shop.classin.cn/help/appointment-course/publish-appointment-product/" target="_blank" rel="noopener noreferrer">商家开通与配置条件</a> · <a href="https://helpcenter.xiaoe-tech.com/" target="_blank" rel="noopener noreferrer">小鹅通帮助中心</a></p>
     </article>
     <article>
       <h4>用 ClassIn 上体验课，另用工具收学费</h4>
-      <p>“家长在体验课上决定报名以后，要去哪里付款？您怎么知道他进了正确的班？”请老师挑一场近期体验课，把下一期课程的商品放到课堂里。</p>
+      <p>“体验课结束时，家长怎样当场报下一期？我们拿您现在的班试一次。”请老师挑一场近期体验课，把下一期课程的商品放到课堂里。</p>
       <p><strong>从当场报名跟到进班。</strong>家长可在课堂里打开商品购买。先把商品规格绑到对应班级，核对购买时填写的学员手机号与上课账号，记录已付款但需教务补救的订单。</p>
       <p><strong>何时继续。</strong>跟生源、课价相近的上期比较，每百名到课家长有几人实付、每百笔实付订单有几笔需人工补班。结合配置工时和老师下期是否主动再用，决定要不要推广到其他班。</p>
       <p class="sources"><a href="https://shop.classin.cn/help/private-domain-selling/student-parent-operations/" target="_blank" rel="noopener noreferrer">课堂售课操作</a> · <a href="https://shop.classin.cn/help/student-enrollment/" target="_blank" rel="noopener noreferrer">学员进班规则</a></p>
@@ -106,63 +138,126 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
   <p><a href="#merchant-value">已经开店的老师，什么时候值得报价？ →</a></p>
 </section>
 <section id="growth" aria-labelledby="growth-title">
-<h2 id="growth-title">增长｜让更多老师用小店完成一次真实招生</h2>
-<p class="lead">我会同时验证两个问题：能不能从翼鸥以外找到有课要卖的人；已经开店的人，能不能在下一个班期继续经营。前者决定新增空间，后者决定增长能否积累。</p>
-<div class="pathline" aria-label="growth"><div><b>找到经营者</b><span>近期有课、本人能决定收款</span></div><div><b>跑通第一笔</b><span>首单实收或外部订单交付</span></div><div><b>看下一期</b><span>能否自主经营、持续复用</span></div><div><b>决定扩哪条渠道</b><span>比较留存商家与服务工时</span></div></div><h3>按老师怎样卖课，去找第一批客户</h3>
-<div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">优先验证的客群</th><th scope="col">去哪里找、找谁</th><th scope="col">第一次合作怎样算有进展</th></tr></thead><tbody>
-<tr><th scope="row">自己招生、收款的独立老师</th><td data-label="去哪里找、找谁">通过师训社群主理人或老师同行引荐，找近期要开班、能决定收款方式的人。</td><td data-label="第一次合作怎样算有进展">请老师带一门将开的课，把商品页发给原有意向学员，跟到首笔实收。需要咨询选班的，保留咨询步骤。</td></tr>
-<tr><th scope="row">靠老生续班的小微工作室</th><td data-label="去哪里找、找谁">从教研同行、垂直工作室社群拓新；已有 ClassIn 客户由客户经理引荐主理人和教务。</td><td data-label="第一次合作怎样算有进展">拿上期招生记录找出报名、核款或排班最费力的一步。在本期续班试用，下次看教务能否独立复用。</td></tr>
-<tr><th scope="row">外部已有订单的教育 IP 团队</th><td data-label="去哪里找、找谁">从视频号、抖音等公开招生页的商务入口，或经教育内容服务商找到经营负责人。</td><td data-label="第一次合作怎样算有进展">选一个在售商品，从外部付款跟到学员实际领课。记录交付成功、人工补救和配置工时，再谈扩大接入。</td></tr>
-</tbody></table></div>
-<p><strong>获客按商家来源记账。</strong>公司外首次接触的记外拓；已用教室、首次开小店的记交叉销售；已经开店的记激活或升单。商家的获客来源和学员下单的渠道分字段记录。同一商家按首次有效引荐归因，后续协作另外记录。</p>
-<h3>我会在周会上先看一个数</h3>
-<aside class="callout"><strong>建议的阶段北极星：周期有效经营商家数。</strong>一个招生周期内，至少发生一笔小店真实实收，或一笔外部实付订单经小店成功交付。以商家去重，剔除测试单与全额退款单。再拆本期首次、连续使用、沉默后回流三组，看增加的商家来自哪里。</aside>
-<details><summary>查看增长与商业化指标的计算口径</summary>
-<div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">指标</th><th scope="col">我会怎样计算与使用</th></tr></thead><tbody>
-<tr><th scope="row">新店激活率</th><td data-label="我会怎样计算与使用">同批新开店商家中，在约定窗口内完成首笔实收或首次有效交付的商家占比。首次事件按路径分别看，总数按商家去重。按获客来源、招生周期分组对照。</td></tr>
-<tr><th scope="row">次期经营复用率</th><td data-label="我会怎样计算与使用">本期已有效经营、且已到下一招生窗口的商家中，再次有效经营的占比。按首次跟进时约定的班期观察，延期、关停或失联单列，避免只统计再次开课的客户。</td></tr>
-<tr><th scope="row">老店升单率</th><td data-label="我会怎样计算与使用">本批符合跟进条件的未付费商家中，在相同窗口首次实付购买小店套餐的占比。另看「已报价→实付」转化、买后权益使用；公域服务单购另列。</td></tr>
-<tr><th scope="row">平台收入与续费</th><td data-label="我会怎样计算与使用">按月与财务对齐订阅收入、实结佣金、独立增值服务收入。按合同到期批次另看到期续费率，即应续费商家中已续费的占比，并跟踪逾期回款。</td></tr>
-</tbody></table></div>
-<p>先拉一批完整班期建立基线，再定季度目标。每周以首单、有效交付、报价和实付预警；未到期的复用或续费，保留为待观察。</p></details>
+  <h2 id="growth-title">增长｜找到有课要卖的人，让他愿意试一期</h2>
+  <p class="lead">首月，我会把主要销售时间给有真实班期、能决定收款方式的已开店商家，同时和一个教师社群合作，检验能否从翼鸥以外获得会持续经营的老师。</p>
+  <div class="pathline" role="group" aria-label="从商家经营场景到渠道投入的四个判断">
+    <div><b>商家场景</b><span>下期怎样招生、收款和交付？</span></div>
+    <div><b>渠道来源</b><span>谁能引荐真正做决定的人？</span></div>
+    <div><b>试用理由</b><span>拿一门真实课程，验证最费力的一步。</span></div>
+    <div><b>渠道投入</b><span>用首单、次期复用和服务工时决定是否加人。</span></div>
+  </div>
+  <nav class="section-links" aria-label="增长的四个问题"><a href="#merchant-profile">目标商家</a><a href="#channel-plan">渠道顺序</a><a href="#competition">竞品与试用理由</a><a href="#ai-pilot">AI 提效与获客</a></nav>
+  <h3 id="merchant-profile">同一位老师，记清三件事</h3>
+  <p><strong>客户关系</strong>按这次接触前的状态记录，分为已开小店、只用 ClassIn 教室、首次接触翼鸥。<strong>经营场景</strong>看老师要做什么，例如私域招固定班、老生续班、一对一预约或公域售课。<strong>获客来源</strong>记录首次有效接触来自客户经理、同行、合作方还是老师主动咨询。</p>
+  <p class="note">例如，一位摄影老师一直在抖店卖课，由一位老商家引荐，第一次接触翼鸥。他是「外部新商家」，来源记「小店商家引荐」，抖店记在学员下单渠道。同一商家只计一次，后续协助成交的人另作记录。</p>
+  <h3 id="channel-plan">哪些渠道先投，合作推进到哪一步？</h3>
+  <div class="table-wrap"><table class="mobile-stack">
+    <thead><tr><th scope="col">投入顺序</th><th scope="col">去哪里找谁</th><th scope="col">拿什么结果判断</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">首月先做<br>存量老师</th><td data-label="去哪里找谁">客户经理引荐近期招生、能决定收款的教室客户。老店则从商家群邀请主理人带下一期班表。</td><td data-label="拿什么结果判断">教室客户试一次课堂续班，跟到首次有效经营。老店对照上期订单谈权益，跟到实付和首次采用。两组单独复盘。</td></tr>
+      <tr><th scope="row">首月并行<br>外部独立老师</th><td data-label="去哪里找谁">选一个垂直师训社群、教师同行圈或工作室主理人社群，和群主合办一次「带下期课程来做报名页」。</td><td data-label="拿什么结果判断">看有多少外部老师自己决定收款、真的发给家长并收到首单。招来了听众却很少有人要招生，就换招募条件或合作社群。</td></tr>
+      <tr><th scope="row">有案例后<br>同行引荐</th><td data-label="去哪里找谁">已用小店做成交易的老师，用自己的流程给同行演示。只用教室、没有开店需求的老师，可以定向引荐有售课需求的伙伴。</td><td data-label="拿什么结果判断">分别跟踪两类引荐带来的新商家首单、套餐实付和次期复用，再决定哪类权益值得投入。</td></tr>
+      <tr><th scope="row">选择性试<br>机构与知识 IP</th><td data-label="去哪里找谁">沿抖音、视频号、小红书的公开招生页找到商务入口，或由教育内容服务商引荐经营负责人。</td><td data-label="拿什么结果判断">拿一门在售课确认领课、约课或销售跟进是否费力。用操作教程和同类案例承接主动搜索这些问题的老师，跟到首笔有效交付。</td></tr>
+    </tbody>
+  </table></div>
+  <h3>一次转介绍，奖励放在哪一步？</h3>
+  <p>首轮我会让老商家带同行看一次实际操作，再问引荐人看重培训支持还是服务权益，先小范围试。<strong>CPA</strong> 可按被引荐的新商家首次有效经营发放权益；<strong>CPS</strong> 可按新商家实付购买小店套餐、经过退款观察期后结算。这里跟踪的是老师引入的新商家，课程分销产生的学员订单单独统计。</p>
+  <p class="note">转发即给权益属于分享激励。CPM 按千次展示计费。首轮优先把激励给能核实的引荐结果。<a href="https://support.google.com/google-ads/answer/6310?hl=zh-hans" target="_blank" rel="noopener noreferrer">CPM 定义</a></p>
+  <h3>把销售时间转向哪条渠道？</h3>
+  <aside class="callout"><strong>周会先看「周期有效经营商家数」。</strong>一个招生周期内，有首笔或后续真实实收，或成功交付至少一笔外部实付订单的商家，按商家去重，剔除测试单与全额退款单。分别看首次经营、连续经营和沉默后回流。</aside>
+  <p>我会选同渠道、已到下一招生窗口的一批新商家，用获取和服务这批人花掉的渠道费用、引荐奖励和团队工时成本，除以其中仍在经营的商家数。如果尚未有人复用，就记录投入和原因。首月先看有效首单、实际付费和工时。若存量线索缺少真实班期，而外部渠道以可承受的成本带来持续经营的老师，就把下一批销售时间转过去。</p>
+  <details><summary>查看首次经营和次期复用的计算口径</summary>
+    <div class="table-wrap"><table class="mobile-stack">
+      <thead><tr><th scope="col">指标</th><th scope="col">观察对象与窗口</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">新店激活率</th><td data-label="观察对象与窗口">同批新开店商家中，约定窗口内首次有效经营的商家占比。小店实收和外部实付交付分开观察，总数按商家去重。</td></tr>
+        <tr><th scope="row">次期经营复用率</th><td data-label="观察对象与窗口">本期有效经营且已到约定下一招生窗口的商家中，再次有效经营的占比。延期、关停或失联单列。</td></tr>
+      </tbody>
+    </table></div>
+    <p><a href="#merchant-journeys">查看报价、实付、权益采用与续费的口径</a></p>
+  </details>
 </section>
-
 <section id="revenue" aria-labelledby="revenue-title">
-<h2 id="revenue-title">商业化｜找到商家愿意掏钱的那一步</h2>
-<p class="lead">谁会为小店付费？我会请已开店的老师带上期的订单和下期的班表。能说清「我还想用它收哪几笔款、少做哪件事」，才有依据谈套餐。</p>
-<div class="pathline" aria-label="revenue"><div><b>核对版本</b><span>交易期限、费率与真实用量</span></div><div><b>找到购买理由</b><span>持续收款、免佣或渠道交付</span></div><div><b>记录实付和采用</b><span>报过价、已付款、用上权益</span></div><div><b>看收入与续费</b><span>对照单店贡献与合同到期批次</span></div></div><h3 id="merchant-value">已开店的老师，什么时候值得一对一谈付费？</h3>
-<p>在学而思做体验课增长时，我和团队根据家长过去的报课行为识别意向，安排谁先跟进。到了小店，我会从商家群里找愿意带下期课程来的老师，问清谁决定怎么收款、上期招生哪里最费时间。第一次上架的老师，我陪他发出一门课；每期都有真实订单、反复遇到同一问题的，我和销售一起算账、报正式价格，跟到实付、首次使用权益和下期复用。</p>
-<aside class="callout"><strong>先算老师的一笔账。</strong>把一个班期适用的订单数 × 每单实测节省的分钟数 ÷ 60 × 每小时人工成本，得到本期省下的工时价值。若按年报价，就合计预计各班期的工时价值，扣掉一次性配置和迁移费用，以及全年另付的服务费，再与套餐年费比较。最后请老师判断，省下的时间能否真正腾出来招生或上课。</aside>
-<h3>同一个商家群，给三种不同的下一步</h3>
-<div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">能观察到的信号</th><th scope="col">销售与运营的动作</th><th scope="col">付费依据</th></tr></thead><tbody>
-<tr><th scope="row">店已开，还没首单</th><td data-label="销售与运营的动作">在群里征集近期将开的课，由运营约老师做一次上架和报名演练。若暂时没有招生计划，记录下一班期再联系。</td><td data-label="付费依据">先查认证、版本和可用额度。有真实收款需求时，再核对持续交易所需套餐。</td></tr>
-<tr><th scope="row">已在私域连续收款</th><td data-label="销售与运营的动作">区域销售一对一对账。取同一批订单，按原版本与拟购版本分别试算佣金、套餐费及额外支出。</td><td data-label="付费依据">师生能持续交易、实际可省的佣金，或确实需要的录播容量。报正式价格，记录购买、未买的原因与下期使用。</td></tr>
-<tr><th scope="row">公域卖课，人工交付多</th><td data-label="销售与运营的动作">请教务带一笔已付订单和一笔异常订单，核对领课、错漏、补救时间。选一个渠道和商品验证。</td><td data-label="付费依据">按实际订单量算配置和人工投入是否能收回，再报适用渠道服务价。商品绑定 ClassIn 班级时才验自动进班。</td></tr>
-</tbody></table></div>
-<details><summary>公开版本规则｜体验、付费套餐与单购服务</summary>
-<ul><li><strong>新入驻体验。</strong>未实名可配置商品与店铺；认证后有 7 天交易体验，免佣额度按 50 元成交额计算。额度耗尽或体验结束会限制下单。先核老师真实课程价格和店铺状态，再安排首单验证。</li>
-<li><strong>付费套餐与历史店铺。</strong>付费期可持续交易，年度免佣额度、适用订单及费率以该店后台和合同为准。历史零元店另查原版本、实际结算和迁移政策。具体套餐报价向商务核实。</li>
-<li><strong>公域订单对接。</strong>官方列为独立增值服务，虚拟商品对接标价 2,000 元/年，含 10,000 条短信。按对应渠道、客户合同和已购权益核价。</li></ul>
-<p class="sources"><a href="https://shop.classin.cn/help/version-benefits/" target="_blank" rel="noopener noreferrer">官方版本与权益</a> · <a href="https://shop.classin.cn/help/public-domain-selling/" target="_blank" rel="noopener noreferrer">公域对接及费用</a> · <a href="https://shop.classin.cn/help/faq/" target="_blank" rel="noopener noreferrer">官方常见问题</a></p></details>
-<h3>商家升级后，平台的收入是否真的增加？</h3>
-<p>高流水老店升单后，订阅收入可能上升，实结佣金也可能随免佣权益下降。我会用同一观察期比较升单前后的<strong>订阅＋实结佣金＋单购服务</strong>，套餐内已含服务只记一次，再扣除可归属的销售、配置与支持投入。商家的课费只计入其交易额。最终按商家来源核算，判断哪类客户值得继续由销售跟进。</p>
-<details class="mathbox"><summary>现场试算 · 一家店在一个招生周期贡献多少？</summary><p>以下初始值均为演示假设，单位为元。按同一商家、同一观察周期填数，年费按服务期归属，当期实际支付的获客费用只扣一次。</p><div class="mathfields"><label>当期平台确认收入<input type="number" min="0" step="0.01" value="300" inputmode="decimal"></label><label>直接实施与服务成本<input type="number" min="0" step="0.01" value="100" inputmode="decimal"></label><label>归属该店的获客费用<input type="number" min="0" step="0.01" value="120" inputmode="decimal"></label></div><p class="calc-total">该周期单店贡献约 <strong><output aria-live="polite">80 元</output></strong></p><small>收入按真实合同及结算核定，服务成本含对应工时和直接费用。结果用于比较渠道，不含公司固定开支。首期为负时，要等后续复用和回收期证据再判断是否扩大。</small></details>
+  <h2 id="revenue-title">商业化｜从老师卖出一门课，到他愿意为小店付费</h2>
+  <p class="lead">我会请已开店的老师带上期订单和下期班表，先看小店在哪一步帮上了忙，再问哪项权益值得他花钱继续用。家长支付课费和老师购买软件，各留一条记录。</p>
+
+  <figure id="merchant-journeys" class="journey-figure" aria-labelledby="journeys-caption">
+    <figcaption id="journeys-caption">同一家店、同一班期，对照两条旅程</figcaption>
+    <div class="journey-lane">
+      <h4>老师经营课程</h4>
+      <ol><li>入驻并认证</li><li>商品可售</li><li>发给真实学员或家长</li><li>首笔实收或首次有效交付</li><li>下期自主复用</li></ol>
+    </div>
+    <div class="journey-lane">
+      <h4>老师采购小店</h4>
+      <ol><li>确认需求、决策人和版本</li><li>体验或演示权益</li><li>正式报价</li><li>套餐实付</li><li>实际使用付费权益</li><li>到期续费</li></ol>
+    </div>
+    <p>两条路径可以交错。老师可能在首单前就买套餐，也可能持续卖课、一直沿用原有权益。外部订单以学员已付款且小店成功交付为准。看到「上架后零成交」，先查招生期和当时的交易权限。</p>
+  </figure>
+  <details><summary>查看首次经营、报价与续费的统计口径</summary>
+    <ul>
+      <li><strong>首次经营。</strong>同批新店在约定招生窗口内，首次取得小店真实实收，或首次用小店成功交付一笔外部实付订单。用渠道订单及核销或学习权益记录核对外单，剔除测试和全额退款，两条路径按商家去重。固定班看进对班，录播看学习权限，预约课看预约成功。</li>
+      <li><strong>报价与成交。</strong>以同批符合跟进条件的未付费商家为分母，看约定窗口内获得正式报价的比例。再以这批获报价的商家为分母看套餐实付率。单购服务另列。买后再以本批付费且已到使用观察日的商家为分母，看约定权益的实际采用率。</li>
+      <li><strong>复用与续费。</strong>复用看上期有效经营且已到下一招生窗口的商家中，多少家再次自主经营。续费按合同到期批次统计，以本批应续费商家为分母，记录约定期限内实际续费的商家数。尚未到班期或合同到期日的，保留为待观察。</li>
+    </ul>
+  </details>
+
+  <h3 id="merchant-value">已开店的老师，什么时候值得一对一谈付费？</h3>
+  <p>我在学而思做体验课增长时，和团队根据家长已有的报课行为排跟进顺序。换到小店，我会在商家群找近期有真实班期、能决定收款方式的老师。第一次发课可以一起操作；已经卖过课的老师，我会和销售一起核订单、报实价，再跟到买后使用和下期复用。</p>
+  <div class="table-wrap"><table class="mobile-stack"><thead><tr><th scope="col">商家现在的情况</th><th scope="col">带什么证据来</th><th scope="col">我会怎样分配人手</th></tr></thead><tbody>
+    <tr><th scope="row">已上架，迟迟没有首单</th><td data-label="带什么证据来">核真实开班日、商品是否发给家长，以及当时的店铺交易权限。已有访问就查家长在哪一步退出。</td><td data-label="我会怎样分配人手">还没招生就约好班期再联系；配置有误就陪老师跑一笔。多家同类商家在同一步反复受阻，再让产品团队一起复现、评估改动。</td></tr>
+    <tr><th scope="row">老师认可价值，仍未购买</th><td data-label="带什么证据来">请采购人说明预算时间、原工具到期日、现有权益能否满足需求，以及换工具多了哪些操作。核对销售给出的正式报价。</td><td data-label="我会怎样分配人手">按预算时间跟进，权益组合不合适就试匹配的方案。多家相似商家在同类报价上遇到同一障碍时，小范围测试定价并核实实际成交。</td></tr>
+    <tr><th scope="row">已经付费，下期却很少用</th><td data-label="带什么证据来">谁完成首次配置？老师能否独立操作？上期承诺节省的工时能否核实？检查付费权益的实际使用记录。</td><td data-label="我会怎样分配人手">先陪老师解决一次真实交付，或收窄选客条件。对于成交快、服务重、很少复用的客户，重算继续跟进的成本。</td></tr>
+    <tr><th scope="row">已经付费，下期愿意继续用</th><td data-label="带什么证据来">核对套餐实付、权益采用、下一班期复用和双方收益，取得商家授权后还原案例。</td><td data-label="我会怎样分配人手">让第二名销售带同一套选客条件和演示方案服务另一家同类商家。能独立复现、收益也覆盖投入，再扩大渠道。</td></tr>
+  </tbody></table></div>
+
+  <details><summary>先核能否交易，再判断付费意愿｜体验、套餐与单购服务</summary>
+    <ul>
+      <li><strong>新入驻店。</strong>未实名可配置商品、装修店铺和设置营销活动。按公开规则，实名后有 7 天交易体验，免佣额度按 50 元成交额计。额度用尽或体验期满会限制下单。</li>
+      <li><strong>历史零元店与付费店。</strong>历史零元商家先核原版本、后台配置和迁移政策。付费服务期内可持续交易，年度免佣额度、适用订单及费率以实际店铺和合同为准。</li>
+      <li><strong>公域订单对接。</strong>官方列出的虚拟商品渠道对接为独立增值服务，标价 2,000 元/年，含 10,000 条短信。报价前核对渠道和合同已含权益。</li>
+    </ul>
+    <p class="sources"><a href="https://shop.classin.cn/help/version-benefits/" target="_blank" rel="noopener noreferrer">官方版本与权益</a> · <a href="https://shop.classin.cn/help/public-domain-selling/" target="_blank" rel="noopener noreferrer">公域对接及费用</a> · <a href="https://shop.classin.cn/help/faq/" target="_blank" rel="noopener noreferrer">官方常见问题</a></p>
+  </details>
+
+  <h3>值得卖给更多同类客户吗？先算两笔账</h3>
+  <div class="pair">
+    <article class="panel"><h4>老师买完能得到多少？</h4>
+      <p>同一班期的<strong>工时价值</strong>＝适用订单数 × 每单实测节省分钟 ÷ 60 × 每小时人工成本。先问老师省下的时间能用在哪里。</p>
+      <p>再加上有相近班期证据支持的新增课程毛利，扣掉套餐、迁移、配置及另付服务的增量成本。按年报价就用全年预计班期对账。一次性支出和同一份收益各计一次。</p>
+    </article>
+    <article class="panel"><h4>翼鸥服务这家店能留下多少？</h4>
+      <p>同一期间已确认的<strong>订阅收入＋实结佣金＋单购服务收入</strong>，扣掉可归属的获客、实施与支持成本。升单后免佣额度变化，佣金要按实际结算重算。</p>
+      <p>套餐内已含的服务只计一次，家长付的课费计入商家交易额。首期需要陪跑的老师，结合下期复用和成本回收时间再决定是否扩大投入。</p>
+    </article>
+  </div>
+  <details class="mathbox"><summary>现场试算 · 一家店在一个招生周期贡献多少？</summary><p>以下初始值均为演示假设，单位为元。按同一商家、同一观察周期填数，年费按服务期归属，当期实际支付的获客费用只扣一次。</p><div class="mathfields"><label>当期平台确认收入<input type="number" min="0" step="0.01" value="300" inputmode="decimal"></label><label>直接实施与服务成本<input type="number" min="0" step="0.01" value="100" inputmode="decimal"></label><label>归属该店的获客费用<input type="number" min="0" step="0.01" value="120" inputmode="decimal"></label></div><p class="calc-total">该周期单店贡献约 <strong><output aria-live="polite">80 元</output></strong></p><small>收入按真实合同及结算核定，服务成本含对应工时和直接费用。结果用于比较渠道，不含公司固定开支。首期为负时，要等后续复用和回收期证据再判断是否扩大。</small></details>
 
 </section>
-
 <section id="month" aria-labelledby="month-title">
-<h2 id="month-title">首月安排｜用两组客户决定下一笔投入</h2>
-<p class="lead">第一批外拓回答「哪里能带来新商家」，第一批老店回答「哪些权益有人愿意付费」。我会给两组分别设目标、记成本，到月底说明下一轮该扩哪一组、该先修哪一步。</p>
-<ol class="decision-list">
-<li><strong>第一周：还原一笔订单、一次报价。</strong>我与销售、产品和财务核对开店、首次经营、付费和退款记录，抽看已升级、活跃未升和开店未用三组。确认本季优先的经营结果，再用可投入的销售工时和真实基线定目标。</li>
-<li><strong>第二至三周：各跑一条能复查的路径。</strong>外部选一个师训社群，以「带下期课程做报名页」招募独立老师，跟来源、首单与单店工时。内部选近期有班期的老店，由运营核需求、销售给正式报价，跟到实付和权益使用。有条件时将条件相近的老店分批触达，对照原来做法的同窗口升单，判断增量。</li>
-<li><strong>第四周：决定扩量、修产品或收缩。</strong>线索多却没班期，调整渠道；有真实需求却反复卡在同一步，让产品与教务重走该笔订单并修复；能成交但都要销售代办，先压低实施成本。另一位销售能复用、同批商家到下一班期仍经营，且收入能覆盖投入时，再扩大资源。</li>
-</ol>
-<div class="nextstage" id="ai-pilot"><h3>AI 能让多少原本卡在上架的老师发出第一门课？</h3>
-<p><strong>先测上架。</strong>邀请近期有课要卖、还没做完商品页的老师带课件参加。按相近课型分组，一组照常手工填写，另一组由 AI 起草标题和商品介绍，老师核对班期、价格与上课承诺后发布。两组给相同时长，按参与人数比较上架率、实际发给学员的比例，再看耗时和返工次数。这一步可以先用草稿试做。</p>
-<p><strong>再测新客。</strong>WorkBuddy 连接器是可探索的入口。等合作入口可用，再单独跟踪首次经它接触小店的老师，有多少人上架、发出商品并获得首笔真实交易。若只观察到填写变快，就先按节省的工时评价这项能力。</p></div>
-<p><strong>每周交付一个决定。</strong>我负责客户选择、指标口径及资源取舍。销售带回采购与报价证据，运营带回班期与使用记录，产品和研发定位共性障碍，财务核对收入和成本。周会确认下一项动作、负责人和复核日期。</p>
-<div class="nextstage"><h3>把一次成交变成可复制的通路</h3><p>如果下一期仍有商家自主复用，我会把选客条件、演示课、配置清单和报价异议整理给第二名销售，检验他能否独立带出同类客户。愿意转介绍的老商家可以带同行旁听实操，再跟进被推荐商家的首单与复用。</p><p>季度复盘按来源比较<strong>留存的有效经营商家、净增平台收入、每家所需服务工时</strong>。商家持续用但很少升单，就重看套餐价值；渠道能带来付费、却依赖大量人工陪跑，就先改善自助配置，再扩大渠道。</p></div></section>
+  <h2 id="month-title">首月安排｜下一批销售时间投给谁？</h2>
+  <p class="lead">我会把主要销售时间给<strong>近期有班期、愿意带订单来谈的已开店商家</strong>，同时与一个外部教师社群试做一期招生。月底用实际付费、每店服务工时和已到观察期的复用结果，决定下一轮投入。</p>
+  <ol class="decision-list">
+    <li><strong>第一周，核清交易条件和采购人。</strong>和客户经理、运营、产品及财务还原一笔实收、一笔交付异常和一次报价。分开核对历史零元店与新认证店，确定有效经营、套餐实付、退款及服务成本的口径。找出下期确实要招生且能决定收款方式的老师。</li>
+    <li><strong>第二至三周，老店谈升单，外部老师试首单。</strong>老店带真实订单算账，销售按实际权益报价并跟踪采用。外部与一个垂直师训社群合办报名页实操，跟到老师发出商品和首笔真实交易。记录两组各自的配置、支持工时和未成交原因；条件允许时，对相近老店分批触达，比较同窗口升单。</li>
+    <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
+  </ol>
+  <div class="nextstage" id="ai-pilot">
+    <h3>AI 能帮多少老师发出第一门课，又能带来多少新商家？</h3>
+    <div class="pair ai-pair">
+      <article><h4>产品提效｜课件到可售商品</h4>
+        <p>邀请近期有招生计划的老师带同类课件，在相同时间内分别手工填商品页、用 AI 起草标题和介绍。两组都由老师确认价格、班期和教学承诺后发布。按参与商家看上架率、真正发给学员的比例，再比较耗时与返工次数。</p>
+        <p>我做过增长分析 Agent 和 Excel 分析 Skill，这里会先用草稿试验验证需求。小店公开接口文档将商品写入列在二期规划，自动发布的可用范围需与产品团队核实。</p>
+        <p class="sources"><a href="https://shop.classin.cn/help/openapi/scopes/" target="_blank" rel="noopener noreferrer">ClassIn 商品权限说明</a></p>
+      </article>
+      <article><h4>平台获客｜助手入口到首次交易</h4>
+        <p>先问老师上周用哪款助手、用了几次、有没有用来准备招生材料。WorkBuddy 有公开的连接器机制；千问办公、豆包作为候选，先看目标老师的实际使用和平台给出的合作条件。</p>
+        <p>有可用入口后，按来源跟踪<strong>首次接触翼鸥的商家 → 上架 → 首笔真实交易 → 次期复用</strong>，与师训社群获客比较成本。已有客户从助手登录记入活跃或提效；连接器的安装次数单独观察。</p>
+        <p class="sources"><a href="https://open.workbuddy.cn/docs/connector" target="_blank" rel="noopener noreferrer">WorkBuddy 连接器说明</a></p>
+      </article>
+    </div>
+  </div>
+  <p><strong>周会定动作，月底分资源。</strong>销售带回报价与异议，运营带回班期和采用记录，产品与研发核查共性障碍，财务核实净收入与成本。我负责决定下一轮跟哪类商家、需要修哪一步，以及什么时候复查。</p>
+</section>
 </main><footer><div class="shell"><span>马积川 · ClassIn 小店业务交流</span><a href="#top">返回开头</a></div></footer>
 <dialog id="viewer" aria-labelledby="image-title"><div class="dialog-head"><strong id="image-title">图片</strong><button id="close-img" type="button">关闭</button></div><div class="canvas"><img alt=""></div></dialog>
 <script>
