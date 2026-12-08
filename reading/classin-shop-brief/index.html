@@ -50,8 +50,15 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
 .journey-lane li + li { margin-top: 0; }
 .journey-lane li + li::before { content: '→'; position: absolute; right: calc(100% + .06rem); color: var(--tone); width: 1rem; font-weight: 650; }
 .journey-figure > p { font-size: .93rem; margin: .77rem 0 0; }
-.ai-pair article { min-width: 0; }
-.ai-pair h4 { margin: .4rem 0; }
+.ai-stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; align-items: start; margin: 1.05rem 0 1.2rem; }
+.ai-stages article { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: .9rem 1rem .45rem; }
+.ai-stages h4 { margin: 0 0 .6rem; line-height: 1.45; }
+.ai-stages details { border-top: 1px solid var(--line); border-bottom: 0; }
+.ai-stages summary { font-size: .9rem; }
+#ai-platform-acquisition { border-top: 1px solid var(--line); padding-top: .25rem; }
+@media (max-width: 960px) {
+  .ai-stages { grid-template-columns: 1fr; }
+}
 @media (max-width: 780px) {
   .journey-figure { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .65rem; padding: .75rem; }
   .journey-figure > figcaption, .journey-figure > p { grid-column: 1 / -1; }
@@ -317,24 +324,45 @@ main>section{padding:3.3rem 0 3.1rem;border-bottom:1px solid var(--line);scroll-
     <li><strong>第四周，只扩大可复现的做法。</strong>经商家同意，把可验证的改善、适用条件和常见异议交给第二位销售，看他能否独立带出同类客户。反复卡在同一步就修交付，每家成交都需大量代办就先降服务成本。未到下一招生窗口的客户留在待观察组。</li>
   </ol>
   <div class="nextstage" id="ai-pilot">
-    <h3>AI 能帮多少老师发出第一门课，又能带来多少新商家？</h3>
-    <div class="pair ai-pair">
-      <article id="ai-listing-test"><h4>产品提效｜同一位老师用 AI，能省多少上架工夫？</h4>
+    <h3>产品提效｜一门课从上架到进班，AI 能帮老师做哪三件事？</h3>
+    <p>三个待验证的产品设想，沿同一门课的经营顺序展开。首月先找有真实班期的老师，用他们已在用的材料和遇到过的问题做小规模试验。</p>
+    <div class="ai-stages">
+      <article id="ai-listing-test"><h4>建商品｜把课件变成商品草稿</h4>
+        <p>老师已有课件和招生简章。设想在 WorkBuddy 等办公助手里通过 MCP 连接小店，由 AI 起草商品标题和介绍，缺少的价格或日期留给老师补。老师核实价格、班期和教学承诺后确认上架。</p>
+        <p><strong>看什么结果？</strong>同一位老师从拿到材料到做出可发布商品页，连同审稿和改错一共省几分钟？最后有没有发给真实学员？</p>
+        <details id="ai-listing-value"><summary>怎样公平比较，也验证付费意愿？</summary>
         <p>请几位近期要招生的老师，各带两份班型、资料完整度相近的课程材料。每个人都在 ClassIn 小店做两张商品页：一张手工填写，一张用 AI 起草后自己审改。随机分配哪份用 AI，并让一半老师先手工、另一半先用 AI。</p>
         <p>从拿到材料计到<strong>价格、班期、教学承诺都核实，商品页可发布</strong>。逐人比较两次实际投入的分钟数，把读稿、改错、返工都算上。再跟到真实招生，看老师是否发布、发给学员，下期是否主动再用。</p>
-        <details id="ai-listing-value"><summary>以前建课的耗时怎么用？怎样验证值得付费？</summary>
           <p><strong>算老师换工具的账。</strong>请他回看上期操作记录，或现场演示原平台的做法，按相同起止点比较。若只能口述，就注明是估计。这个差值反映整个流程换到小店后省了多少；同一位老师在小店内两种做法的差值，才用来估计 AI 起草的贡献。</p>
           <p><strong>把体验和付费分开核实。</strong>问“哪一步最省心，哪一段反而要多检查？”按每次净省的小时数 × 每期上架次数 × 实际工时单价估算时间价值，结合迁移成本让老师算值不值。有可交付的权益和正式报价时，再跟到实付与复用；若权益随套餐出售，另问 AI 对购买决定起了什么作用。</p>
           <p><strong>首轮用来决定是否扩大验证。</strong>未完成的任务也记下卡点和已花时间，关键字段出错要单列。可先用我做 Agent 和 Skill 的经验搭草稿原型，由老师确认发布。自动写入和上架的开放范围需与产品团队核实。</p>
-        </details>
         <p class="sources"><a href="https://shop.classin.cn/help/openapi/scopes/" target="_blank" rel="noopener noreferrer">ClassIn 商品权限说明</a> · <a href="https://www.nngroup.com/articles/between-within-subjects/" target="_blank" rel="noopener noreferrer">同人对照与顺序效应</a></p>
+        </details>
       </article>
-      <article><h4>平台获客｜助手入口到首次交易</h4>
+      <article id="ai-promise-check"><h4>开卖前｜核对招生承诺和后台配置</h4>
+        <p>老师已做好招生海报，上面写着“周六上午班”，商品规格却绑到了周日班。AI 摘出海报里的承诺，小店逐项比对能读取的配置，把原句和对应设置并排标出。老师决定改海报还是改配置。</p>
+        <p><strong>看什么结果？</strong>开卖前发现多少真错配？算上检查误报的时间，老师核对一门课是否更快？</p>
+        <details id="ai-promise-method"><summary>哪些差异可以判断，怎样验证？</summary>
+          <p>先试老师独立制作、准备发给家长的海报或招生文案。AI 负责读图和提取文字，价格、班期等有明确对应字段的项目用规则核对。读不到排课信息，或“赠一次点评”没有对应配置，就标为待老师确认。若海报直接由后台模板生成，优先沿用同一份配置。</p>
+          <p>请运营和老师先核准一批历史材料的真实差异。用同一批材料比较人工检查和 AI 辅助检查，记录发现的错配、漏报、误报和总耗时。只有被不同老师反复遇到、又能准确识别的问题，才值得做成发布前提醒。</p>
+          <p class="sources"><a href="https://shop.classin.cn/help/bind-class/" target="_blank" rel="noopener noreferrer">ClassIn 商品规格与绑班规则</a></p>
+        </details>
+      </article>
+      <article id="ai-enrollment-help"><h4>付款后｜帮老师处理“买了课却找不到班”</h4>
+        <p>家长说“我手机上看得到订单，孩子的平板里没有课”。老师打开这笔订单，助手核对有权限查看的付款、商品规格和绑班状态。若已有绑班但登录账号仍待确认，就生成一句老师可以直接问家长的话：“孩子登录 ClassIn 用的是下单时填写的学员手机号吗？”</p>
+        <p><strong>看什么结果？</strong>从家长求助到确认学员能进正确班级，老师少查了多久、少来回问了几次？</p>
+        <details id="ai-enrollment-method"><summary>哪些用规则处理，AI 在哪里有用？</summary>
+          <p>首轮只测试小店付款、绑定 ClassIn 固定班的订单。漏绑班级可直接用规则提示。AI 的作用是读懂家长的说法，结合已知状态给出下一步核查；无法看到的设备账号交给家长确认。需要调班或退款时交给有权限的人员处理。</p>
+          <p>复用已有且获准使用的脱敏售后工单，由运营准备已知处理结果。用同一批问题对比“按官方清单排查”和“清单加 AI”，先看诊断正确率和误导次数；再在真实班期看成功进班、沟通轮次和实际处理时长。固定提示能同样解决的情形，直接保留固定提示。</p>
+          <p class="sources"><a href="https://shop.classin.cn/help/student-enrollment/" target="_blank" rel="noopener noreferrer">ClassIn 学员进班操作与常见问题</a></p>
+        </details>
+      </article>
+    </div>
+    <article id="ai-platform-acquisition"><h4>平台获客｜助手入口能带来多少新商家？</h4>
         <p>先问老师上周用哪款助手、用了几次、有没有用来准备招生材料。WorkBuddy 有公开的连接器机制；千问办公、豆包作为候选，先看目标老师的实际使用和平台给出的合作条件。</p>
         <p>有可用入口后，按来源跟踪<strong>首次接触翼鸥的商家 → 上架 → 首笔真实交易 → 次期复用</strong>，与首月实测的外部渠道比较成本。已有客户从助手登录记入活跃或提效；连接器的安装次数单独观察。</p>
         <p class="sources"><a href="https://open.workbuddy.cn/docs/connector" target="_blank" rel="noopener noreferrer">WorkBuddy 连接器说明</a></p>
-      </article>
-    </div>
+    </article>
   </div>
   <p><strong>周会定动作，月底分资源。</strong>销售带回报价与异议，运营带回班期和采用记录，产品与研发核查共性障碍，财务核实净收入与成本。我负责决定下一轮跟哪类商家、需要修哪一步，以及什么时候复查。</p>
 </section>
