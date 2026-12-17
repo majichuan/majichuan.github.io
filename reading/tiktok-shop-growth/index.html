@@ -812,6 +812,40 @@ body:has(#wx-full[open]){overflow:hidden}
 @media screen and (min-width:1000px) and (max-height:795px){.wx-sample h4{padding-block:9px}.wx-scene p.wx-home{margin-bottom:10px}.wx-route{margin-top:10px;padding-block:9px}.wx-sample p.wx-text{padding-block:9px}.wx-scene .wx-foot{margin-top:6px}}
 @media print{#wx-full,.wx-view,.wx-mini .wx-view{display:none!important}.wx-sample h4{font-size:13pt}.wx-sample p.wx-text{font-size:11pt}.wx-shots button{display:block!important}.wx-scene{break-inside:avoid}}
 
+/* 老客增长：从三组来源到三个决定 */
+#old-mac .mac-bridge{padding:13px 19px;background:#e8f1f7;border:1px solid #bed0df;border-top:0;border-radius:0 0 10px 10px;color:#294964;line-height:1.65;font-size:16px}
+.mac-bridge strong{font-size:18px;color:#153955}.mac-bridge p,.mac-row p,.mac-stance p,.mac-cohort-note p{margin:0}
+.mac-steps{margin:16px 0 0;border:1px solid #bdcedb;border-radius:10px;overflow:hidden;background:#fff}
+.mac-row{display:grid;grid-template-columns:minmax(191px,1.08fr) minmax(0,2.17fr) minmax(0,2.46fr);align-items:stretch}
+.mac-row>*{margin:0;padding:13px 17px;min-width:0}
+.mac-row+.mac-row{border-top:1px solid #cddbe5}
+.mac-row>*+*{border-left:1px solid #d8e3ea}
+.mac-row h3{display:flex;align-items:flex-start;gap:10px;font-size:18px;line-height:1.6;color:var(--navy)}
+.mac-row h3 i{font:700 15px/26px Georgia,serif;min-width:31px;border-radius:6px;text-align:center;color:#fff;background:var(--sea);margin-top:2px}
+.mac-row p{font-size:16px;line-height:1.66;color:#29445e}.mac-row p strong,.mac-cohort-note strong{color:#075b50}
+.mac-cols b{font-weight:650;font-size:16px;line-height:1.5;padding-block:8px;background:#edf3f8;color:var(--navy)}
+.mac-cols b:last-child{background:#e3f2ed;color:#095b51}
+.mac-stance{margin:13px 0 17px;background:#e5f3ed;color:#1e4547;border-left:4px solid var(--sea);display:flex;gap:20px;align-items:center;padding:11px 17px;font-size:16px;line-height:1.65}
+.mac-stance b{color:#065b4e}.mac-stance a{font-weight:650;flex:none;color:#184d74}
+.mac-cohort-note{padding:18px 20px;background:white;border:1px solid #c6d7e2;border-top:none;border-radius:0 0 9px 9px;color:#30465b;line-height:1.7;font-size:16px}
+.mac-audiences{margin:14px 0}.mac-audiences>div{display:grid;grid-template-columns:208px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid #d2dfe7}
+.mac-audiences>div:last-child{border-bottom:1px solid #d2dfe7}.mac-audiences dt{font-weight:700;color:#173954}.mac-audiences dd{margin:0}
+#rollout[open]>summary{border-radius:8px 8px 0 0}
+#rollout #pilot-head{display:none}
+#pilot-check:target{background:#eef7f3;outline:1px solid #c4ded4}
+@media screen and (max-width:1000px){
+.mac-row{grid-template-columns:minmax(172px,1fr) 1.9fr 2.1fr}.mac-row>*{padding:11px 12px}.mac-row h3{font-size:17px;gap:7px}
+}
+@media screen and (max-width:760px){
+#old-mac .mac-bridge{padding:12px 13px}.mac-bridge strong{font-size:16px}.mac-bridge p{margin-top:4px}
+.mac-row,.mac-stance,.mac-audiences>div{display:block}.mac-cols{display:none}
+.mac-steps{margin-top:12px}.mac-row+.mac-row{padding:13px 14px}.mac-cols+.mac-row{border-top:none}
+.mac-row h3{font-size:18px;gap:9px}.mac-row>*{padding:0}.mac-row>*+*{border:0;margin:6px 0 0}
+.mac-row p:last-child{margin-top:7px;color:#174f4c}.mac-row p:last-child:before{content:'→';font-weight:700;margin-right:7px;color:var(--sea)}
+.mac-stance{padding:11px 13px}.mac-stance a{display:inline-block;margin-top:6px}
+.mac-cohort-note{padding:12px 14px}.mac-audiences dd{margin-top:4px}
+}
+@media print{.mac-row,.mac-bridge,.mac-stance{break-inside:avoid}.mac-row>*{padding:8px 12px}}
 </style></head>
 <body class="book">
 <header><div class="wrap"><div class="brand"><svg aria-hidden="true" class="mark" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="#233d61"/><path d="M8 12h20l-1 16H9zM13 15v-5a5 5 0 0 1 10 0v5" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/><path d="m13 22 4-4 3 3 4-5" fill="none" stroke="#85d6c8" stroke-width="2"/></svg>TikTok Shop <small>用户增长策略手册</small></div>
@@ -930,7 +964,7 @@ body:has(#wx-full[open]){overflow:hidden}
 <aside class="market-stages noprint" id="market-stages" aria-labelledby="stage-heading">
 <h3 id="stage-heading"><small>我的策略假设</small>同样做老客增长，各个市场先看什么？</h3>
 <div class="after-first"><div><h4>较早运营的市场</h4><p>以印尼为例，先核实能追溯到哪些订单。历史足够时，分开看上月买家留存与更早买家的回流。</p></div><div><h4>新上线的市场</h4><p>按首购周跟踪第二单。比较 30 天复购率时，只纳入已观察满 30 天的买家，避免把刚买的人算作流失。</p></div><div><h4>待开市场</h4><p>上线前定好首购、导流和跨端去重规则。上线后从首批买家开始跟踪，不预设已有本地沉默老客。</p></div></div>
-<p class="stage-note">市场已运营多久，决定能观察到什么。用户在哪个端买过，决定他属于哪一类。<a href="#growth">看首购后的第二单 ↓</a></p>
+<p class="stage-note">市场已运营多久，决定能观察到什么。用户在哪个端买过，决定他属于哪一类。<a href="#mac-cohorts">看各阶段怎样运营 ↓</a></p>
 </aside>
 <div class="stats">
 <div><span>全球 GMV</span><strong>503 <small>亿美元</small></strong><small>2026 年上半年 · 行业估算</small></div>
@@ -1010,46 +1044,11 @@ body:has(#wx-full[open]){overflow:hidden}
 <tr ><td>很少刷视频</td><td data-k="用户得到什么">不需要先养成刷视频的习惯，也能只用购物服务。</td><td data-k="平台可能得到什么">扩大买家覆盖。接触主端使用少、但有明确购买需求的人。</td><td data-k="怎么验证">主端低活跃人群中，平台首购买家增量。</td></tr>
 </tbody></table></div>
 <div class="challenge"><div><div class="mini">用更简单的方案作对照</div><h3>如果主端商城也能从桌面直达，安装独立 App 还值得吗？</h3><p>让同类用户完成同一件事，例如买回上次那瓶洗发水。把主端直达同款作为成本更低的对照，保持商品、到手价和配送条件一致，比较找对商品的成功率、耗时和下一次主动复购。</p></div>
-<div><div class="mini">我的取舍</div><p>若两种入口表现接近，优先改进主端。只有当独立端能持续带来额外购买或更低的服务成本，且覆盖获客与维护投入，才值得扩大迁移。</p><a class="noprint advance" href="#growth">看我会怎么做增长 ↓</a></div></div>
+<div><div class="mini">我的取舍</div><p>若两种入口表现接近，优先改进主端。只有当独立端能持续带来额外购买或更低的服务成本，且覆盖获客与维护投入，才值得扩大迁移。</p><a class="noprint advance" href="#old-mac">看我会怎么做增长 ↓</a></div></div>
 <p class="foot">以上是产品与经营假设，各地实际能力有待核实。平台多了一笔交易，不能据此断言 Shopee 少了一笔。</p>
 </section>
 <button class="sp-back noprint" type="button">收起这部分 ↑</button></details>
-<button class="sp-back noprint" type="button">收起这部分 ↑</button></details>
-</div><main class="wrap">
-<section id="old-mac" class="sp-part" aria-labelledby="sp-mac-h">
-<div class="section-title"><h2 id="sp-mac-h"><span class="index">02</span>老客 MAC 增长方案</h2><span class="context">TikTok Shop 独立端 · 策略推演</span></div>
-<p class="sp-focus">先找到少回来的那批人，再解决他们没买的原因。</p>
-<p class="sp-intro">以下按<strong>自然月在独立端有效成交的去重买家数</strong>推演。首购当月再买能提升二购率，同一人当月只计一次 MAC。实际口径以业务定义为准。</p>
-<div class="sp-equation" aria-label="老客 MAC 三个互斥来源"><strong>本月老客 MAC</strong><span>＝</span><b>上月新买家留存</b><span>＋</span><b>上月老买家留存</b><span>＋</span><b>更早买家的回流</b></div>
-<div class="sp-triad">
-<article><h3>首购后，能否留下来？</h3><p>上月第一次买。按渠道和品类查首单体验，先排查退款与配送延迟，再向到了补货期的人推荐原规格。</p></article>
-<article><h3>常买的人，怎么留住？</h3><p>上月买过，此前也买过。对照正常购买周期，保障常买规格有货，用常购清单和固定补货日降低复购难度。</p></article>
-<article><h3>沉默后，怎样请回来？</h3><p>更早买过、上月没买。仍在主端买的先看转端价值。两端都沉默的先查原因，再小范围试限次回流权益。</p></article>
-</div>
-<ol class="sp-lines">
-<li><b>量化机会</b><p>按市场拆开每组人数和本月购买率，区分首购规模变化与留存下滑。用可覆盖人数乘预估购买率增量，判断哪组最有改善空间。</p></li>
-<li><b>选定首轮人群</b><p>我会先试上月首购、已到补货期、回搜同款却没买的人。回搜说明有需求。先查库存、到货时间和含运费价格，再决定做同款直达还是测试券。</p></li>
-<li><b>验证后再扩量</b><p>随机保留原体验组，依次测试提醒、清单直达和加券各自的作用。只有月底多了买家、成本可接受才扩量。次月复核停券留存和两端净贡献。</p></li>
-</ol>
-<p class="sp-out"><b>全球市场怎么取舍</b>　有完整历史的市场，按当地复购周期做留存和召回。新市场先看同一观察期内的二购，积累足够历史后再定义流失。<a href="#mac-budget">下一笔钱给谁 ↓</a></p>
-<details class="sp-drawer" id="rollout"><summary><span>首轮落地</span>先在哪个市场做，如何从一次试点走到扩量？</summary>
-<article class="run-guide" id="pilot-plan" aria-labelledby="pilot-head">
-<div class="run-kicker">独立端老客增长　/　试点设计</div>
-<h3 id="pilot-head">从上月首购的补货买家开始，先让第二次购买更容易</h3>
-<p class="run-why">先选有完整购买历史、常购规格供应稳定的市场，试一个补货周期清楚的品类。上月首购后已到补货期、又搜过原商品的人，需求信号明确，便于区分商品、履约和价格问题。实际优先级还要看人数和可改善空间。</p>
-<div class="run-flow">
-<div><b>01　查明原因</b><p>我和数分按市场、渠道、品类比较同一观察期的留存。沿回访、回搜、加购、结算、支付找到损失最大的一步，再用用户反馈核对原因。</p></div>
-<div><b>02　设计复购入口</b><p>供给团队先核库存与配送。产品团队做“常购清单”，保留上次规格、到手价和送达时间。已购买就停止提醒，缺货或售后未解决先不发券。</p></div>
-<div><b>03　验证哪一步有效</b><p>对允许触达且本月未购的用户分层随机分组。依次比较原体验、补货提醒、提醒加清单直达、直达再加券。相邻两组只改一个条件。</p></div>
-</div>
-<ol class="sp-lines">
-<li><b>券怎么配</b><p>如果卡在运费，试运费券。商品到手价偏高，按常买规格的订单金额设门槛，再单独试面额。与资管约定单人次数、互斥规则和总支出上限，临近上限暂停新增发放。</p></li>
-<li id="pilot-check"><b>凭什么加预算</b><p>按原分组全体比较月底购买率，估算独立端多了多少买家，核对退款和结果的可靠性。再比较两组在主端和独立端合计的人均净贡献，扣掉补贴。若清单有效、加券没有可靠增量，就保留清单。券有效且下一批成本可接受，再分批扩量。</p></li>
-<li><b>下一步投哪里</b><p>用实验数据和算法团队验证 Uplift 选人。次月复核停券留存与两端合计净贡献。若只是订单提前或转端，就收紧补贴。新市场先看同批二购，历史足够后再做长期召回。</p></li>
-</ol>
-<p class="sp-out"><b>另外两组同步经营</b>　持续购买的老客优先用常购清单或固定补货日，少做普发补贴。对跨过购买周期仍沉默的老客，先处理流失原因，再小范围试回流提醒和限次权益，无响应就降频。</p>
-</article>
-<button type="button" class="sp-back">收起这部分 ↑</button></details>
+<details class="sp-drawer" id="mac-appendix"><summary><span>补充资料</span>目标测算、二购口径与主端导流</summary>
 <details class="sp-drawer" id="mac-target"><summary><span>目标倒推</span>模拟老客 MAC 从 140 万到 150 万，差的 10 万人从哪来？</summary>
 <div class="run-guide">
 <h3>先看缺口，再验证每一组需要达到的效果</h3>
@@ -1066,9 +1065,8 @@ body:has(#wx-full[open]){overflow:hidden}
 <button type="button" class="sp-back">收起这部分 ↑</button></details>
 <details class="sp-drawer" id="sp-retention"><summary><span>首购与留存</span>二购和跨月留存的区别、首购后增长六问</summary>
 <section id="growth" class="proposal" aria-labelledby="growth-heading">
-<div class="section-title"><h2 id="growth-heading"><span class="index">06</span>首购后的第二单</h2><span class="context">两组独立模拟 · 非平台实绩</span></div><h3 class="retain">把第一批买家接过来后，我会先查什么？</h3>
-<div class="after-first"><div><h3>看首单体验</h3><p>按品类、首购来源和首单用券情况分组。缺货、延迟和退款先查清，避免把履约问题当作价格问题。</p></div><div><h3>找第二单障碍</h3><p>到补货期还没回来，试一次提醒。回搜同款却没买，先查规格、到手价和送达时间。</p></div><div><h3>验证加券价值</h3><p>同样的补货提醒，随机比较加券和不加券。看多带回多少二购买家，再核对跨月留存和两端净贡献。</p></div></div>
-<p class="tip good"><strong>看长期效果</strong>如果二购率提升，但下个月买家数持平，先检查是不是把原本下月的订单提前了。 <a class="noprint advance" href="#old-mac">回看留存与召回 ↑</a></p><details id="million" class="noprint">
+<div class="section-title"><h2 id="growth-heading"><span class="index">06</span>首购后的第二单</h2><span class="context">两组独立模拟 · 非平台实绩</span></div><p class="lead">二购看首单之后有没有再买，跨月留存看买家下个月有没有回来。同一个人当月多买一次，不增加当月 MAC。</p>
+<details id="million" class="noprint">
 <summary><span class="m-size">单月独立端首购<b><em>100</em> 万人</b></span><span class="m-intro"><b>怎样让更多人买第二次、持续回来买？</b><small>模拟案例　·　主端导流、站外投放等渠道带来的首购买家</small></span><span class="m-action"><span class="m-more">展开六问</span><span class="m-less">收起六问</span></span></summary>
 <div class="m-body">
 <p class="m-prompt">假设 TikTok Shop 独立端每月通过主端导流、站外投放等渠道获得 100 万名首购买家。如果由我负责后续增长，我会怎样促进第二次购买，并把一次复购变成长期习惯？</p>
@@ -1103,8 +1101,7 @@ body:has(#wx-full[open]){overflow:hidden}
 <div><span>两个时段都买过</span><strong>5 人</strong><small>同时出现在两组里</small></div></div>
 <div class="rep-result"><b>18 + 12 − 5 = 25 人</b><p>30 天二购率为 25%。截至 12 月 10 日，这批人中有 12 人计入 12 月 MAC。要算完整次月留存率，还得等到月底。</p></div>
 <p class="foot">为便于比较，所有人都要有完整观察期。30 天只用于本例，具体周期应结合品类与业务口径确定。 这组数字描述复购表现，活动的增量还要用对照实验验证。</p><details class="rep-more noprint"><summary>补充 · 主端导流和站外获客怎样衔接首购？</summary>
-<p class="lead">假设小林和小周本月都从 TikTok Shop 主端的活动页进入独立端，并完成本月第一笔独立端支付。两人来源相同，购买历史不同。 <a class="noprint advance" href="#old-mac">回看老客分层 ↑</a></p>
-<div class="tip"><strong>先按购买史分组</strong>小林过去只在主端买过，今天是独立端首购。小周上月在独立端买过，今天算跨月留存。按本页假设，独立端当月有 2 名买家，其中 1 名是留存老客。仅凭这两单，无法判断活动多带回了几人。</div>
+<p class="lead">主端老客在独立端首次购买，计作独立端新客。进入渠道相同，购买历史可能不同。 <a class="noprint advance" href="#mac-cohorts">回看老客分层 ↓</a></p>
 <p class="foot">下面以马来西亚洗护商品为例，单独比较两类独立端首购。若已在独立端买过，另看留存和召回。</p>
 <div class="lanes"><article class="lane">
 <div class="lanehead"><div class="mini">路径 一　 / 　获客</div><h3>平台新客</h3><p>让从未在 TikTok Shop 买过的人完成首单</p></div>
@@ -1126,10 +1123,11 @@ body:has(#wx-full[open]){overflow:hidden}
 <p><b>先看人和时机。</b> 在同一市场，按品类估计补货时间。买家已经习惯主动复购，先试同款直达。到期后反复比较却没买，先查含运费到手价和配送。遇到缺货或售后未解决，先处理履约问题。</p>
 <p><b>按原因选优惠。</b> 常买的规格差一点才够门槛，先固定券额测门槛。平时就能达到门槛，固定门槛测不同券额。如果主要问题是运费，就把运费券纳入比较。券种要配合当地价格、币种和消费习惯。</p>
 <p><b>提前定好支出边界。</b> 明确谁出资、适用商品、有效期、单人次数、能否叠加和总额上限。把预计触达人数、按触达计算的核销率与每次平台承担金额相乘，先算预计支出，再用最坏情况下的核销成本校验预算。</p>
-<p><b>评估真实增量。</b> 同一层内保留无干预组和仅提醒组，再给相同提醒加券。用所有入组用户计算二购率。若群里人人都能转发券，要防止不同组互相影响，例如按群分组并按群分析。核销增长却没有可靠的额外购买，先停加码。</p>
+<p><b>评估真实增量。</b> 同一层内保留无干预组和仅提醒组，再给相同提醒加券。在原分组全体中比较月底购买率。核销增长却没有可靠的额外购买，先停加码。</p>
 <p><b>从二购看到次月。</b> 同月复购不重复计人。看停券后跨月留存和两端合计净贡献，排除订单提前或换入口。</p>
 <p class="cp-small">公开方法参考　<a href="https://seller-us.tiktok.com/university/essay?knowledge_id=1653522585323307" target="_blank" rel="noopener noreferrer">TikTok Shop 美国站商家定向券</a>说明商家可选客群、门槛与优惠形式。<a href="https://careersatdoordash.com/blog/doordash-smarter-promotions-with-causal-machine-learning/" target="_blank" rel="noopener noreferrer">DoorDash 促销实验</a>讨论在预算限制下按增量响应选优惠。这里只借鉴方法，独立端实际规则以当地业务为准。</p>
-</div></details><div class="tip good"><strong>应用到独立端 · 方案推演</strong>假设买家到了补货期，我会保留原体验组，另设同款提醒组、同款提醒加券组。前两组比较提醒的作用，后两组比较加券多带来的二购买家，再算每多一人要花多少钱。<a href="#million" class="story-entry noprint">看二购测算 ↑</a></div><section id="priority" class="proposal" aria-labelledby="priority-heading">
+</div></details>
+<section id="priority" class="proposal" aria-labelledby="priority-heading">
 <div class="section-title"><h2 id="priority-heading"><span class="index">07</span>迁移优先级</h2><span class="context">优先级随经营目标变化</span></div>
 <p class="topic">如果要配合主端导流，我先测谁？</p>
 <p class="lead">我会先找在主端看完测评下过单、临近补货又搜了同款却没买的人。用无券直达验证是不是找原规格太麻烦。快到补货期只说明可能会买，还不能说明值得发券。</p>
@@ -1146,11 +1144,52 @@ body:has(#wx-full[open]){overflow:hidden}
 <tr data-audience="4"><td>独立端已买过，近期只在主端买</td><td data-k="优先级与目标">单独看回访</td><td data-k="第一步动作">测试快捷复购或自选提醒，看停券后能否主动回来。</td><td data-k="为什么这样做">平台仍有交易，不能按全平台流失计算。</td></tr>
 </tbody></table></div>
 <p class="foot">前两类都限定主端近期买过、独立端未购。先单列稳定高频买家，再从其余人中筛选回搜未买者。是否也在 Shopee 比价，可通过访谈和同款对比核实。</p>
-<div class="spend"><h3>同样花 RM 300，独立端首购多 80 人和多 30 人，哪组更划算？</h3><p class="foot">马来西亚模拟，RM 为林吉特。每类随机分两组，1,000 人接受引导，1,000 人保留原体验。比较一个补货周期内两组的独立端首购人数和全平台贡献。</p>
-<div class="spendgrid"><div class="sample "><strong>主端稳定高频购买</strong><div class="newcount">独立端首购买家 <b>+80 人</b></div><div class="netline"><span>RM 240 − RM 300</span><b class="loss">净增 −RM 60</b></div></div><div class="sample winner"><strong>回搜同款却未购买</strong><div class="newcount">独立端首购买家 <b>+30 人</b></div><div class="netline"><span>RM 420 − RM 300</span><b class="green">净增 +RM 120</b></div></div></div>
-<p class="explain">两端合计贡献已扣除其他变动成本，再减本轮投入。高频组多了 80 名独立端首购买家，平台却少赚 RM 60。若差异可靠且未透支下期订单，我会优先给回搜未买组加预算。 <a class="noprint advance" href="#mac-budget">看补贴决策 ↓</a></p></div>
+<p class="foot">主端首购迁移和独立端老客回流分别看。要确认投入是否值得，再看两端合计的购买频次和净贡献。 <a href="#mac-budget">看老客预算决策 ↓</a></p>
 </section>
 <button class="sp-back noprint" type="button">收起这部分 ↑</button></details>
+<button class="sp-back noprint" type="button">收起这部分 ↑</button></details>
+<button class="sp-back noprint" type="button">收起这部分 ↑</button></details>
+</div><main class="wrap">
+<section id="old-mac" class="sp-part" aria-labelledby="sp-mac-h">
+<div class="section-title"><h2 id="sp-mac-h"><span class="index">02</span>老客 MAC 增长方案</h2><span class="context">TikTok Shop 独立端 · 策略推演</span></div>
+<p class="sp-focus">怎样用有限预算带回更多老客？</p>
+<p class="sp-intro">以下按自然月去重推演。老客指本月前在独立端买过的人。本月买一次或多次，都只计一人。</p>
+<div class="sp-equation" aria-label="老客 MAC 三个互斥来源"><strong>本月老客 MAC</strong><span>＝</span><b>上月新买家留存</b><span>＋</span><b>上月老买家留存</b><span>＋</span><b>更早买家的回流</b></div>
+<div class="mac-bridge"><strong>每组贡献的买家数 ＝ 月初人数 × 本月购买率</strong><p>月初，三组人的名单已经确定。本月能改变的是每组的购买率。</p></div>
+<div class="mac-steps" role="table" aria-label="从老客 MAC 的构成到增长决策">
+<div class="mac-row mac-cols" role="row"><b role="columnheader">三个决定</b><b role="columnheader">我先查什么</b><b role="columnheader">我会怎么做</b></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>01</i>先争取谁？</h3><p role="cell">分市场估算月底还差多少买家。区分是上月首购人数减少，还是留存率、回流率降低。</p><p role="cell">比较能触达的未购人数和购买率提升空间。<strong>同样的预算，先试预计能多带回买家的那组。</strong></p></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>02</i>用什么办法？</h3><p role="cell">结合品类的复购周期，看买家是还没到购买时间、到期没回访，还是回来后没下单。</p><p role="cell">没回访，试补货提醒。回来了没买，先查商品、配送和到手价。<strong>确认价格是阻力，再试补贴。</strong></p></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>03</i>要不要加预算？</h3><p role="cell">同类老客随机分组。和原策略比，月底多了多少买家？每多带回一人花了多少钱？</p><p role="cell"><strong>增量可靠、成本可接受才扩大。</strong>再看停券后是否继续买，以及主端和独立端合计的净贡献。</p></div>
+</div>
+<div class="mac-stance"><p><b>我的取舍</b>　如果改进购物体验已经能带回买家，加券却没有额外效果，我会保留改进，停掉这笔补贴。</p><a class="noprint" href="#mac-budget">看预算怎么分 ↓</a></div>
+<details class="sp-drawer" id="mac-cohorts"><summary><span>分人群看</span>怎样留住新老买家，召回沉默买家？</summary>
+<div class="mac-cohort-note"><p><b>先看市场所处阶段。</b> 独立端刚上线时，先比较同样观察期内的二购表现。积累完整购买历史后，再按当地品类的复购周期判断谁需要召回。</p>
+<dl class="mac-audiences">
+<div><dt>上月首次购买</dt><dd><strong>让第二次购买更容易。</strong> 按首购来源看签收、退款和售后。体验正常、又到了补货期的买家，可以从原订单直接买回同款。</dd></div>
+<div><dt>上月买过，此前也买过</dt><dd><strong>留住持续购买的人。</strong> 保障常买规格有货，提供常购清单或自选补货日。对本来就会买的人，先试便利服务，谨慎发券。</dd></div>
+<div><dt>更早买过，上月没买</dt><dd><strong>确认流失原因再召回。</strong> 先排除还没到复购期的人。仍在主端买的，核对换端价值。两端都沉默的，先解决上次未处理的问题，再试一次有针对性的召回。</dd></div>
+</dl>
+<p><b>没有历史数据时怎么选？</b> 先用同类市场或相近品类的表现估计范围，再做小规模对照。购买率最低的一组，未必是最容易改善的一组。</p></div>
+<button type="button" class="sp-back">收起这部分 ↑</button></details>
+<details class="sp-drawer" id="rollout"><summary><span>一个试点</span>买家又搜了上次买的洗发水，为什么没有下单？</summary>
+<article class="run-guide" id="pilot-plan" aria-labelledby="pilot-head">
+<div class="run-kicker">首轮试点　/　方案推演</div>
+<h3 id="pilot-head">买家又搜了上次买的洗发水，为什么没有下单？</h3>
+<p class="run-why">我会先选复购周期清楚、供货稳定的市场。只看上月在独立端首购、到补货期又搜过同款、本月还没下单的人。回搜说明可能有需求，能否带来额外购买还要验证。</p>
+<div class="run-flow">
+<div><b>先找出在哪一步放弃</b><p>和数分看搜索、商品页、结算到支付，结合用户反馈核实原因。缺货或配送异常，先请供给团队解决。</p></div>
+<div><b>先试不用券的办法</b><p>和产品团队把原订单里的规格、到手价和送达时间放在一起，方便直接买回。只向允许触达的人提醒一次。</p></div>
+<div><b>再试运费券能否多带回人</b><p>若确认运费影响下单，和资管约定单人限次、适用商品和预算上限。其他条件相同，只改变是否发券。</p></div>
+</div>
+<ol class="sp-lines">
+<li><b>怎样分组</b><p>在同一批符合条件的人中随机分四组。A 保留原体验，B 加提醒，C 在提醒里直达原规格，D 在 C 的基础上加运费券。各组同时开始，按原分组全体统计到月底。</p></li>
+<li id="pilot-check"><b>怎样读结果</b><p>B 和 A 比，看提醒的作用。C 和 B 比，看直达的作用。D 和 C 比，看券额外带回多少买家。再和 A 比，判断整套策略的增量。</p></li>
+<li><b>怎样决定投入</b><p>如果直达有效、加券无额外效果，就保留直达。券确实能多带回人，再用额外核销支出除以增量买家数，与其他人群的下一批成本比较。</p></li>
+</ol>
+<p class="sp-out"><b>扩量前再看两件事</b>　停券后，下个月还会不会买？把主端与独立端放在一起，扣掉补贴后平台是否多赚了钱？如果只换了下单入口或提前了购买时间，就收紧投入。</p>
+</article>
+<button type="button" class="sp-back">收起这部分 ↑</button></details>
 </section>
 <section id="meituan" class="sp-part" aria-labelledby="mt-heading">
 <div class="section-title"><h2 id="mt-heading"><span class="index">03</span>美团优选实战</h2><span class="context">企业微信 · 社群运营</span></div>
