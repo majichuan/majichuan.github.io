@@ -1,0 +1,298 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TikTok Shop 全球独立端 · 用户增长策略二面手册 | 马积川</title><style>*{box-sizing:border-box}
+:root{--ink:#172f4b;--dark:#102c49;--body:#2c445c;--light:#536d80;--teal:#066960;--mint:#e6f4ee;--ice:#edf4fa;--line:#cedce5;--b:#acbfce;--paper:#fff;--bg:#f5f7f8;--rust:#9b4a25;--nav:76px;--r:14px;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.68 "Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;text-wrap:pretty}
+button,a,summary,input{font:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a,button,summary,label{cursor:pointer}a{color:var(--teal);font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+button{background:transparent;color:var(--ink);border:0;padding:0}a:hover{color:#0a4c85}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #c36a24;outline-offset:3px}
+b,strong,h1,h2,h3,h4{color:var(--ink)}h1,h2,h3,h4,p,blockquote,figure,ul,ol{margin:0}h1,h2,h3,h4{line-height:1.4;text-wrap:balance}
+[hidden]{display:none!important}html{scroll-padding-top:calc(var(--nav) + 15px)}
+.cap{max-width:1240px;margin:auto;width:92%}
+header{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid var(--line)}
+.bar,.brand,nav,.sub,.identity,.foot,.tools,.rail,.seg,.casehead,.sectiontitle,.pagelinks{display:flex;align-items:center}
+.bar,.foot,.casehead,.rail,.pagelinks{justify-content:space-between;gap:12px}
+.bar{height:var(--nav)}
+.brand{gap:11px;color:var(--ink);font-size:21px;text-decoration:none;font-weight:730;line-height:1.3}
+.brand svg{width:38px;height:38px;flex:none}
+.brand small{font-size:15px;font-weight:500;color:var(--light);border-left:1px solid var(--b);padding-left:13px;margin-left:2px}
+nav{gap:4px}nav a{font-size:16px;white-space:nowrap;padding:10px 16px;text-decoration:none;color:#45617b;font-weight:650;border-radius:9px}
+nav a:hover,.seg button:hover,.btn:hover{background:#edf3f8}
+nav a[aria-current=page],.seg button[aria-pressed=true],.btn.solid{background:var(--dark);color:white}
+nav a span{font-size:13px;letter-spacing:.04em;font-weight:700;display:inline-block;margin-right:7px;opacity:.8}
+nav a[aria-current=page] span{color:#97ecdb;opacity:1}
+main{padding:30px 0 18px}
+section{animation:in .18s ease-out}
+@keyframes in{from{opacity:.65;transform:translateY(3px)}to{opacity:1;transform:none}}
+.sectiontitle{border-bottom:2px solid #335676;padding-bottom:14px;gap:15px;margin-bottom:21px}
+.sectiontitle span{background:var(--dark);color:#fff;display:inline-grid;place-items:center;font:bold 26px/1 Georgia,serif;min-width:53px;height:49px;border-radius:10px}
+h1{font-size:clamp(27px,2.4vw,35px);letter-spacing:.01em}.sectiontitle small{margin-left:auto;font-size:15px;color:#42637d;letter-spacing:.03em}
+h2{font-size:clamp(23px,2.12vw,30px)}h3{font-size:20px}h4{font-size:18px}
+.sub{gap:19px;justify-content:space-between;margin-bottom:18px}.sub p,.lead{font-size:18px;line-height:1.67;margin-top:7px;max-width:1010px}
+.hero{margin-bottom:20px;display:grid;grid-template-columns:minmax(0,1fr) 235px;align-items:center;gap:14px}
+.hero h2{font-size:clamp(27px,2.55vw,36px);margin-bottom:7px}.hero p{font-size:18px;max-width:930px}
+.hero svg{display:block;max-height:128px;width:100%}
+.formula{background:#152f4e;border-radius:var(--r);display:flex;align-items:center;padding:20px 27px;justify-content:space-between;gap:18px;margin:16px 0 19px;color:#fff}
+.formula b{font-size:21px;color:white;display:block}.formula small{font-size:15px;color:#c0d4e6;display:block;margin-top:1px}.formula i{font:24px/1 Georgia;color:#82d4c9}.formula>div:first-child b{color:#95ecda}
+.flow{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);background:var(--paper);overflow:hidden}
+.flow>article{min-width:0;padding:19px 21px;display:flex;flex-direction:column;position:relative;border-top:4px solid #335777}
+.flow>article+article{border-left:1px solid var(--line)}
+.flow>article:nth-child(2n){border-top-color:var(--teal);background:#f4fbf8}
+.flow p{margin:7px 0 10px}
+.flow .tag,.tag,.kicker{font-size:15px;letter-spacing:.04em;font-weight:700;color:var(--teal);display:block;margin-bottom:6px}
+.flow footer{color:var(--teal);font-size:16px;font-weight:650;border-top:1px solid var(--line);margin-top:auto;padding-top:10px}
+.verdict{background:var(--mint);border-left:4px solid var(--teal);padding:14px 20px;margin:16px 0 0;border-radius:0 10px 10px 0;color:#174b49}
+.verdict b{color:#005f54;margin-right:10px}.verdict.alt{background:var(--ice);border-color:#456f93;color:#294b69}.verdict.alt b{color:var(--dark)}
+.wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left}
+th,td{padding:12px 17px;vertical-align:middle;overflow-wrap:break-word}
+th{background:#203f5e;color:#fff;font-size:16px}tbody tr+tr{border-top:1px solid var(--line)}
+td:first-child{font-weight:700;color:var(--ink)}tr:nth-child(even){background:#f7fafc}td.accent{color:#095950;background:#eaf6f1}
+td .minor{margin-top:3px}
+.minor{color:var(--light);font-size:15px;line-height:1.6}
+.minor b{color:#3b536c}
+.em{color:var(--teal);font-weight:700}
+.divider{display:flex;align-items:center;gap:14px;color:var(--light);font-size:15px;font-weight:650;margin:25px 0 10px}
+.divider::after{content:"";background:var(--line);height:1px;flex:1}
+details{margin-top:10px;background:white;border:1px solid var(--line);border-radius:11px}
+summary{list-style:none;padding:14px 18px;display:flex;align-items:center;gap:14px;color:var(--ink);font-weight:650;line-height:1.55}
+summary::-webkit-details-marker{display:none}summary::after{content:"＋";margin-left:auto;color:var(--teal);font-size:22px;line-height:1;flex-shrink:0}
+summary span{font-size:15px;font-weight:700;color:var(--teal);padding-right:14px;border-right:1px solid var(--b);white-space:nowrap}
+summary:hover{color:var(--teal)}
+details[open]{border-color:#99b4c7}details[open]>summary{background:var(--ice);border-radius:10px 10px 0 0}details[open]>summary:after{content:"−"}
+.inner{padding:21px 23px}.inner>*+*,.stack>*+*{margin-top:14px}
+.inner .flow,.inner .wrap{font-size:16px}
+.inner>.verdict+.minor{margin-top:10px}
+.split{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.split>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.split p+h3,.split p+p{margin-top:10px}
+.split h3+p,.split h4+p{margin-top:6px}
+.rail{margin:17px 0 4px;flex-wrap:wrap}
+.btn,.seg button{display:inline-flex;justify-content:center;align-items:center;line-height:1.45;font-size:16px;font-weight:650;padding:9px 14px;border:1px solid var(--b);border-radius:8px;text-decoration:none;background:white;color:#204663;gap:6px}
+.btn.solid{border-color:var(--dark)}.btn.solid:hover{background:#204f72}.tools,.seg{gap:8px;flex-wrap:wrap}
+.seg button[aria-pressed=true]{border-color:var(--dark)}
+.foot{padding:21px 0 6px;flex-wrap:wrap;margin-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--light)}
+.foot a{text-decoration:none}.pagelinks{gap:16px}
+.feature{display:grid;grid-template-columns:1.9fr 1fr;gap:23px;align-items:center;background:var(--dark);color:#ecf4fa;padding:22px 25px;border-radius:var(--r);margin:16px 0}
+.feature h3{font-size:22px;color:#fff;margin:0 0 7px}.feature .tag{color:#99e4d4}
+.numbers{display:flex;justify-content:space-around;gap:14px;text-align:center}
+.numbers strong{display:block;color:#9ef1da;font-size:clamp(28px,2.75vw,42px);line-height:1.35;white-space:nowrap}.numbers span{font-size:15px}
+.photos{display:flex;align-items:center;gap:14px;flex-shrink:0;text-align:left;text-decoration:none;border-radius:11px;background:#fff;padding:8px 12px;border:1px solid var(--line);font-size:15px}
+.photos .mini{display:flex;gap:4px}.mini img{display:block;width:65px;height:55px;border:1px solid #dce5e8;border-radius:6px;object-fit:cover}
+.photos:hover{border-color:var(--teal)}
+.casehead{gap:16px;align-items:start;flex-wrap:wrap}
+.calc{background:#f5f9fc;border-radius:12px;padding:18px 20px;border:1px solid #d8e4ed}
+.calc p+p{margin-top:9px}.calc .seg{margin:12px 0}.calc h3{font-size:21px}
+.results{display:grid;gap:11px;grid-template-columns:repeat(2,minmax(0,1fr));margin:16px 0 10px}
+.results article{background:white;border:1px solid var(--line);border-radius:9px;padding:14px 18px}
+.results article.best{background:#e9f7f2;border-color:#598f86}.results strong{font-size:26px;color:var(--teal);display:block}
+.results h4{font-size:17px}.plot{height:7px;background:#dae5ea;margin:10px 0;border-radius:12px;overflow:hidden}.plot i{display:block;background:#688ca9;border-radius:12px;height:100%}.best .plot i{background:var(--teal)}
+.overline{font-size:15px;color:var(--rust);font-weight:650}
+.pick{font-weight:700;color:var(--ink);font-size:18px}
+.gallery{display:grid;grid-template-columns:220px 1fr;gap:20px}
+.thumbs{display:flex;flex-direction:column;gap:5px;align-self:start}
+.thumbs button{font-size:16px;line-height:1.45;font-weight:600;text-align:left;padding:10px;border-radius:7px;color:var(--ink)}
+.thumbs button:hover{background:#edf4fa}.thumbs button[aria-pressed=true]{background:#dff1ed;color:#09594c}
+select{font:inherit;padding:8px 12px;color:var(--ink);background:white;border:1px solid var(--b);border-radius:7px;width:100%}
+.gallery .views{display:flex;justify-content:space-evenly;gap:15px;align-items:flex-start;margin-top:12px}
+.views figure{flex:1;min-width:0;text-align:center}.views figcaption{font-size:15px;font-weight:650;color:var(--light);margin:6px 0}
+.shot{cursor:zoom-in;width:100%;display:block}.shot img{vertical-align:top;max-width:100%;max-height:470px;border-radius:10px;border:1px solid var(--line)}
+dialog{border:0;padding:0;border-radius:14px;overflow:hidden;background:#e7edf2;width:min(96vw,1040px);max-width:none;color:var(--ink)}
+dialog::backdrop{background:#0b223fd9}.viewer-head{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:11px 15px;background:white}
+.viewer-head b{margin-right:auto}.viewer{height:76vh;overflow:auto;text-align:center;overscroll-behavior:contain}
+.viewer img{max-width:100%;max-height:100%;display:block;margin:auto;cursor:zoom-in}.viewer.zoom img{width:min(100%,690px);max-height:none;cursor:zoom-out}
+.viewer.chat img{width:min(100%,425px);max-height:none}.viewer.chat.zoom img{width:min(100%,630px)}
+body:has(dialog[open]){overflow:hidden}
+.personal{--bg:#f6f6f2}.personal .brand small{color:#8b4427}.personal .sectiontitle small{color:#80523d}
+.say{background:#fff;border:1px solid var(--line);border-left:5px solid #24776e;border-radius:11px;padding:19px 23px;font-size:18px}
+.say p+p{margin-top:12px}.say b{color:var(--teal)}
+.threads{display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}
+.threads article{position:relative;min-width:0;border-top:3px solid var(--teal);background:white;padding:14px 16px;border-radius:6px}
+.threads article small{display:block;color:var(--teal);font-weight:600;font-size:15px;margin-top:7px}
+.threads article h3{font-size:18px;margin-bottom:4px}
+.threads article p{font-size:16px}
+.drill{padding:23px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}.drill h2{margin:15px 0}
+.timer{font:bold 35px/1.3 "Segoe UI",sans-serif;color:var(--teal);letter-spacing:.03em}
+@media(min-width:1100px) and (max-height:800px){
+ :root{--nav:66px}main{padding-top:19px}.sectiontitle{margin-bottom:16px;padding-bottom:10px}.hero{margin-bottom:10px}.hero svg{max-height:106px}
+ .flow>article{padding:14px 18px}.formula{padding:15px 23px;margin:12px 0 16px}
+ .sub{margin-bottom:13px}.divider{margin-top:18px}th,td{padding:9px 14px}.feature{padding:17px 22px;margin:12px 0}.verdict{padding:11px 16px;margin-top:12px}
+}
+@media(max-width:1110px){
+ .cap{width:94%}.brand small{display:none}nav a{padding:9px 12px}.hero{grid-template-columns:minmax(0,1fr) 175px}
+ .flow>article{padding:15px}.flow.quad,.threads{grid-template-columns:repeat(2,1fr)}
+ .flow.quad article:nth-child(3){border-left:none}
+ .feature{grid-template-columns:1.5fr 1fr;padding:20px}
+ .formula{gap:10px;padding:17px}.formula b{font-size:19px}
+ .personal nav a{padding:9px}.personal .brand{font-size:18px}
+}
+@media(max-width:920px){
+ :root{--nav:112px}.brand small{display:block;font-size:14px}
+ .bar{flex-direction:column;align-items:stretch;justify-content:center;gap:9px}
+ .brand{font-size:18px}.brand svg{width:31px;height:31px}
+ nav{justify-content:space-between}nav a,.personal nav a{flex:1;text-align:center;padding:7px 4px}
+ .hero{grid-template-columns:1fr}.hero svg{display:none}
+ .sub{display:block}.sub .photos{margin-top:12px}.gallery{grid-template-columns:165px 1fr}
+ .feature{grid-template-columns:1fr;gap:12px}.numbers{justify-content:flex-start;gap:30px;text-align:left}.numbers strong{display:inline;margin-right:7px}
+ .flow:not(.quad) h3{font-size:18px}
+ th,td{padding:10px 11px}.formula{flex-wrap:wrap}.formula small{font-size:14px}.formula b{font-size:18px}
+}
+@media(max-width:760px){
+ :root{--nav:98px;--r:11px}body{font-size:16px;line-height:1.65}
+ .cap{width:calc(100% - 32px)}.bar{gap:7px}
+ .brand{gap:8px}.brand small{padding-left:9px}
+ nav{gap:3px}nav a,.personal nav a{font-size:15px;padding:8px 0;border-radius:7px}nav a span{display:none}
+ main{padding:18px 0 12px}.sectiontitle{gap:10px;padding-bottom:11px;margin-bottom:17px}.sectiontitle span{height:38px;min-width:41px;font-size:22px}.sectiontitle small{display:none}
+ h1{font-size:24px}h2,.hero h2{font-size:23px}h3,.feature h3{font-size:19px}
+ .hero p,.sub p,.say,.lead{font-size:16px}.hero,.sub{margin-bottom:14px}
+ .flow,.flow.quad,.threads,.results,.split,.gallery{grid-template-columns:1fr}.flow>article+article{border-left:none;border-top:1px solid var(--line)}
+ .flow .tag{margin-bottom:4px}.flow p{margin:6px 0}.flow footer{font-size:15px;border-top:0;padding-top:1px}
+ .formula{display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+ .formula>div:first-child{grid-column:1/-1;border-bottom:1px solid #54738e;padding-bottom:8px}.formula>div:first-child b{font-size:20px}
+ .formula b,.formula small{display:inline}.formula small{margin-left:9px}.formula b{font-size:17px}
+ .formula i{font-size:21px}
+ .wrap{overflow:visible}table,tbody,tr,td{display:block;width:100%}colgroup{display:none}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{padding:12px 14px}tr:first-child{border-radius:11px 11px 0 0}tr:last-child{border-radius:0 0 11px 11px}
+ td,td.accent{background:transparent;padding:0}
+ td+td{margin-top:8px}td:first-child{font-size:17px}
+ td+td:before{display:block;content:attr(data-k);color:var(--teal);font-weight:650;font-size:14px}
+ .divider{margin-top:18px}summary{padding:13px 12px;gap:8px;font-size:16px;align-items:baseline}summary span{padding-right:8px;font-size:14px}
+ summary:after{font-size:17px}.inner,.calc,.feature,.say,.drill{padding:14px}
+ .verdict{padding:12px 14px}.split{gap:13px}.split>div+div{border-left:0;padding:14px 0 0;border-top:1px solid var(--line)}
+ .thumbs{display:grid;grid-template-columns:repeat(3,1fr)}.thumbs button{font-size:15px;padding:8px;text-align:center}
+ .gallery .views{gap:6px}.gallery{gap:10px}.views figcaption{font-size:14px}.btn,.seg button{font-size:15px;padding:9px 11px}
+ .feature .numbers{gap:16px}.numbers strong{display:block}.mini img{width:51px;height:46px}
+ .photos{padding:7px 9px;gap:9px}.foot{margin-top:20px}.pagelinks{width:100%}
+ .minor{font-size:14px}.results{gap:8px}.results article{padding:11px 13px}
+ .viewer-head{font-size:14px;padding:8px}.viewer-head button{flex-shrink:0}
+}
+@media(max-width:430px){.personal nav a{font-size:14px}.personal .brand small{font-size:13px}
+ .personal nav{gap:1px}.personal .tools{gap:6px}.personal .btn{font-size:14px}.photos .mini img{width:43px;height:40px}}
+@media(max-width:370px){.cap{width:calc(100% - 22px)}nav a,.personal nav a{font-size:13px}.brand small{font-size:13px}.personal .brand{font-size:16px}h1{font-size:22px}.photos .mini img{width:37px}.thumbs button{padding:6px 3px}.formula small{display:block;margin:0}.personal .brand small{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media print{body{background:#fff!important;font-size:11pt}header,.foot,.btn,.seg,.tools,.photos,.divider,dialog,details:not([open]),.rail{display:none!important}main{padding:0}.cap{width:100%}section[hidden],section{display:block!important;animation:none;break-after:page}section:last-child{break-after:auto}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}tr,.feature,.flow,.formula,.verdict{break-inside:avoid}}.flow.quad{--n:4}.gallery>div{min-width:0}.flow footer{letter-spacing:.01em}.feature .numbers span{display:block}.formula small{line-height:1.5}.timer.expired{color:#a84517}.rail+.say{margin-top:10px}main>section .foot a:hover{text-decoration:underline}.minor+p{margin-top:8px}.say+details,.threads+.say{margin-top:14px}
+@media(max-width:760px){.viewer.zoom img, .viewer.chat.zoom img{max-width:none;width:155%}.numbers{justify-content:space-evenly}.feature .numbers{text-align:center}.photos{width:fit-content}td.accent{color:var(--body)}.flow>article:nth-child(2n){border-top:2px solid var(--teal)}.flow>article:nth-child(3){border-top:2px solid #335777}}
+@media(min-width:761px) and (max-width:920px){.personal nav a,.bar nav a{font-size:15px}.formula b{font-size:17px}.formula{gap:6px}.formula small{font-size:13px}}
+#budget .flow footer span{display:block;font-weight:500;color:var(--body);margin-bottom:3px;font-size:16px}
+@media(max-width:760px){#questionTabs{display:grid;grid-template-columns:1fr 1fr}#questionTabs button{padding-inline:6px}.threads article small{margin-top:3px}.threads article{padding:11px 13px}.threads{gap:7px}.threads article h3{margin:0}}
+@media(min-width:1100px) and (max-height:800px){.personal .say{line-height:1.58;padding:14px 20px}.say p+p{margin-top:8px}.personal .rail{margin-top:12px}#meituan .feature{padding-block:15px}.personal .threads article{padding-block:11px}}
+@media(min-width:761px) and (max-width:1110px){.personal .brand small{display:inline-block;font-size:13px}}
+</style></head><body class="present"><header><div class="cap bar"><a class="brand" href="#role"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#142f50"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M10 15h22l1 18H9z"/><path d="M15 17v-5a6 6 0 0 1 12 0v5"/><path stroke="#81e5cd" d="m14 28 6-6 3 3 5-6"/></g></svg>TikTok Shop<small>用户增长策略　·　马积川</small></a><nav aria-label="章节"><a href="#role"><span>01</span>岗位理解</a><a href="#growth"><span>02</span>增长方案</a><a href="#meituan"><span>03</span>增长实战</a><a href="#budget"><span>04</span>实验与预算</a></nav></div></header><main class="cap"><section id="role" aria-labelledby="title0"><div class="sectiontitle"><span>01</span><h1 id="title0">岗位理解</h1><small>TikTok Shop　/　全球独立端用户增长策略</small></div><div class="hero"><div><h2>第一单从哪里来，下一次为什么还会回来？</h2><p>用户主动找货、比价、补货时，独立 App 要成为他们会想到的购物入口。市场刚起步，我会先验证<b>站外流量能否在端内成交</b>，再看这些买家下个月是否愿意主动回来。</p></div><svg viewBox="0 0 235 128" aria-hidden="true"><path d="M10 109h213" stroke="#b7cad9" stroke-width="2"/><path d="M60 52C131-29 218 18 199 82" fill="none" stroke="#78aea5" stroke-width="2" stroke-dasharray="3 6"/><g transform="rotate(-9 62 65)"><rect x="25" y="12" width="69" height="99" rx="12" fill="#c1ceda"/><rect x="22" y="8" width="69" height="99" rx="11" stroke="#1f425d" fill="white" stroke-width="4"/><path d="M48 15h17" stroke="#1f425d" stroke-width="3" stroke-linecap="round"/><rect x="31" y="25" width="51" height="48" rx="6" fill="#dbefe9"/><circle cx="56" cy="49" r="14" fill="#10675e"/><path d="m53 42 10 7-10 7z" fill="white"/><path d="M33 83h48M33 91h27" stroke-width="4" stroke-linecap="round" stroke="#9fbccc"/></g><path d="M137 55h65l7 53h-78z" fill="#126e66"/><path d="M202 55l15 53h-12z" fill="#193955"/><path d="M154 62V43a15 15 0 1 1 30 0v19" stroke="#1f425d" stroke-width="4" fill="none"/><circle cx="169" cy="83" r="13" fill="#fff"/><path d="m162 83 5 5 9-11" stroke="#096659" stroke-width="3" fill="none"/><circle cx="111" cy="63" r="17" fill="#fff3dd" stroke="#cc8330"/><path d="M102 63h17l-6 6m6-6-6-6M208 25h12m-6-6v12M103 27h10m-5-5v10" stroke="#ab5b20" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+<div class="formula" aria-label="独立端本月去重购买人数的拆解"><div><b>独立端本月 MAC</b><small>按月去重的购买人数</small></div><i>＝</i><div><b>本月首购买家</b><small>首次在独立端购买</small></div><i>＋</i><div><b>上月买家留存</b><small>上月买过，本月又买</small></div><i>＋</i><div><b>更早买家回流</b><small>上月没买，本月再次购买</small></div></div>
+<div class="flow"><article><span class="tag">01　获客与首购</span><h3>先看哪批人带着需求来</h3><p>按市场和来源追踪从点击到支付的全过程。用户想买同款却找不到，先修商品路径。能稳定成交，再扩大获客。</p><footer>→ 比较每多一名首购买家的成本</footer></article><article><span class="tag">02　留存与召回</span><h3>再看谁愿意回来买</h3><p>上月新买家看首单体验和第二次需求，老买家看日常购买周期，更早的买家先查中断原因。</p><footer>→ 看下个月多留住、唤回多少人</footer></article><article><span class="tag">03　平台价值</span><h3>最后看交易有没有增加</h3><p>主端买家第一次在独立端下单，算独立端新客。两端合并看，可能只是换了入口，还要核对补贴和获客开支。</p><footer>→ 验证两端合计的增量净贡献</footer></article></div>
+<div class="verdict"><b>判断标准</b>同一买家月内再买一次，订单数增加，MAC 仍只计一人。次月再买，才计入次月留存。</div>
+<div class="divider">独立端的价值与衡量方式</div>
+<details id="value"><summary><span>用户与平台</span>没有额外补贴，为什么值得多装一个购物 App？</summary><div class="inner"><div class="wrap"><table><colgroup><col style="width:15%"><col style="width:28%"><col style="width:30%"><col style="width:27%"></colgroup><thead><tr><th scope="col">角度</th><th scope="col">买家得到什么</th><th scope="col">平台为什么值得做</th><th scope="col">如何验证</th></tr></thead><tbody><tr><td data-k="角度">购物体验</td><td data-k="买家得到什么">打开就能搜同款、选规格，少找一次商城入口，减少无关内容干扰。</td><td data-k="平台为什么值得做" class="accent">缩短从明确需求到支付的路径，尤其适合赶时间的补货。</td><td data-k="如何验证">与主端商城直达同款比较，观察找货耗时和支付率。</td></tr><tr><td data-k="角度">购物品牌</td><td data-k="买家得到什么">比价时多一个备选，能直接比较到手价、配送和售后。</td><td data-k="平台为什么值得做" class="accent">让买家想购物时就想到 TikTok Shop，有机会与 Shopee 等平台争取订单。</td><td data-k="如何验证">看无推送时的主动搜索和复购，结合调研了解选择原因。</td></tr><tr><td data-k="角度">主动触达</td><td data-k="买家得到什么">自选到货或降价提醒，一点就回到关注的商品。</td><td data-k="平台为什么值得做" class="accent">按用户授权和购物节奏召回，减少对内容消费的干扰。</td><td data-k="如何验证">对比不提醒组的购买人数，同时看关闭通知和卸载。</td></tr><tr><td data-k="角度">买家覆盖</td><td data-k="买家得到什么">平时很少刷视频，也能直接使用购物服务。</td><td data-k="平台为什么值得做" class="accent">用购物需求吸引内容主端低活跃或从未购买的人。</td><td data-k="如何验证">看这群人跨端去重后的平台首购与次月留存增量。</td></tr></tbody></table></div><div class="verdict alt"><b>需要验证的假设</b>对已经习惯用主端商城的人，省一次点击可能抵不过安装成本。把主端直达同款也放进对照，比较从最初触达到最终支付的结果。</div></div></details>
+<details id="scope"><summary><span>指标口径</span>跨市场怎么判断增长质量？</summary><div class="inner"><div class="split"><div><h3>先在同一市场比较</h3><p>按当地自然月、统一的有效支付和退款口径统计。分别看各来源的首购、留存和回流，再看变化来自用户行为还是渠道占比变化。</p></div><div><h3>同时看用户规模和支付表现</h3><p>规模看月购买人数，交易表现再拆购买频次和客单价。比较两端去重后的买家与扣除获客、补贴、履约等成本后的贡献，核对是否有新生意。</p></div></div><p class="minor">以上是用于分析的指标拆解。各市场的成交认定、跨端身份匹配和成本归属，落地前需与数分和财务统一。</p></div></details><div class="foot"><span>马积川　/　TikTok Shop 用户增长策略</span><div class="pagelinks"><a href="#growth">增长方案 →</a></div></div></section>
+<section hidden id="growth" aria-labelledby="title1"><div class="sectiontitle"><span>02</span><h1 id="title1">独立端增长方案</h1><small>站外获客　/　首购承接　/　留存复购</small></div><div class="sub"><div><h2>先验证首购，再决定下一笔钱投在哪里</h2><p>先选一个库存和配送稳定的品类，找出哪些人想买、卡在哪里、下次会不会再来。</p></div></div>
+<div class="wrap"><table><colgroup><col style="width:17%"><col style="width:35%"><col style="width:48%"></colgroup><thead><tr><th scope="col">核心问题</th><th scope="col">我会先判断什么</th><th scope="col">对应的运营动作</th></tr></thead><tbody><tr><td data-k="核心问题">01　先争取谁？</td><td data-k="我会先判断什么">谁有明确需求？哪个渠道有机会低成本带来新买家？</td><td data-k="对应的运营动作" class="accent">小规模测试站外搜索广告和达人同款推荐，主端导流单独核算。各渠道分别看增量首购成本。</td></tr><tr><td data-k="核心问题">02　哪里没买成？</td><td data-k="我会先判断什么">用户原本就不想买，还是进来后找不到、买不了？</td><td data-k="对应的运营动作" class="accent">从点击追到支付，排查同款丢失、缺货、运费和支付失败。优先解决能挽回最多买家的问题。</td></tr><tr><td data-k="核心问题">03　谁会再来？</td><td data-k="我会先判断什么">买家没到补货时间，还是上次体验有问题？</td><td data-k="对应的运营动作" class="accent">新客看首单履约，活跃老客给便捷复购入口，沉默买家先排除售后问题，再试提醒或券。</td></tr><tr><td data-k="核心问题">04　要不要加钱？</td><td data-k="我会先判断什么">同样投入，扩大流量和改善转化各能多带来多少买家？</td><td data-k="对应的运营动作" class="accent">各自对照原方案。成本可接受、次月还能留住就分批扩大。下一批变贵时，重新比较去向。</td></tr></tbody></table></div>
+<div class="verdict"><b>我会先做的事</b>走一遍从站外广告到下单的路径。安装后若要重新找商品，先做同款直达。若购买顺畅、获客成本可控且库存充足，再扩大投放。</div>
+<div class="divider">从判断到落地</div>
+<details id="acquisition"><summary><span>获客渠道</span>站外从哪里找人，哪些渠道值得放大？</summary><div class="inner"><div class="wrap"><table><colgroup><col style="width:23%"><col style="width:29%"><col style="width:48%"></colgroup><thead><tr><th scope="col">渠道</th><th scope="col">优先触达的人</th><th scope="col">怎么做，何时扩大</th></tr></thead><tbody><tr><td data-k="渠道">站外搜索与广告</td><td data-k="优先触达的人">搜具体型号、品类或优惠的人</td><td data-k="怎么做，何时扩大" class="accent">用同款、到手价和可送达时间匹配搜索意图。先试少量关键词，核对新增支付后再拓词。</td></tr><tr><td data-k="渠道">商家与达人合作</td><td data-k="优先触达的人">已看过测评、正在比较的人</td><td data-k="怎么做，何时扩大" class="accent">让商家或达人把真实试用内容连到对应商品。按来源核对支付、履约和退款，淘汰只有点击的合作。</td></tr><tr><td data-k="渠道">主端导流</td><td data-k="优先触达的人">主端看过或买过同款的人</td><td data-k="怎么做，何时扩大" class="accent">保留规格和商品上下文，比较直接在主端购买与引导安装两条路径的跨端净收益。</td></tr><tr><td data-k="渠道">自然发现</td><td data-k="优先触达的人">主动搜索购物服务的人</td><td data-k="怎么做，何时扩大" class="accent">用当地语言解释选品和履约优势，优化应用商店页面。通过分地区测试区分自然增量和广告替代。</td></tr><tr><td data-k="渠道">老带新</td><td data-k="优先触达的人">已有良好履约体验的买家及其朋友</td><td data-k="怎么做，何时扩大" class="accent">先确保有人愿意推荐，再试分享同款。受邀人完成有效首购后兑现奖励，扣除作弊和自然转介绍。</td></tr></tbody></table></div><div class="verdict alt"><b>优先级会变化</b>先限定能准时送达的区域。若首购流失集中，先改善承接。若搜索订单稳定，到手价和送达时间有竞争力，再拓展相邻地区。</div></div></details>
+<details id="landing"><summary><span>首购承接</span>从一条同款广告到支付成功，团队怎么一起改？</summary><div class="inner"><p><b>假设用户点了蓝色运动鞋的广告。</b> 安装后打开首页，搜索只找到相似款。即便发了券，用户仍可能去别处买。先找流失发生在哪一步。</p><div class="flow"><article><span class="tag">01　定位损失</span><h3>从广告点击追到支付</h3><p>我和数分按来源拆开安装、首开、同款到达、加购、结算与支付。结合用户反馈，找到人数损失大、改善空间也大的环节。</p><footer>→ 找出值得先修的一步</footer></article><article><span class="tag">02　解决问题</span><h3>让用户接着买刚看过的鞋</h3><p>产品保留商品与规格，供给确认库存和配送，搜索与算法在缺货时给可替代款，明确标出差异和到手价。</p><footer>→ 优先验证同款直达</footer></article><article><span class="tag">03　验证效果</span><h3>比较两条路径的首购</h3><p>同一渠道在跳转前随机分组，流量、价格和券政策一致。对照原路径，看所有分组用户的有效首购率，含未安装者。</p><footer>→ 看多带来的买家和退款</footer></article></div><p class="minor">先单独测试跳转改动。若到达率上升而支付没有增长，回查运费、支付方式和商品竞争力，逐项验证。</p></div></details>
+<details id="retention"><summary><span>老客 MAC</span>留住上月新客、稳住老客、找回更早的买家</summary><div class="inner"><p><b>本月老客 MAC ＝ 上月首购买家本月留存 ＋ 上月老买家本月留存 ＋ 更早买家本月回流。</b> 每人只归一组。月中优先看本月还未购买的人。</p><div class="wrap"><table><colgroup><col style="width:23%"><col style="width:33%"><col style="width:44%"></colgroup><thead><tr><th scope="col">先争取谁</th><th scope="col">为什么还没回来</th><th scope="col">优先尝试什么</th></tr></thead><tbody><tr><td data-k="先争取谁">上月首购买家</td><td data-k="为什么还没回来">首单体验和预期是否一致？促销结束后还有购买理由吗？</td><td data-k="优先尝试什么" class="accent">先排查送达和退款。对满意且有复购需求的人，测试同款再买或相关搭配。</td></tr><tr><td data-k="先争取谁">上月老买家</td><td data-k="为什么还没回来">与个人和品类的正常补货周期相比，是否有推迟迹象？</td><td data-k="优先尝试什么" class="accent">自然回购者保留便捷入口。到期未买者，在授权下试提醒和原规格直达。</td></tr><tr><td data-k="先争取谁">更早的买家</td><td data-k="为什么还没回来">是需求暂歇、缺货、价格，还是上次服务出过问题？</td><td data-k="优先尝试什么" class="accent">优先联系近期又搜索或加购的人。有货再提醒，运费确实是阻力再测试运费券。</td></tr></tbody></table></div><div class="verdict"><b>把判断落到实验</b>同一层内随机分为常规体验、加提醒、提醒加原规格直达、再加运费券四组。相邻对比，分别判断提醒、路径、券的贡献。样本有限时先测最大疑点。</div><p><a href="#budget">看有限预算下的四个判断 →</a></p></div></details>
+<details id="tradeoff"><summary><span>资源取舍</span>同样投入 1 万美元，买流量还是改首购？</summary><div class="inner"><div class="calc"><div class="casehead"><h3>同一市场，两个独立的投资选项</h3><span class="overline">模拟推演 · 非内部数据</span></div>
+<p>甲用 1 万美元增投广告，预计净增 1 万名未购访客，首购率 5%。乙用等值产研和运营资源，预计让原有 5 万名未购访客的首购率从 5% 提到 5.8%。</p>
+<div class="seg" id="choice" role="group" aria-label="切换判断目标"><button type="button" aria-pressed="true">当月增量首购</button><button type="button" aria-pressed="false">次月留存买家</button><button type="button" aria-pressed="false">三个月累计首购</button></div><div id="choiceOut" aria-live="polite"></div></div>
+<p><b>什么时候改选？</b> 只看当月首购，乙从 5% 提到 6% 就能追平甲。若上线延迟、可覆盖人数不足，或乙的效果衰减，就按实际覆盖重新计算。</p>
+<div class="split"><div><h3>怎样验证甲</h3><p>在可比区域或合适的随机人群中，比较增投与维持原投放。扣除原本会自然到来的买家，评估广告带来的额外支付。</p></div><div><h3>怎样验证乙</h3><p>在原有同源流量中随机比较新旧路径。若暂时开发不了，先试简版直达，测算能覆盖多少人、改善多少才值得投入。</p></div></div>
+<p class="minor">两项都和各自基线比。统一投入、观察期、有效支付定义及资源机会成本。次月看初始分组里同时完成首购和次月购买的净增人数，避免只比较成交者的留存率。</p></div></details>
+<details id="roadmap"><summary><span>落地节奏</span>入职前三个月，怎么逐步做出判断？</summary><div class="inner"><div class="flow"><article><span class="tag">01　第一个月</span><h3>查明流量损失</h3><p>与数分统一口径，拆到市场、渠道和品类，走完高损失路径，核对库存与用户反馈。</p><footer>→ 选一处优先解决的损失</footer></article><article><span class="tag">02　第二个月</span><h3>分开验证两种投入</h3><p>与投放和产品分别验证小额引流与首购改进。按受影响人数、成本和上线周期比较，保留对照。</p><footer>→ 给出首轮资源建议</footer></article><article><span class="tag">03　第三个月</span><h3>看留存，再扩量</h3><p>跟踪已有足够观察期的买家，复查跨端收益、退款和边际成本。先在相似市场复验，再推广。</p><footer>→ 明确哪些继续、哪些暂停</footer></article></div></div></details><div class="foot"><span>马积川　/　TikTok Shop 用户增长策略</span><div class="pagelinks"><a href="#role">← 岗位理解</a><a href="#meituan">增长实战 →</a></div></div></section>
+<section hidden id="meituan" aria-labelledby="title2"><div class="sectiontitle"><span>03</span><h1 id="title2">个人增长实战</h1><small>美团优选　/　好未来 · 学而思网校</small></div><div class="sub"><div><h2>美团优选 · 不加推送，怎样让更多人买？</h2><p>团队运营企微村群、城市群和个人号。我先后负责两类群的促活与转化，通过小程序卡片推送补贴活动、商品合集和算法推荐的单品。</p></div><button class="photos" data-img="19" data-name="美团优选 · 企微城市群" type="button"><span class="mini"><img data-preview="4" alt=""><img data-preview="17" alt=""><img data-preview="7" alt=""></span><b>查看群聊长图 ↗</b></button></div>
+<div class="feature"><div><span class="tag">村群实验　·　全天推送次数不变</span><h3>把两次推送挪到上午，让想买的人及时看到</h3><p>消息集中在下午，团长反馈上午也有人要买。我据此推动产研一起测试，上午 8 点、10 点各发一次。</p></div><div class="numbers"><div><strong>+10.8%</strong><span>村群 UV 约提升</span></div><div><strong>+15.9%</strong><span>村群 DTU 约提升</span></div></div></div>
+<div class="flow"><article><span class="tag">01　决定推几次</span><h3>多发的收益能持续吗？</h3><p>和产品、算法分档测试频次。多一次能多带回买家且退群可控，才考虑加量。打扰成本上升，就先优化现有场次。</p><footer>→ 用新增购买和退群决定是否提频</footer></article><article><span class="tag">02　提高每次效果</span><h3>同一活动还能怎么改？</h3><p>调整打卡时段、头图和奖励节奏，吸引用户回来。再改落地页商品池和分层配券，让点进来的人买得到。</p><footer>→ 看次均访客和访购率</footer></article><article><span class="tag">03　替换低效内容</span><h3>新玩法值得占一次推送吗？</h3><p>固定总次数，用夜市等新合集替换表现靠后的内容。看单场效率，也看全群当天去重买家，检查是否挤占其他场次。</p><footer>→ 根据全群表现决定是否保留</footer></article></div>
+<div class="verdict"><b>我的目标</b>控制费率和退群，看日访问人数（DAU），最终提高渠道日支付人数（DTU）。实验增幅限于村群渠道。</div>
+<div class="divider">补贴运营、策略实验与获客经历</div>
+<details id="play"><summary><span>单场优化</span>拿打卡做例子，怎样从回访做到购买？</summary><div class="inner"><div class="wrap"><table><colgroup><col style="width:23%"><col style="width:48%"><col style="width:29%"></colgroup><thead><tr><th scope="col">用户在哪一步停下</th><th scope="col">我的判断与动作</th><th scope="col">我会看什么</th></tr></thead><tbody><tr><td data-k="用户在哪一步停下">没点进来</td><td data-k="我的判断与动作">卡片头图和文案把今天能领什么说清楚，测试触达时段。</td><td data-k="我会看什么" class="accent">同等触达下的点击率与次均 UV。</td></tr><tr><td data-k="用户在哪一步停下">来了一次没再来</td><td data-k="我的判断与动作">打卡第 4 天和连续第 7 天设置更高奖励，进度提示让用户知道下一次回访能得到什么。</td><td data-k="我会看什么" class="accent">连续打卡、次日回访和后续购买。</td></tr><tr><td data-k="用户在哪一步停下">领完券没有买</td><td data-k="我的判断与动作">调整落地页商品池，优先让用户看见适用、买得起、有库存的商品。把普发券改为按标签分层配置。</td><td data-k="我会看什么" class="accent">访购率、实际核销支出和群内去重 DTU。</td></tr></tbody></table></div><p><b>我的分工</b>　运营侧能直接配置主题、文案、券和商品池。阶梯奖励、福利站等功能需要把需求交给产品并跟进上线。算法选品由算法同学实现，我负责提供业务判断、评估推送表现。</p><div class="verdict alt"><b>三类补贴玩法</b>打卡培养回访，福利日让用户形成固定的购物预期，抽奖用少量大奖吸引参与，通常配置小额券。福利站把活动和商品集中在同一入口。</div></div></details>
+<details id="fee"><summary><span>分层配券</span>费率接近上限，DTU 又落后怎么办？</summary><div class="inner"><div class="flow"><article><span class="tag">01　用户</span><h3>谁需要什么样的券？</h3><p>结合购买频次、近期状态和优惠敏感度。以历史购物篮估算门槛是否够得着，再调面额。高频且平时少用券的用户先试轻激励。</p><footer>→ 调门槛、面额与覆盖人群</footer></article><article><span class="tag">02　经营</span><h3>钱花在哪一层？</h3><p>按与财务对齐的周期费率和 DTU 目标，拆开看核销人数、单次补贴和成交表现。先减低效投放，避免各组一起收紧。</p><footer>→ 优先保留有效的购买转化</footer></article><article><span class="tag">03　增量复盘</span><h3>哪些钱值得留下？</h3><p>进一步验证时，在同类用户中保留对照。高核销也可能补给了原本会买的人，比较各组额外带回的支付人数。</p><footer>→ 把预算留给能改变决定的人</footer></article></div><p><b>临近考核期</b>　提前与财务核对原先的量、价和核销假设，说明守住原费率会留下多少目标缺口、调整费率预期能换来多少购买。未重新确认前沿用原上限。</p></div></details>
+<details id="examples"><summary><span>推送实物</span>三类小程序卡片与落地页</summary><div class="inner"><div class="gallery"><div class="thumbs" role="group" aria-label="内容形式"><button aria-pressed="true">福利活动</button><button aria-pressed="false">商品合集</button><button aria-pressed="false">单品推荐</button></div><div class="stack"><select id="examplesMenu" aria-label="选择卡片"></select><div id="exampleText" aria-live="polite"></div><div class="views" id="views"></div></div></div><p class="minor">点击图片放大。卡片和落地页按活动类型对应，可能来自不同日期。只保留卡片的活动单独展示。</p></div></details>
+<details id="evidence"><summary><span>策略实验</span>固定福利日与多活动推荐，为什么策略不同？</summary><div class="inner"><div class="split"><div><h3>村群福利日 · 人工定时</h3><p>我设计人工定时、算法推送与对照三组实验。人工定时组相对对照组，群均 DTU 的双重差分结果为 <b>+8.77%</b>。固定时间本身可能是用户预期的一部分。</p></div><div><h3>城市群多活动 · 算法匹配</h3><p>我主导推动算法推活动上线。20% 放量实验中，算法组相对人工组的触达购买率提升 <b>7.9%</b>。多个活动竞争同一场次时，人群偏好更有区分度。</p></div></div><div class="verdict alt"><b>策略选择</b>一个要让人记得什么时候来，一个要选出此刻更匹配的内容。两项实验各有对照，分别支撑两种场景下的选择。</div></div></details>
+<details id="tal"><summary><span>好未来</span>从零搭建 800 万人企微用户池，怎样判断获客质量？</summary><div class="inner"><div class="split"><div><h3>先把流量接住</h3><p>在学而思网校，我参与团队从零搭建 <b>800 万人</b>的企微用户池。围绕百万日活产品的资源位、跳转、添加企微逐步优化，也参与企微个人号裂变获客。</p></div><div><h3>再找到值得重点服务的人</h3><p>在分层转化项目中，高意向人群占流量的 <b>25%</b>，贡献 <b>85%</b> 的转化。这个分布提示我们要按意向配置跟进资源。</p></div></div><div class="verdict"><b>迁移到独立端</b>把“入口到加企微”换成“渠道点击到有效首购”。先找哪类流量能走完，再用对照验证额外投入是否值得。</div></div></details><div class="foot"><span>马积川　/　TikTok Shop 用户增长策略</span><div class="pagelinks"><a href="#growth">← 增长方案</a><a href="#budget">实验与预算 →</a></div></div></section>
+<section hidden id="budget" aria-labelledby="title3"><div class="sectiontitle"><span>04</span><h1 id="title3">实验与预算</h1><small>独立端老客 MAC　/　补贴决策</small></div><div class="sub"><div><h2>预算有限，下一笔补贴应该给谁？</h2><p>先选往月在独立端买过、本月还没买的老客。估算券改变了多少购买决定，再分配预算。</p></div></div>
+<div class="flow quad"><article><span class="tag">01　Uplift</span><h3>发券能提高多少购买率？</h3><p>同类人随机分组，提醒相同，比较有券和无券的月购买率差。模型再用发券前的特征预测差值。</p><footer><span>识别更可能被券打动的人</span>→ 补贴谁</footer></article><article><span class="tag">02　增量成本</span><h3>多带回一名买家花多少？</h3><p>用额外实付补贴除以增量买家数。原本会买的人核销的券也算支出。只在增量可信且为正时比较。</p><footer><span>对照买家贡献判断是否划算</span>→ 优先补贴谁</footer></article><article><span class="tag">03　人群规模</span><h3>这批人还能带来多少增长？</h3><p>用剩余可覆盖人数乘预期购买率增量，估算还能带回多少人。再按预计核销支出估算预算上限。</p><footer><span>估算增量人数与预算上限</span>→ 分配多少预算</footer></article><article><span class="tag">04　边际成本</span><h3>再投一批，还划算吗？</h3><p>比较下一批多花的钱能换来多少买家。其他组更便宜时转投，所有组都超过可接受成本时停手。</p><footer><span>比较下一批买家的成本</span>→ 继续、换组或停止</footer></article></div>
+<div class="verdict"><b>目标决定排序</b>名额有限看每次触达的增量，预算有限看下一批的增量成本，追求收益看两端合计的增量净贡献。</div>
+<div class="verdict alt"><b>放大前再检查</b>停券后是否还会回来？有没有把下个月的订单提前，或把主端订单搬到独立端？保留对照，追踪后续复购、退款和两端合计贡献。</div>
+<div class="divider">一笔预算的两种选择与验证方法</div>
+<details id="mac-budget"><summary><span>补贴模拟</span>同样 1 万美元，为什么换一个目标就会换一批人？</summary><div class="inner"><div class="casehead"><h3>先比较成本，再看人群容量</h3><span class="overline">独立端老客 · 纯模拟，非实际市场表现</span></div><div class="wrap"><table><colgroup><col style="width:28%"><col style="width:21%"><col style="width:16%"><col style="width:17%"><col style="width:18%"></colgroup><thead><tr><th scope="col">人群与干预</th><th scope="col">购买率变化</th><th scope="col">每多一名买家</th><th scope="col">剩余可覆盖人数</th><th scope="col">预计增量上限</th></tr></thead><tbody><tr><td data-k="人群与干预">泰国 · 待支付用户发运费券</td><td data-k="购买率变化">6% → 10%（+4 个百分点）</td><td data-k="每多一名买家" class="accent">2 美元</td><td data-k="剩余可覆盖人数">5 万人</td><td data-k="预计增量上限">2,000 人</td></tr><tr><td data-k="人群与干预">马来西亚 · 到期补货券</td><td data-k="购买率变化">10% → 16%（+6 个百分点）</td><td data-k="每多一名买家" class="accent">5 美元</td><td data-k="剩余可覆盖人数">2 万人</td><td data-k="预计增量上限">1,200 人</td></tr><tr><td data-k="人群与干预">泰国 · 仅浏览用户发券</td><td data-k="购买率变化">2% → 3%（+1 个百分点）</td><td data-k="每多一名买家" class="accent">6 美元</td><td data-k="剩余可覆盖人数">10 万人</td><td data-k="预计增量上限">1,000 人</td></tr></tbody></table></div><p><b>第一笔</b>　假设先给泰国待支付人群投 4,000 美元，预计多带回 2,000 人，这组已全部覆盖。补货组的购买率提升更大，但每多一名买家更贵。</p>
+<div class="calc"><h3>剩余 6,000 美元怎么分？</h3><div class="seg" id="budgetPick" role="group" aria-label="切换判断目标"><button type="button" aria-pressed="true">目标一 · 当月增量 MAC</button><button type="button" aria-pressed="false">目标二 · 90 天净贡献</button></div><div id="budgetOut" aria-live="polite"></div></div>
+<p><b>成本怎么算？</b> 泰国待支付人群的前期实验每组 1 万人。有券组买 1,000 人，无券组买 600 人，估计多 400 人。若 800 人各核销 1 美元，额外支出 800 美元，每多一名买家花 2 美元。</p>
+<p><b>怎么知道该换组？</b> 若补货组下一批花 600 美元只能多带回 80 人，边际成本就到了 7.5 美元。若只考核当月买家且浏览组仍为 6 美元，就应转投浏览组。</p>
+<p class="minor">假设人群互斥、可分批投放，表内成本和效果在各自容量内稳定。首笔固定，净贡献只比较第二笔。以两端实验组与对照组的 90 天总贡献差额折算每名独立端增量买家价值，已扣其他变动成本，尚未扣本轮券。投放前需用真实数据复核。</p></div></details>
+<details id="model"><summary><span>实验设计</span>A/B 测试怎样估增量，Uplift 模型怎样选人？</summary><div class="inner"><div class="split"><div><h3>A/B 测试 · 先确认发券有效</h3><p>在同一市场和生命周期内随机分组，固定其他触达条件和观察期。用全部分组用户做分母，比较购买率差和不确定范围。只看领券者会漏掉没被打动的人。</p></div><div><h3>Uplift 模型 · 再判断给谁</h3><p>用实验数据和发券前的行为特征，估计同类用户发券与不发券时购买概率的差。爱用券的人可能本来就会买。先按预测值分组检查实际增量，再和现行规则做同预算随机对照。</p></div></div><div class="verdict alt"><b>我的分工</b>我定义目标人群、可选动作、成本上限和停止条件，和数分核对样本与归因，和算法团队验证模型排序是否比现有规则多带来买家。</div></div></details>
+<details id="did"><summary><span>方法补充</span>美团城市群改名实验 · DID 双重差分</summary><div class="inner"><p>改变群名是否增加购买？把节庆群名与常规群名在调整前后的变化放在一起。若没有改名时两组趋势本应平行，且没有只影响一组的同期变化，就可以估计改名的影响。</p><div class="verdict"><b>双重差分</b>实验组的前后变化 − 对照组的前后变化。先看各组变化，再扣除共同的时间变化。</div><p>不带符号的节庆群名组，触达购买率的变化相对常规群名组高约 <b>0.031 个百分点</b>。还要一起看退群率。这个实验评估的是群名对触达的影响。</p></div></details><div class="foot"><span>马积川　/　TikTok Shop 用户增长策略</span><div class="pagelinks"><a href="#meituan">← 增长实战</a><a href="#role">回到首页 →</a></div></div></section></main><dialog aria-labelledby="imageName"><div class="viewer-head"><b id="imageName"></b><button id="zoom" class="btn">放大</button><button class="btn solid" id="close" autofocus>关闭 ×</button></div><div class="viewer"><img id="big" alt=""></div></dialog><script>'use strict';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const chapters=$$('main>section'),nav=$$('nav a');
+function show(){
+  const node=document.getElementById(location.hash.slice(1)), sec=node?.closest('section')||chapters[0];
+  const dlg=$('dialog[open]'); if(dlg)dlg.close();
+  chapters.forEach(s=>{s.hidden=s!==sec});
+  nav.forEach(a=>a.hash==='#'+sec.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(node&&node.tagName==='DETAILS'){node.open=true;requestAnimationFrame(()=>node.scrollIntoView());}
+  else {window.scrollTo(0,0);}
+}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('hashchange',show);
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show()}});
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||$('dialog[open]')||/INPUT|SELECT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName))return;
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){
+  let i=chapters.findIndex(s=>!s.hidden)+(e.key==='ArrowLeft'?-1:1);
+  if(chapters[i])location.hash=chapters[i].id;
+ }
+});
+function options(q,change){
+ const bs=$$(q+' button');
+ function select(i){bs.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));change(i)}
+ bs.forEach((b,i)=>b.addEventListener('click',()=>select(i)));select(0);return select;
+}
+show();
+const images=["../tiktok-shop-growth/assets/example-01.jpg", "../tiktok-shop-growth/assets/example-02.jpg", "../tiktok-shop-growth/assets/example-03.jpg", "../tiktok-shop-growth/assets/example-04.jpg", "../tiktok-shop-growth/assets/example-05.jpg", "../tiktok-shop-growth/assets/example-06.jpg", "../tiktok-shop-growth/assets/example-07.jpg", "../tiktok-shop-growth/assets/example-08.jpg", "../tiktok-shop-growth/assets/example-09.jpg", "../tiktok-shop-growth/assets/example-10.jpg", "../tiktok-shop-growth/assets/example-11.jpg", "../tiktok-shop-growth/assets/example-12.jpg", "../tiktok-shop-growth/assets/example-13.jpg", "../tiktok-shop-growth/assets/example-14.jpg", "../tiktok-shop-growth/assets/example-15.jpg", "../tiktok-shop-growth/assets/example-16.jpg", "../tiktok-shop-growth/assets/example-17.jpg", "../tiktok-shop-growth/assets/example-18.jpg", "../tiktok-shop-growth/assets/example-19.jpg", "../tiktok-shop-growth/assets/group.png"],cases=[["福利站", 6, 5, "把分散的福利放到同一个入口", "用户对福利感兴趣。我们把签到、抽奖、领券放进一张卡，再接入秒杀和商品合集。让用户记住福利去哪里找，领完还有商品可逛。", "目标是提高这张卡的点击率和访购率。测试后，我们观察到整体表现较好。复盘时还要看全天去重买家有没有增加。"], ["每日打卡", 4, 3, "给用户一个明天再来的理由", "群卡强调连续打卡的累计奖励。签到页用一周进度提示下一次回访，往下就能看到特价秒杀商品。", "既看连续参与和次日回访，也看用户签到后有没有浏览商品、加购和购买。"], ["抽奖", 1, 0, "用中奖机会吸引用户参与", "卡片用最高奖额吸引点击，落地页以转盘组织抽奖。常规会配小额券，预算紧时也可让部分参与者抽到“谢谢惠顾”。", "比较参与、发券、核销与购买，结合中奖人数和实际补贴看成本。最高奖额不能代表每位用户的收益。"], ["福利日领券", 2, null, "让用户记住哪天值得来买", "把较大力度的优惠集中在固定日期。样例在周四突出社群专属券和最高可领金额，用户可以快速判断是否值得点开。", "先看次均访客，再看领券后核销及购买。对照整周去重买家，检查是否只是把其他日期的订单提前了。"], ["秒杀", 12, 11, "把限时兴趣接到商品选择", "群卡强调限量，页面首屏展示商品、价格、已抢进度和加购入口。用户还能按品类继续找货。", "次均 UV 高而访购率低时，优先检查主推商品是否有货、价格是否有吸引力、加购是否顺畅。"], ["平价好货集市", 14, 13, "按价格带帮用户挑商品", "群卡先给出价格预期，页面再按价位和主题组织商品。用户可直接逛低价专区，也能进入领券和秒杀。", "按价格带看商品点击和购买。高访问、低购买时，先检查卡片承诺与首屏商品的价格是否匹配。"], ["1元特卖", 8, null, "用明确的低价吸引点击", "卡片把“1 元专区”和下单入口放在一起，让价格敏感的用户先看到可选择的价格范围。", "除访问外，还要看低价商品的可购率、购买人数和连带购买，避免把低价点击当作成交。"], ["热销榜单", 15, null, "给不确定买什么的人一个选品参考", "标题和主图都围绕当季热卖，用户可以从大家常买的商品开始挑。", "分品类看访购率，检查榜单里的热卖商品在当地团点是否有货、是否符合当地需求。"], ["夜市捡漏", 17, null, "把夜间场景和凑件优惠放在一起", "卡片同时突出夜间专属、新鲜蔬果和“两件八折起”，把商品范围和参与条件放到点击之前。", "在同类晚间时段比较次均 UV、访购率和件数，再看全天购买用户是否增加。"], ["近7天超低价", 9, null, "用一个具体商品解释低价", "以大葱的规格、价格和近七天低价信息吸引用户。按活动主题归在商品合集，卡面只展示一个代表商品。", "检查历史低价信息能否带来有效访问，再看该团点的可售情况和最终购买。"], ["临期特惠", 10, null, "先说明临期，再突出优惠", "在卡片上直接标注临期和折扣，让用户结合自己的使用需求判断是否值得购买。", "看访购率时同步关注剩余保质期、退款和售后，避免只追求点击量。"], ["省钱囤货", 16, null, "围绕家庭备货需求选品", "通过大包装、多件商品和囤货主题吸引有计划采购需求的用户。", "结合购买人数、件数和下一次购买时间，判断是否提前消耗了后续需求。"], ["自营好物", 18, null, "用自有品牌组织日常商品", "卡片集中展示自有品牌的多款商品和价格，让用户按日常需求寻找合适的商品。", "分品类核对库存、到手价和访购率，区分用户对品牌和对具体商品的兴趣。"], ["单品推荐", 7, null, "根据团点购买偏好推荐具体商品", "算法参考团点用户常买的商品决定推荐内容。卡片直接给出商品图片和价格，减少用户找商品的步骤。", "按团点对比次均 UV 和访购率，也要排查缺货。单品推荐的效果与城市群多活动推荐实验分别评估。"]];
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+const result=(labels,vals,info,unit,pick)=>{
+ const best=Math.max(...vals),scale=Math.max(...vals.map(Math.abs));
+ return '<div class="results">'+labels.map((label,i)=>'<article class="'+(vals[i]===best?'best':'')+'"><h4>'+label+'</h4><strong>'+fmt(vals[i])+' '+unit+'</strong><div class="plot" aria-hidden="true"><i style="width:'+Math.abs(vals[i])/scale*100+'%;'+(vals[i]<0?'background:#ae6045':'')+'"></i></div><p class="minor">'+info[i]+'</p></article>').join('')+'</div><p class="pick">'+pick+'</p>';
+};
+options('#choice',i=>{
+ const x=[500,100,500][i],y=[400,120,1200][i];
+ const notes=[['新增 10,000 名访客 × 5%','原有 50,000 人 × 0.8 个百分点'],['原分组中净增 100 人两月都买','原分组中净增 120 人两月都买'],['一次投放仅在当月带来首购','每月净增 400 人，持续三个月']][i];
+ const rule=['当月优先甲。相同投入下，广告多带来 100 名首购买家。','若次月结果如上，优先乙。甲的首购更多，乙留下的买家更多。','若产品改动能持续生效，优先乙。三个月的首购增量比甲多 700 人。'][i];
+ $('#choiceOut').innerHTML=result(['甲 · 增投广告','乙 · 改首购路径'],[x,y],notes.map((n,j)=>n+'，每人 '+fmt(10000/[x,y][j])+' 美元'),i===1?'名新增留存买家':'名新增首购买家',rule)+'<p class="minor">'+['按初始分组与各自对照的差额估算，未把平台原有买家全部归给广告。','100 人与 120 人是独立的模拟观测值，不能由首购人数直接推算。','假设乙立即生效、每月覆盖不同的 5 万名未购访客且无需额外投入，甲无后续获客效应。'][i]+'</p>';
+});
+options('#budgetPick',i=>{
+ const count=[6000/5,6000/6],value=[4,8],net=count.map((v,j)=>v*value[j]-6000);
+ const tips=count.map((n,j)=>i?fmt(n)+' 人 × '+value[j]+' 美元 − 6,000 美元':'每人 '+[5,6][j]+' 美元，加首批共 '+fmt(n+2000)+' 人');
+ $('#budgetOut').innerHTML=result(['马来西亚 · 补货','泰国 · 浏览'],i?net:count,tips,i?'美元':'名增量买家',i?'选浏览组。假设每名增量买家的两端贡献分别为 4 和 8 美元，浏览组的后续价值足以覆盖更高的补贴成本。':'选补货组。第二笔多带回 1,200 人，两批合计增量 MAC 为 3,200 人，比投浏览组多 200 人。');
+});
+const menu=$('#examplesMenu');
+function renderCase(){
+ const [name,card,page,title,desc,metric]=cases[Number(menu.value)];
+ $('#exampleText').innerHTML='<h3>'+title+'</h3><p>'+desc+'</p><p class="minor">'+metric+'</p>';
+ $('#views').replaceChildren();
+ [card,page].forEach((idx,j)=>{
+  if(idx==null)return;
+  const el=document.createElement('figure'),label=name+' · '+(j?'落地页':'群内卡片');
+  el.innerHTML='<button type="button" class="shot" data-img="'+idx+'" data-name="'+label+'"><img alt="'+label+'"></button><figcaption>'+label+' ↗</figcaption>';
+  el.querySelector('img').src=images[idx];$('#views').append(el);
+ });
+}
+options('.thumbs',i=>{
+ menu.replaceChildren();cases.forEach(([n,c],j)=>{
+  if(i===(j<4?0:c===7?2:1))menu.add(new Option(n,j));
+ });renderCase();
+});
+menu.addEventListener('change',renderCase);
+$$('[data-preview]').forEach(el=>el.src=images[+el.dataset.preview]);
+const dlg=$('dialog'),view=$('.viewer'),zoom=$('#zoom');
+function enlarge(on){view.classList.toggle('zoom',on);zoom.textContent=on?'还原':'放大';zoom.setAttribute('aria-pressed',String(on))}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-img]');
+ if(!b)return;
+ const idx=+b.dataset.img;
+ $('#imageName').textContent=b.dataset.name;
+ view.classList.toggle('chat',idx===19);enlarge(false);
+ $('#big').alt=b.dataset.name;$('#big').src=images[idx];
+ dlg.showModal();view.scrollTo(0,0);
+});
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+zoom.onclick=$('#big').onclick=()=>enlarge(!view.classList.contains('zoom'));
+$('#close').onclick=()=>dlg.close();</script></body></html>
