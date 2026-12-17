@@ -816,13 +816,13 @@ body:has(#wx-full[open]){overflow:hidden}
 #old-mac .mac-bridge{padding:13px 19px;background:#e8f1f7;border:1px solid #bed0df;border-top:0;border-radius:0 0 10px 10px;color:#294964;line-height:1.65;font-size:16px}
 .mac-bridge strong{font-size:18px;color:#153955}.mac-bridge p,.mac-row p,.mac-stance p,.mac-cohort-note p{margin:0}
 .mac-steps{margin:16px 0 0;border:1px solid #bdcedb;border-radius:10px;overflow:hidden;background:#fff}
-.mac-row{display:grid;grid-template-columns:minmax(191px,1.08fr) minmax(0,2.17fr) minmax(0,2.46fr);align-items:stretch}
-.mac-row>*{margin:0;padding:13px 17px;min-width:0}
+.mac-row{display:grid;grid-template-columns:minmax(194px,1.05fr) minmax(0,1.5fr) minmax(0,1.55fr);align-items:stretch}
+.mac-row>*{margin:0;padding:15px 20px;min-width:0}
 .mac-row+.mac-row{border-top:1px solid #cddbe5}
 .mac-row>*+*{border-left:1px solid #d8e3ea}
 .mac-row h3{display:flex;align-items:flex-start;gap:10px;font-size:18px;line-height:1.6;color:var(--navy)}
 .mac-row h3 i{font:700 15px/26px Georgia,serif;min-width:31px;border-radius:6px;text-align:center;color:#fff;background:var(--sea);margin-top:2px}
-.mac-row p{font-size:16px;line-height:1.66;color:#29445e}.mac-row p strong,.mac-cohort-note strong{color:#075b50}
+.mac-row p{font-size:clamp(16px,1.35vw,18px);line-height:1.6;color:#29445e;text-wrap:pretty}.mac-row p strong,.mac-cohort-note strong{color:#075b50}
 .mac-cols b{font-weight:650;font-size:16px;line-height:1.5;padding-block:8px;background:#edf3f8;color:var(--navy)}
 .mac-cols b:last-child{background:#e3f2ed;color:#095b51}
 .mac-stance{margin:13px 0 17px;background:#e5f3ed;color:#1e4547;border-left:4px solid var(--sea);display:flex;gap:20px;align-items:center;padding:11px 17px;font-size:16px;line-height:1.65}
@@ -834,7 +834,7 @@ body:has(#wx-full[open]){overflow:hidden}
 #rollout #pilot-head{display:none}
 #pilot-check:target{background:#eef7f3;outline:1px solid #c4ded4}
 @media screen and (max-width:1000px){
-.mac-row{grid-template-columns:minmax(172px,1fr) 1.9fr 2.1fr}.mac-row>*{padding:11px 12px}.mac-row h3{font-size:17px;gap:7px}
+.mac-row{grid-template-columns:minmax(176px,1fr) 1.4fr 1.5fr}.mac-row>*{padding:11px 12px}.mac-row h3{font-size:17px;gap:7px}
 }
 @media screen and (max-width:760px){
 #old-mac .mac-bridge{padding:12px 13px}.mac-bridge strong{font-size:16px}.mac-bridge p{margin-top:4px}
@@ -1156,11 +1156,11 @@ body:has(#wx-full[open]){overflow:hidden}
 <p class="sp-intro">以下按自然月去重推演。老客指本月前在独立端买过的人。本月买一次或多次，都只计一人。</p>
 <div class="sp-equation" aria-label="老客 MAC 三个互斥来源"><strong>本月老客 MAC</strong><span>＝</span><b>上月新买家留存</b><span>＋</span><b>上月老买家留存</b><span>＋</span><b>更早买家的回流</b></div>
 <div class="mac-bridge"><strong>每组贡献的买家数 ＝ 月初人数 × 本月购买率</strong><p>月初，三组人的名单已经确定。本月能改变的是每组的购买率。</p></div>
-<div class="mac-steps" role="table" aria-label="从老客 MAC 的构成到增长决策">
-<div class="mac-row mac-cols" role="row"><b role="columnheader">三个决定</b><b role="columnheader">我先查什么</b><b role="columnheader">我会怎么做</b></div>
-<div class="mac-row" role="row"><h3 role="rowheader"><i>01</i>先争取谁？</h3><p role="cell">分市场估算月底还差多少买家。区分是上月首购人数减少，还是留存率、回流率降低。</p><p role="cell">比较能触达的未购人数和购买率提升空间。<strong>同样的预算，先试预计能多带回买家的那组。</strong></p></div>
-<div class="mac-row" role="row"><h3 role="rowheader"><i>02</i>用什么办法？</h3><p role="cell">结合品类的复购周期，看买家是还没到购买时间、到期没回访，还是回来后没下单。</p><p role="cell">没回访，试补货提醒。回来了没买，先查商品、配送和到手价。<strong>确认价格是阻力，再试补贴。</strong></p></div>
-<div class="mac-row" role="row"><h3 role="rowheader"><i>03</i>要不要加预算？</h3><p role="cell">同类老客随机分组。和原策略比，月底多了多少买家？每多带回一人花了多少钱？</p><p role="cell"><strong>增量可靠、成本可接受才扩大。</strong>再看停券后是否继续买，以及主端和独立端合计的净贡献。</p></div>
+<div class="mac-steps" role="table" aria-label="老客增长的核心问题、思考逻辑和运营动作">
+<div class="mac-row mac-cols" role="row"><b role="columnheader">核心问题</b><b role="columnheader">思考逻辑</b><b role="columnheader">对应的运营动作</b></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>01</i> 先争取谁？</h3><p role="cell">哪组用户还有更大的增长空间？</p><p role="cell"><strong>用户分层、确定优先级</strong></p></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>02</i> 用什么办法？</h3><p role="cell">用户为什么没有回来购买？</p><p role="cell"><strong>营销玩法、产品优化、精准补贴</strong></p></div>
+<div class="mac-row" role="row"><h3 role="rowheader"><i>03</i> 要不要加预算？</h3><p role="cell">策略究竟多带回了多少买家？</p><p role="cell"><strong>实验验证、成本评估、预算调整</strong></p></div>
 </div>
 <div class="mac-stance"><p><b>我的取舍</b>　如果改进购物体验已经能带回买家，加券却没有额外效果，我会保留改进，停掉这笔补贴。</p><a class="noprint" href="#mac-budget">看预算怎么分 ↓</a></div>
 <details class="sp-drawer" id="mac-cohorts"><summary><span>分人群看</span>怎样留住新老买家，召回沉默买家？</summary>
