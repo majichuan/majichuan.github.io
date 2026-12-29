@@ -300,6 +300,75 @@ html:has(#fitfile[open]){overflow:hidden}
 @container (max-width:670px){#tryon .tr-head{align-items:start;gap:6px}#tryon .tr-switch button{font-size:14px;padding:5px 8px}#tryon .tr-images{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}#tryon .tr-images figure:first-child{grid-column:1/-1;display:flex;align-items:center;gap:15px;background:#f1f3ef}#tryon .tr-images figure:first-child i{width:31%}#tryon .tr-images figure:first-child figcaption{text-align:left}#tryon .tr-take{grid-template-columns:1fr;gap:9px}#tryon .tr-take b{margin-bottom:2px}#tryon .tr-call{padding:7px 10px}#tryon .tr-copy{font-size:16px}}
 @media(max-width:620px){#fitfile{width:100vw;height:100dvh;border-radius:0}#fitfile .tr-title{gap:10px;padding:7px 10px}#fitfile .tr-title b{font-size:0}#fitfile .tr-title b:after{content:"服饰实测";font-size:15px}#fitfile .tr-title a,#fitfile .tr-title button{font-size:14px}}
 @media print{#tryon .tr-tabs,#tryon .tr-call,#tryon .tr-links,#fitfile{display:none!important}#tryon .tr-images{break-inside:avoid}}
+/* 两行业体验观察与任务推荐示例 */
+a.ds-go,.anchors a.ds-go,#market a.ds-go{display:inline-flex;align-items:center;justify-content:center;background:#9d390f;color:#fffaf0;border-radius:5px;padding:6px 13px;text-decoration:none;font-size:15px;line-height:1.55;font-weight:700;letter-spacing:0}
+a.ds-go:hover,.anchors a.ds-go:hover,#market a.ds-go:hover{background:#73250a;text-decoration:underline}
+#product .eyebrow{flex-wrap:wrap}
+#product a.ds-go{margin-left:auto}
+#discovery{--ds-ink:#18334a;--ds-deep:#93320b;--ds-rule:#ebcd9f;--ds-text:#283e51;container-type:inline-size;scroll-margin-top:13px;display:block;background:#fffefa;border:1px solid #cf894c;border-radius:11px;margin:34px 0 10px;line-height:1.68;font-size:17px;color:var(--ds-text);overflow-wrap:anywhere}
+#discovery .ds-title{display:flex;align-items:center;gap:18px;padding:18px 25px;border-radius:9px 9px 0 0;background:#913509;color:white}
+#discovery .ds-title strong{flex:none;color:#562003;font-size:16px;background:#ffdf83;padding:3px 11px;border-radius:4px;font-weight:750}
+#discovery h2,#discovery h3,#discovery p{border:0;padding:0;margin:0;letter-spacing:0}
+#discovery .ds-title h2{font:700 clamp(23px,2.15vw,30px)/1.42 var(--serif);color:#fffdf7;text-wrap:balance}
+#discovery .ds-body{padding:18px 26px}
+#discovery .ds-seen{color:#3e5566;font-size:16px}
+#discovery .ds-point{margin:12px 0 18px;font-size:17px}
+#discovery .ds-point strong{display:block;color:#92350d;font-size:clamp(19px,1.65vw,23px);line-height:1.5;margin-bottom:4px}
+#discovery .ds-demo{padding:18px 0 20px;border-block:1px solid var(--ds-rule)}
+#discovery .ds-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;line-height:1.45;margin-bottom:12px}
+#discovery .ds-caption b{font-size:18px;color:var(--ds-ink)}
+#discovery .ds-caption span{font-size:14px;color:#824217;font-weight:650}
+#discovery .ds-grid{display:grid;grid-template-columns:minmax(355px,.86fr) minmax(0,1.24fr);gap:20px;align-items:stretch}
+#discovery .ds-inputs{display:grid;align-content:space-evenly;gap:12px;padding:4px 0}
+#discovery .ds-row{display:grid;grid-template-columns:4.5em minmax(0,1fr);align-items:center;gap:8px;font-size:16px}
+#discovery .ds-row>b{font-size:16px;color:#355269}
+#discovery .ds-row>div{display:flex;gap:6px;align-items:stretch}
+#discovery .ds-row button{padding:6px 10px;line-height:1.4;min-height:44px;font-size:16px;font-family:inherit;cursor:pointer;font-weight:650;border-radius:6px;background:white;color:#214558;border:1px solid #a3b8bb;white-space:nowrap}
+#discovery .ds-row button:hover{border-color:#096659;background:#eff6f4}
+#discovery .ds-row button[aria-pressed="true"]{background:#075f54;color:white;border-color:#075f54}
+#discovery :focus-visible{outline:3px solid #ad4a13;outline-offset:2px}
+#discovery .ds-result{padding:15px 19px;background:#fff1d2;border-radius:7px;font-size:16px;color:#412c18}
+#discovery #ds-context{font-size:14px;color:#884116;font-weight:700}
+#discovery .ds-result h3{font-size:clamp(19px,1.66vw,23px);line-height:1.5;color:#692607;margin:3px 0 5px}
+#discovery #ds-why{border-top:1px solid #e4c48e;padding-top:8px;margin-top:10px;font-size:15px;line-height:1.62;color:#56371b}
+#discovery #ds-why b,#discovery .ds-outcome b{color:#89360b}
+#discovery .ds-outcome{margin:16px 0 15px}
+#discovery details{margin:0;padding:0;border:0;border-top:1px solid #d1deda;background:transparent}
+#discovery summary{font-size:16px;font-weight:700;color:#0a6157;min-height:46px;line-height:1.55;padding:11px 0;cursor:pointer}
+#discovery details p{margin:0 0 13px;font-size:16px;max-width:60em}
+#discovery .ds-limit{border-top:1px solid #d1deda;padding-top:12px;font-size:14px;color:#546573}
+#discovery .ds-practice{margin-top:21px;padding:16px 19px 6px;background:#edf5f0;border-radius:7px}
+#discovery .ds-practice h3{font-size:20px;color:#0a594e}
+#discovery .ds-practice p{margin:9px 0}
+#discovery .ds-practice summary{color:#124d47}
+@container (max-width:820px){
+  #discovery .ds-grid{grid-template-columns:1fr;gap:14px}
+  #discovery .ds-inputs{gap:10px}
+  #discovery .ds-row{grid-template-columns:5.3em minmax(0,1fr)}
+  #discovery .ds-row button{flex:1}
+  #discovery .ds-body{padding:17px 20px}
+  #discovery .ds-title{padding:15px 20px;gap:12px}
+}
+@container (max-width:570px){
+  #discovery .ds-title{align-items:flex-start;display:grid;justify-items:start;gap:9px;padding:15px 16px}
+  #discovery .ds-title strong{font-size:14px}
+  #discovery .ds-title h2{font-size:22px}
+  #discovery .ds-body{padding:15px}
+  #discovery .ds-point,#discovery .ds-outcome,#discovery .ds-practice{font-size:16px}
+  #discovery .ds-row{grid-template-columns:4em minmax(0,1fr);gap:7px}
+  #discovery .ds-row>b{font-size:15px}
+  #discovery .ds-row>div{gap:4px}
+  #discovery .ds-row button{padding:6px 4px;font-size:15px}
+  #discovery .ds-result,#discovery .ds-practice{padding:13px}
+  #discovery .ds-practice{padding-bottom:5px}
+  #discovery .ds-demo{padding:14px 0}
+}
+@container (max-width:328px){
+  #discovery .ds-body{padding:12px}
+  #discovery .ds-row{display:block}
+  #discovery .ds-row>b{display:block;margin-bottom:4px}
+}
+@media print{#discovery{break-before:page}#discovery .ds-title,#discovery .ds-result,#discovery .ds-row button{print-color-adjust:exact}a.ds-go{display:none}}
 </style>
 </head>
 <body>
@@ -309,7 +378,7 @@ html:has(#fitfile[open]){overflow:hidden}
 </div></header>
 <main>
 <section id="market"><div class="wrap">
-<div class="eyebrow"><em>01</em> 办公 AI 的演进与竞争 <a class="nexttopic" href="#tryon">服装实测 ↓</a><a href="#fit" style="font-weight:600;text-decoration:none" data-back="fit">岗位与三个项目 ↘</a></div>
+<div class="eyebrow"><em>01</em> 办公 AI 的演进与竞争 <a class="nexttopic" href="#tryon">服装实测 ↓</a><a class="ds-go" href="#discovery">体验发现 · 教师选工具</a><a href="#fit" style="font-weight:600;text-decoration:none" data-back="fit">岗位与三个项目 ↘</a></div>
 <h1>办公 AI 怎样进入一线的日常工作？</h1>
 <p class="lead">我的判断是，千问办公的行业机会在于把<strong>业务数据、人的判断和下一次任务</strong>接起来。商家下次上新、老师下次讲评时，还愿不愿意沿用上次的方法？</p>
 <ol class="era" aria-label="办公 AI 发展的三个代表性节点">
@@ -359,6 +428,47 @@ html:has(#fitfile[open]){overflow:hidden}
 <p><strong>怎么验收。</strong> 让同类店铺用原流程和改进流程各做一批难度相近的新品。先看第二款独立完成率、首轮审核通过率，再比较每张采用成本和下一批有上新需求时的复用率。配置、试错、审核和返工都要计入成本。</p>
 <p><a class="tr-open " data-part="#clock" href="https://majichuan.github.io/reading/qwen-industry/try-on/#clock" target="_blank" rel="noopener noreferrer">展开各项计时与口径 ↗</a>　<a class="tr-open " data-part="#use" href="https://majichuan.github.io/reading/qwen-industry/try-on/#use" target="_blank" rel="noopener noreferrer">查看采用成本计算与验证方案 ↗</a></p></details>
 
+</article>
+<article id="discovery" aria-labelledby="discovery-heading">
+  <div class="ds-title"><strong>体验发现</strong><h2 id="discovery-heading">同样教数学，小学老师和高三老师先看到什么？</h2></div>
+  <div class="ds-body">
+    <p class="ds-seen"><b>在教育版里实际看到的</b>　「新任务」已提示填写学科、年级、教材版本，也有六类工作场景。点进「作业学情」，我在同一屏看到了「小学数学练习卷生成器」和「高考数学题目讲解资料包」。</p>
+    <p class="ds-point"><strong>保留场景入口，把老师已说明的任教信息用到工具排序上。</strong>选科可跳过、可更改。结合年级和任务，优先展示一项合适的工具，讲清推荐理由和所需材料，保留全部入口。</p>
+    <div class="ds-demo" role="group" aria-label="基于客户端实际条目的推荐顺序设计示例">
+      <div class="ds-caption"><b>换一位老师，看看推荐怎样变</b><span>工具名取自客户端 · 排序和搭配为设计示例</span></div>
+      <div class="ds-grid">
+        <div class="ds-inputs">
+          <div class="ds-row" role="group" aria-label="任教学科与年级"><b>任教情况</b><div><button type="button" aria-pressed="true">小学数学</button><button type="button" aria-pressed="false">高三数学</button><button type="button" aria-pressed="false">初中语文</button></div></div>
+          <div class="ds-row" role="group" aria-label="从已有六个场景中选取三个演示"><b>当前场景</b><div><button type="button" aria-pressed="true">作业学情</button><button type="button" aria-pressed="false">备课教研</button><button type="button" aria-pressed="false">课堂教学</button></div></div>
+          <div class="ds-row" role="group" aria-label="这次是否需要外部资源"><b>手头材料</b><div><button type="button" aria-pressed="true">已有材料</button><button type="button" aria-pressed="false">还缺资源</button></div></div>
+        </div>
+        <div class="ds-result" aria-live="polite" aria-atomic="true">
+          <span id="ds-context">小学数学 · 作业学情</span>
+          <h3 id="ds-action">小学数学练习卷生成器</h3>
+          <p id="ds-example">如果今天要巩固口算，先给老师看一份带答案的短练习，再由老师调整题量和难度。</p>
+          <p id="ds-why"><b>推荐理由</b>　任务是准备小学练习，口算或竖式比高考题讲解更贴近这次需要。</p>
+        </div>
+      </div>
+    </div>
+    <p class="ds-outcome"><b>先验证一次选择</b>　同样的教学任务，老师能否更快找到合适的工具？再看首次进入教育版的教师中，7 天内确认将成果用于备课或课堂的比例，以及下次同类任务的独立复用率。</p>
+    <details><summary>现场核对过哪些入口？看六类场景、技能和连接器的实际名称</summary>
+      <p><b>「新任务」</b>　作业学情、家校共育、课堂教学、备课教研、学生成长、校务管理。实际切换「作业学情」「备课教研」「课堂教学」时，示例和卡片随场景变化。「课堂教学」同屏可见英语、化学和生物的示例。</p>
+      <p><b>「技能 · 扩展」</b>　顶部为「专家套件」「技能」「连接器」。其中「技能」下有「精选」「技能市场」「已安装」。「精选」可切换「全部」「官方精选」「教育精选」。「教育精选」中既有「班级错题工作台」，也有「学校驾驶舱」。</p>
+      <p><b>两个不同的入口</b>　「技能市场」的横向分类向右展开可见「教育学习」，其中有「教案生成助手」等。「连接器 → 市场」的「知识文档」分组可见「21世纪教育网」「试题网」。工具详情涉及的接入条件，仍要逐项确认。</p>
+    </details>
+    <details><summary>分类还能怎么细分？第一次使用和再次使用怎么引导？</summary>
+      <p><b>让老师少选一次。</b> 保留首页六类场景。老师已说「给三年级出一页竖式练习」，就直接带入年级和任务。只说「数学」时，再让他选学段或跳过。教材版本只在章节或课标确实影响结果时再问。教务人员可直接从校务任务开始。</p>
+      <p><b>让三个入口互相接得上。</b> 在「教育精选」和「教育学习」补充适用角色、学段学科、任务和产出标签，支持按需筛选。把适用条件、成果样例和所需材料放在同一处。只有缺资源时才提示相关连接器、权限与可能的费用。</p>
+      <p><b>学科相同，任务也可能不同。</b> 高三数学老师要看全班共性错题时，应把「班级错题工作台」排在单题讲解前。其详情写有按知识点聚类、布置变式练习、追踪订正，并区分钉钉通路和本地演示。可提前提示数据条件，演示结果不当作真实班级诊断。</p>
+      <p><b>下次少走几步。</b> 老师确认后再保存任教偏好，允许兼任多科、一键改回、临时使用不改默认。下次先问是否沿用上次确认的讲评方式。电商版也可沿用这一思路，首次做「服装上身」先选图，已有合格样图时优先沿用模特和规格。</p>
+    </details>
+    <details><summary>先查哪一步？怎样判断值得改排序，还是先补工具质量？</summary>
+      <p><b>先验证现状。</b> 在相同账号条件下，对照未说明任教信息、明确说明、换一次任务、再次进入四种情况。分别记录首页卡片、技能列表和对话里建议的工具。访谈不同学段教师，观察是否反复搜索、返回或选错。已有匹配若足够好，优先查实际使用障碍。</p>
+      <p><b>先用现有工具做小试点。</b> 请教研伙伴审核工具标签和合格样例。用同一批工具，按教师随机分组，对照原有排序和结合任教信息的排序。两组采用同样的确认方式，观察满 7 天，另看未反馈比例。时间从进入场景计到首次启动适合该任务的工具，同时统计未启动人数。</p>
+      <p><b>按结果决定投入。</b> 找得快却卡在授权，先讲清接入条件并给替代路径。能生成却不采用，抽查题目准确性、学段适配和教师修改量。采用提高后，再看下一次确有同类任务的教师能否独立完成。</p>
+    </details>
+    <p class="ds-limit">核对范围为 2026 年 12 月 29 日千问办公 Windows 客户端 2.9.4。本次只浏览和切换入口，未提交教师资料、安装或运行教学工具。填写后是否已有个性化排序、教师是否普遍选择困难，均待验证。</p>
+  </div>
 </article>
 </div></section>
 <section id="role"><div class="wrap">
@@ -451,7 +561,7 @@ html:has(#fitfile[open]){overflow:hidden}
 <p>若支持成本只是从自营团队转移给伙伴，实际并未省力。按同批组织统计双方培训、答疑、代做和返工的总工时，除以独立复用组织数。错误频发、伙伴仍要逐单代做或单家成本持续上升时，先处理共性问题，再决定是否扩大。</p></details>
 </div></article></section>
 <section id="product"><div class="wrap">
-<div class="eyebrow"><em>05</em> 产品运营</div>
+<div class="eyebrow"><em>05</em> 产品运营 <a class="ds-go" href="#discovery">看教育版入口怎么改</a></div>
 <h2><span class="keep">需求很多，</span><span class="keep">先解决哪一个？</span></h2>
 <p class="lead">先确认用户在哪一步做不下去，再比较各种解法能带来多少改善。<strong>影响安全、信任或任务能否完成的严重问题先处理。</strong></p>
 <div class="rankbox" id="priority">
@@ -788,6 +898,50 @@ el.querySelectorAll('.tr-open').forEach(a=>{
 pop.querySelector('button').onclick=()=>pop.close();
 pop.addEventListener('close',()=>{frame.removeAttribute('src')});
 
+})();
+</script>
+<script>
+/* 面试讲解用的本地示例，不连接市场，不保存选择。 */
+(()=>{
+  const root=document.getElementById('discovery');
+  const groups=Array.from(root.querySelectorAll('.ds-row'),r=>Array.from(r.querySelectorAll('button')));
+  const picked=[0,0,0];
+  // 名称取自界面。每条设定一个明确的工作目标，示范运营人员会如何排序。
+  const examples=[
+    [
+      ['小学数学练习卷生成器','如果今天要巩固口算，先给老师看一份带答案的短练习，再由老师调整题量和难度。','任务是准备小学练习，口算或竖式比高考题讲解更贴近这次需要。'],
+      ['高考数学题目讲解资料包','如果今天要讲一道高考题，先选考点和题目，让老师预览解题步骤和易错点。','同为数学，复习高考题需要讲解材料。若要分析全班失分，应切到班级错题工作台。'],
+      ['班级错题工作台','如果要讲评全班的阅读题，先汇总失分集中的题目，再请老师抽查原答案，决定全班讲什么。','目标是全班讲评。先确认有无可用的班级作答和权限，不能用题库样例推断班级错因。']
+    ],
+    [
+      ['教案生成助手','如果要为三年级准备一节课，先看教学目标和例题能否衔接，再决定是否采用教案。','老师要准备上课步骤，先给可编辑的教案比直接生成一整套试卷更合适。'],
+      ['教学设计三件套生成器','如果要组织高三复习公开课，先对照同一考点的教案、学生学习单和课堂观察表。','这次需要几份相互对应的材料。只需要一道例题时可以缩小任务范围。'],
+      ['课堂提问专家','如果要为《孔乙己》设计提问，先从人物细节入手，逐步引导学生回到原文找证据。','备课难点是问题之间怎样衔接。老师可以先核对每一步能否从原文找到依据。']
+    ],
+    [
+      ['交互式课件制作','如果要演示分数的含义，先预览把同一个圆切成不同等份的互动，再确认适合哪一步教学。','课堂上要让学生动手比较，优先展示可以操作的课件。'],
+      ['数学题目讲解视频生成','如果要演示一道函数题的解题过程，先核对关键步骤和图像，再决定哪些片段适合投屏。','同一题用于课堂演示时，分步视频比整份讲解资料更适合这个目标。'],
+      ['语文公开课互动课件','如果要讲文言文，先预览一段原文的逐句互动，核对字词释义与教材是否一致。','此时需要的是能投屏的语文教学材料，优先展示适合本学段的课件。']
+    ]
+  ];
+  function render(){
+    const [teacher,scene,need]=picked;
+    const [name,example,reason]=examples[scene][teacher];
+    const source=scene===0?'试题网':'21世纪教育网';
+    const advice=scene===0?'先找同类题，核对年级和题型。外部题目不能代替本班作答。':'先按学段和课题找教学资源，预览出处和内容，再由老师挑选。';
+    root.querySelector('#ds-context').textContent=groups[0][teacher].textContent+' · '+groups[1][scene].textContent+(need?' · 建议补充资源':' · 建议优先看');
+    root.querySelector('#ds-action').textContent=need?source+' → '+name:name;
+    root.querySelector('#ds-example').textContent=example;
+    root.querySelector('#ds-why').lastChild.textContent='　'+(need?advice+' 使用连接器前说明权限与费用，具体接入待验证。':reason);
+  }
+  groups.forEach((choices,k)=>choices.forEach((button,i)=>{
+    button.addEventListener('click',()=>{
+      picked[k]=i;
+      choices.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+      render();
+    });
+  }));
+  render();
 })();
 </script>
 </body></html>
