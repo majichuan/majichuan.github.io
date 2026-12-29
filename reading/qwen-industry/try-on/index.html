@@ -12,19 +12,17 @@ html{scroll-padding-top:18px}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.66 "Microsoft YaHei UI","PingFang SC",sans-serif}
 main{width:min(1320px,93%);margin:auto}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
-nav,.row,.cap,.bar-label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-nav{padding:17px 0 13px;border-bottom:1px solid var(--edge);font-size:14px;letter-spacing:.04em}
-nav strong,.kicker{color:var(--sea);font-weight:700}
-nav a{text-decoration:none;margin-left:19px}
-nav a:hover{color:var(--sea);text-decoration:underline}
+.row,.cap,.bar-label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+
 h1,h2,h3,p,figure{margin:0}
 h1{font-size:clamp(28px,3.1vw,42px);line-height:1.28;letter-spacing:-.035em;margin:19px 0 8px}
 h2{font-size:clamp(23px,2.38vw,32px);line-height:1.38;letter-spacing:-.025em;margin:6px 0 12px}
 h3{font-size:18px;line-height:1.55}
 .hero{font-size:clamp(16px,1.45vw,19px);max-width:58em}
-.note,small,footer,.kicker{font-size:14px;line-height:1.65}
+.note,small,footer{font-size:14px;line-height:1.65}
 .note,small,footer{color:var(--muted)}
-.kicker{letter-spacing:.07em}
+
 button{cursor:pointer;font:inherit;color:inherit;border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #aa5826;outline-offset:3px}
 .tools{margin:18px 0 12px}
@@ -49,7 +47,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #aa
 .showcase{margin:14px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:18px;border-radius:9px;background:#eaf0ee;padding:15px 19px}
 .showcase p{font-size:16px}
 .showcase strong{margin-right:8px}
-.block{margin-top:30px;border-top:1px solid var(--edge);padding-top:25px}
+
 details{margin-top:14px;border:1px solid var(--edge);border-radius:8px;background:#fff}
 summary{padding:13px 17px;font-weight:bold;cursor:pointer}
 details[open] summary{border-bottom:1px solid var(--edge)}
@@ -87,7 +85,7 @@ dialog img{display:block;margin:auto;max-width:100%;max-height:76vh;max-height:7
 .decide{gap:14px}.decide h3{font-size:17px}
 }
 @media(max-width:720px){
-main{width:92%}nav{padding:12px 0 9px;font-size:13px;gap:4px}nav a{margin:0 13px 0 0}nav span{display:block}
+main{width:92%}
 h1{margin-top:15px}.tools{gap:8px;margin:13px 0}
 .group button{font-size:14px;padding:6px 10px}
 #photos{grid-template-columns:1fr 1fr;gap:10px}
@@ -96,7 +94,7 @@ h1{margin-top:15px}.tools{gap:8px;margin:13px 0}
 #photos.detail{grid-template-columns:repeat(2,minmax(0,1fr))}
 .detail .product{grid-column:1/-1;width:56%;margin:auto}
 .showcase,.timeline,.decide{grid-template-columns:1fr;gap:10px}
-.showcase{padding:13px}.block{padding-top:17px;margin-top:21px}
+.showcase{padding:13px}
 .tr{grid-template-columns:1fr;gap:6px}
 .tr.head{display:none}.tr>strong{font-size:17px;color:var(--ink)}
 .tr p:before{display:block;font-weight:bold;font-size:14px}
@@ -106,7 +104,7 @@ h1{margin-top:15px}.tools{gap:8px;margin:13px 0}
 .bar-label{font-size:16px}.clock{font-size:21px}dialog .row{font-size:14px}
 }
 @media(max-width:390px){.tools .group{width:100%}.group button{flex:1}.tools .group+.group button{font-size:13px;flex:0 0 auto}}
-@media print{body{background:white;font-size:11pt}nav a,.tools,footer a,.frame:after{display:none}main{width:100%}section,figure,.tr,.trackbox{break-inside:avoid}*{print-color-adjust:exact}}
+@media print{body{background:white;font-size:11pt}.tools,footer a,.frame:after{display:none}main{width:100%}section,figure,.tr,.trackbox{break-inside:avoid}*{print-color-adjust:exact}}
 
 :root{--paper:#f8f8f5;--ink:#172e3c;--sea:#07635b}
 body{line-height:1.62}
@@ -117,7 +115,7 @@ h1{font-size:clamp(28px,3vw,40px);margin:15px 0 6px}
 .cap{display:grid;grid-template-columns:1fr;gap:1px;margin-bottom:5px;font-size:17px}
 .cap span{color:var(--accent)}
 .cap small{font-size:13px}
-figure{min-width:0;--accent:#596676;border-top:3px solid var(--accent);padding-top:7px}
+figure{min-width:0;--accent:#596676}
 figure:nth-child(2){--accent:#285c9d}figure:nth-child(3){--accent:#086857}figure:nth-child(4){--accent:#65539b}figure:nth-child(5){--accent:#934124}
 .frame{border:0;background:#fff;box-shadow:inset 0 0 0 1px #dce1df}
 .frame img{border-radius:6px}
@@ -126,7 +124,7 @@ figure:nth-child(2){--accent:#285c9d}figure:nth-child(3){--accent:#086857}figure
 .result{font-size:15px;margin-top:8px;line-height:1.52}
 .result b{color:var(--accent);font-variant-numeric:tabular-nums}
 #focus{font-weight:bold}
-.summary{border-left:4px solid var(--sea);background:#e6efed;padding:13px 16px;margin:14px 0 9px}
+.summary{border:1px solid #cde5df;background:#e6efed;padding:13px 16px;margin:14px 0 9px}
 .summary span{color:var(--sea);font-weight:bold;margin-right:.55em}
 #study{display:grid;grid-template-columns:1.15fr 2fr;column-gap:30px}
 #study b{color:#285c9d}
@@ -155,13 +153,13 @@ table tbody th{white-space:nowrap}
 #measure th{white-space:nowrap}
 
 @media(min-width:1200px) and (max-height:810px){
-main{width:min(1180px,94%)}h1{font-size:32px;margin:11px 0 5px}nav{padding:9px 0}
+main{width:min(1180px,94%)}h1{font-size:32px;margin:11px 0 5px}
 .tabbar{margin:12px 0 9px}.cap{display:flex;align-items:baseline}.cap small{font-size:12px}
 .result{font-size:15px}.summary{margin:12px 0 8px;padding:10px 13px}
 }
 @media(max-width:970px){.cap{font-size:16px}.result{font-size:14px}#study{display:block}#study>div{margin-top:12px}.tline{grid-template-columns:120px 130px 1fr}}
 @media(max-width:760px){
-main{width:92%}nav{font-size:13px;padding:9px 0;gap:4px}nav span{width:100%}nav a{margin:0 12px 0 0}
+main{width:92%}
 h1{font-size:27px;line-height:1.3;margin:13px 0 6px}
 .tabbar{margin:11px 0}.tabbar .group{width:100%;gap:4px}.tabbar .group button{padding:5px 4px;flex:1;font-size:14px}
 #photos,#photos.detail{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
@@ -181,7 +179,7 @@ footer{display:block}footer a{display:inline-block;margin-top:8px}
 }
 @media(max-width:365px){#measure{font-size:12px}#measure th,#measure td{padding:6px 1px}.tabbar .group button{font-size:13px}}
 @media print{.tabbar,.frame:after{display:none}.result{font-size:11pt}}
-.evidence{--c:var(--sea);border-left:4px solid var(--c);overflow-wrap:anywhere}
+.evidence{--c:var(--sea);overflow-wrap:anywhere}
 .evidence summary{display:flex;align-items:center;gap:12px;list-style:none;line-height:1.55;padding:15px 18px}
 .evidence summary::-webkit-details-marker{display:none}
 .evidence summary strong{flex:0 0 130px;color:var(--c);font-size:18px}
@@ -218,7 +216,7 @@ footer{display:block}footer a{display:inline-block;margin-top:8px}
 .evidence summary small{grid-area:3/1/4/-1;margin:0}.evidence summary::after{grid-area:1/2}
 .step{grid-template-columns:1fr;gap:12px;padding:14px 0}
 .walk{padding:12px}.step blockquote{padding:10px 11px}
-nav span{display:flex;flex-wrap:wrap;gap:6px 13px}nav span a{margin:0}
+
 }
 @media(max-width:405px){#evidence-view strong{flex-basis:100%}}
 #commercial{--c:var(--sea)}
@@ -234,14 +232,14 @@ a.to-test{font-weight:700;color:var(--sea)}
 #pair-grid .cap{display:grid;line-height:1.45;gap:1px}
 #pair-grid .still:after{content:"⤢";position:absolute;bottom:6px;left:6px;background:#ffffffdf;color:#234;border-radius:4px;padding:3px 5px;line-height:1}
 #commercial .tabbar{margin:16px 0 11px}
-#commercial .brief{background:#e8f0ee;padding:14px 16px;margin:14px 0 10px;border-left:4px solid var(--sea)}
+#commercial .brief{background:#e8f0ee;padding:14px 16px;margin:14px 0 10px}
 #commercial .brief p+p{margin-top:5px}
 #commercial .brief a{color:var(--sea)}
 #commercial .receipts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
 .receipts article{padding:12px 15px;border:1px solid var(--edge);background:white;border-radius:7px}
 .receipts h3{font-size:16px;margin-bottom:6px}
 #pair-grid .result{margin-top:5px;color:var(--accent);font-weight:bold}
-@media(max-width:960px){nav span{display:flex;flex-wrap:wrap;gap:5px 12px}nav span a{margin:0}}
+
 @media(max-width:760px){#pair-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#commercial .receipts{grid-template-columns:1fr;gap:9px}#pair-grid .cap{font-size:15px}#commercial .brief,.receipts article{padding:11px}#commercial .tabbar{margin-top:12px;gap:7px}}
 @media(max-width:370px){#pair-grid .cap{font-size:14px}}
 #wb-retest .wtime{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;background:#eff5f3;padding:14px 16px;margin:4px 0 14px;border-radius:7px}
@@ -249,9 +247,7 @@ a.to-test{font-weight:700;color:var(--sea)}
 .wtime p{font-size:15px;margin-top:4px}
 #wb-retest .summary{margin:12px 0 0}
 @media(max-width:760px){#wb-retest .wtime{grid-template-columns:1fr;gap:12px;padding:12px}.wtime b{font-size:17px}}
-@media(min-width:761px) and (max-width:1080px){nav span{display:flex;flex-wrap:wrap;gap:5px 12px}nav span a{margin:0}}
-#setup4{margin:21px 0 23px;padding:18px 20px;background:#fff;border:1px solid var(--edge);border-radius:9px}
-#setup4 h3{font-size:clamp(20px,1.8vw,25px);line-height:1.45;margin:4px 0 8px}
+
 #setup4 table{margin:16px 0 10px}
 #setup4 tr>*{padding:11px 15px 11px 0}
 #setup4 tr>*:last-child{padding-right:0}
@@ -259,20 +255,17 @@ a.to-test{font-weight:700;color:var(--sea)}
 #setup4 th:first-child{width:18%}
 #setup4 thead th:nth-child(2){width:27%}
 #setup4 thead th:nth-child(3){width:28%}
-#setup4 tr.mark4{background:#eaf3f1}
-#setup4 tr.mark4 th{color:var(--sea);padding-left:8px}
 #setup4 a{color:var(--sea);font-weight:bold}
 #setup4 .note+.note{margin-top:7px}
-@media(max-width:850px){#setup4{padding:12px}#setup4 table,#setup4 tbody,#setup4 tr,#setup4 td,#setup4 tbody th{display:block;width:100%}#setup4 thead{display:none}#setup4 tr{padding:10px 9px}#setup4 tbody tr>*{padding:0 0 8px!important}#setup4 td{font-size:15px}#setup4 td:before{display:block;content:attr(data-title);font-weight:bold;font-size:14px;color:#475c6d}#setup4 td:last-child{padding:0!important}}
+@media(max-width:850px){#setup4 table,#setup4 tbody,#setup4 tr,#setup4 td,#setup4 tbody th{display:block;width:100%}#setup4 thead{display:none}#setup4 tr{padding:10px 9px}#setup4 tbody tr>*{padding:0 0 8px!important}#setup4 td{font-size:15px}#setup4 td:before{display:block;content:attr(data-title);font-weight:bold;font-size:14px;color:#475c6d}#setup4 td:last-child{padding:0!important}}
 @media print{#setup4{break-inside:auto}}
-nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
+
 @media(max-width:850px){#setup4 tbody th:first-child{width:100%;font-size:17px;line-height:1.5}#setup4 tbody th br{display:none}#setup4 tbody th span{display:inline-block;margin-right:.55em}#setup4 td[data-title]{line-height:1.55}#setup4 tbody tr{border-top:1px solid var(--edge)}#setup4 tbody tr>*{border:0}}
 #setup4 p{max-width:72em}
 #setup4 .note{max-width:none}
-#setup4, #commercial, #wb-retest{scroll-margin-top:4px}
+
 #setup4 tbody td,#setup4 tbody th{vertical-align:top}
 @media(max-width:480px){#compare-controls .group:first-child button{flex:1 1 auto;padding-inline:5px}#compare-controls .group:first-child{display:grid;grid-template-columns:1fr .82fr 1.25fr}}
-#setup4 .picset-row{background:#f7f2fa}#setup4 .picset-row th{color:#664382;padding-left:8px}
 .picset-facts,.picset-doc{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
 .picset-facts>div{background:#f7f2fa;border-radius:6px;padding:12px 14px;font-size:15px}
 .picset-facts b{display:block;font-size:20px;color:var(--c)}
@@ -283,18 +276,221 @@ nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
 #picset-retest .still+.still{margin-top:12px}
 #picset-stop{scroll-margin-top:16px}
 #picset-retest .picset-facts{margin:14px 0 8px}
-#picset-retest .picset-facts>div{border-top:3px solid #bba8d0}
-#picset-retest .picset-facts>div:last-child{background:#fcf3e8;border-color:#ce894c}
+#picset-retest .picset-facts>div{border:1px solid #e8deed}
+#picset-retest .picset-facts>div:last-child{background:#fcf3e8;border-color:#ecd7bb}
 #picset-retest .picset-facts>div:last-child b{color:#854311}
 #picset-retest .picset-facts b{line-height:1.42;margin-bottom:3px}
 #picset-retest .picset-facts a{color:inherit;text-decoration:underline}
 #picset-retest .step img{max-width:100%}
 #picset-retest .step blockquote{overflow-wrap:anywhere}
+/* 实测长页：目录与正文共享章节顺序，窄屏只常驻当前位置。 */
+:root{--paper:#eff3f2;--edge:#d7e1df;--reader-h:52px;--inner:clamp(20px,2.2vw,32px);--spread:min(1360px,95%);--record-h:44px}
+html{scroll-padding-block-start:calc(var(--measured-height,var(--reader-h)) + 10px)}
+body{line-height:1.72}
+::selection{background:#c3e5dc;color:#12374a}
+main,.reader-inner{width:var(--spread);margin-inline:auto}
+.reader{position:sticky;top:0;z-index:10;background:#142e40;color:#f2f7f8;box-shadow:0 2px 7px #10253719;font-size:15px;line-height:1.4}
+.reader-inner{position:relative}
+#directory{display:none}
+#contents,.chapters,.shortcuts{display:flex;align-items:stretch}
+#contents{justify-content:space-between;min-height:var(--reader-h)}
+.chapters{gap:clamp(2px,.4vw,8px)}
+.reader a{display:flex;align-items:center;justify-content:center;gap:6px;padding-inline:clamp(8px,1vw,17px);text-decoration:none;white-space:nowrap}
+.chapters span{font-size:13px;color:#abc5cf;font-variant-numeric:tabular-nums}
+.reader a:hover,.reader a:focus-visible{background:#254558}
+.reader a[aria-current]{color:#fff;background:#065f57;font-weight:700;box-shadow:inset 0 -4px #89e0c9}
+.reader .shortcuts a.is-here{background:#254558;color:#b4ffe9;text-decoration:underline;text-underline-offset:5px;font-weight:700}
+.reader a[aria-current] span{color:#c7faea}
+.reader :focus-visible,.record-line button:focus-visible{outline-offset:-4px;outline-color:#ffd98c}
+.shortcuts{position:relative;font-size:14px;color:#c7e9e3;padding-left:10px}
+.shortcuts:before{content:"";width:1px;height:20px;background:#52707e;position:absolute;left:0;top:calc(50% - 10px)}
+.shortcuts a{padding-inline:10px}
+@media(max-width:1179px) and (min-width:981px){
+  .reader a{padding-inline:8px;gap:4px}.chapters{gap:1px}.reader{font-size:14px}
+}
+@media(max-width:980px){
+  :root{--reader-h:48px;--spread:96%}
+  #directory{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:var(--reader-h);padding-inline:10px}
+  #directory>span{display:flex;align-items:center;gap:6px;font-size:14px;color:#cbe1e4;font-variant-numeric:tabular-nums}
+  #directory b{font-size:17px;color:#9bead3}
+  #directory strong{margin-left:6px;font-size:16px;color:white}
+  #directory[aria-expanded=true] svg{transform:rotate(180deg)}
+  #directory[aria-expanded=false]+#contents{display:none}
+  #contents{position:absolute;inset:100% 0 auto;background:#fff;color:var(--ink);box-shadow:0 12px 26px #0d28382e;border-radius:0 0 10px 10px;max-height:calc(100dvh - var(--reader-h) - 10px);overflow:auto;overscroll-behavior:contain;display:block;padding:8px}
+  .chapters,.shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  .reader a{min-height:44px;justify-content:flex-start;border-radius:5px;font-size:15px;padding-inline:10px}
+  .chapters span{color:#526879}
+  .reader a:hover,.reader a:focus-visible{background:#e7f2ef}
+  .reader a[aria-current]{background:#065f57;box-shadow:none}
+  .reader .shortcuts a.is-here{color:#095d51;background:#e7f2ef}
+  .shortcuts{color:var(--sea);border-top:1px solid var(--edge);padding:6px 0 0;margin-top:6px}
+  .shortcuts:before{display:none}
+}
+@media(max-width:359px){.reader a{padding-inline:6px;gap:4px;font-size:14px}#directory{padding-inline:6px}#directory>span{gap:4px}}
+/* 章节标题、图版与表格 */
+.chapter{background:#fff;margin-top:clamp(22px,2.5vw,36px);border:1px solid #cfdbd9;border-radius:12px;padding:0 var(--inner) var(--inner);overflow-wrap:anywhere}
+#top{margin-top:16px}
+.chapter-head{display:flex;align-items:center;gap:22px;background:#e2eeeb;border-bottom:1px solid #c3d9d4;margin:0 calc(-1 * var(--inner)) 18px;border-radius:11px 11px 0 0;padding:20px var(--inner)}
+.chapter-label{flex:none;color:#075f57;display:flex;gap:10px;align-items:baseline;font-size:17px;font-weight:700;line-height:1.4}
+.chapter-label span{font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.chapter-head h1,.chapter-head h2{margin:0;line-height:1.35;text-wrap:balance;letter-spacing:-.02em;padding-left:22px;border-left:1px solid #99bab4;font-size:clamp(23px,2.2vw,31px)}
+.chapter-head h1{font-size:clamp(26px,2.6vw,36px)}
+.chapter>.hero,.chapter-head+p:not(.note){font-size:clamp(16px,1.35vw,18px);max-width:66em}
+.chapter>.note{line-height:1.7}
+.chapter>.hero,.chapter-head+p:not(.note),#commercial .hero{max-width:60em;text-wrap:pretty}
+.chapter-head+p:not(.note) a,.chapter>.hero a{word-break:keep-all}
+@media(min-width:981px){.chapter>.hero:not(.note),.chapter-head+p:not(.note){text-wrap:balance}}
+@media(max-width:560px){.chapter>.hero a,.chapter-head+p:not(.note) a{word-break:normal}}
+.chapter>.note+.note{margin-top:7px}
+.chapter>.summary,#commercial .brief{border:1px solid #cde5df;border-radius:7px;background:#edf7f4;line-height:1.65}
+.chapter>.summary{margin-top:18px}
+.tabbar,#commercial .tabbar{margin:20px 0 15px}
+.group button{min-height:44px}
+.group button:hover{box-shadow:none;border-color:#588079}
+#photos figure,#pair-grid figure{border:0;padding:0}
+.cap,#pair-grid .cap{margin-bottom:8px;line-height:1.42}
+.cap span{font-weight:700}
+#photos .result,#pair-grid .result{line-height:1.6}
+#pair-grid .result{color:var(--ink)}
+#photos .frame{outline:1px solid #dde4e2;outline-offset:-1px}
+#photos .frame:focus-visible{outline:3px solid #aa5826}
+#photos .frame:hover,#pair-grid .still:hover{outline:2px solid var(--accent)}
+#numbers, #clock details{margin-top:16px;background:#f7f9f9}
+#numbers[open],#clock details[open]{background:white}
+#setup4 table,#how{margin:20px 0 14px;line-height:1.65}
+#setup4 tr.mark4,#setup4 .picset-row{background:transparent}
+#setup4 tbody tr:not(:last-child),#how tbody tr:not(:last-child){border-color:#d2deda}
+@media(min-width:851px){
+  #setup4 tr>*,#how tr>*{padding:14px 16px}
+  #setup4 table thead,#how thead{background:#eaf0f3;color:#344e5e;border-top:none}
+  #setup4 table thead th,#how thead th{padding-block:10px;font-size:15px}
+  #setup4 table tbody tr:nth-child(even),#how tbody tr:nth-child(even){background:#f7f9fa}
+  #setup4 tbody th span,#how tbody th{font-size:17px}
+  #setup4 th:first-child{width:17%}
+  #setup4 :is(tr.mark4,.picset-row) th{padding-left:16px}
+  #setup4 table tbody tr:hover,#how tbody tr:hover{background:#eff7f5}
+}
+#commercial .receipts{gap:28px;margin:20px 0 0}
+.receipts article{border:none;border-radius:0;padding:0}
+.receipts h3{font-size:17px;line-height:1.55}
+.receipts article+article{border-left:1px solid var(--edge);padding-left:24px}
+.record-title{font-size:20px;line-height:1.4;margin:28px 0 14px;padding-top:22px;border-top:1px solid var(--edge)}
+.evidlinks{margin:14px 0 8px}
+.evidence{border:1px solid #d2dddc;margin-top:10px;border-radius:8px}
+.evidence summary{padding:16px 18px;gap:16px}
+.evidence summary strong{flex-basis:128px}
+.evidence summary span{flex:1}
+.evidence summary small{max-width:33%;text-align:right;line-height:1.6}
+.evidence summary::after{content:"";width:9px;height:9px;flex:none;border-right:2px solid var(--sea);border-bottom:2px solid var(--sea);transform:translateY(-2px) rotate(45deg);margin:0 4px}
+.evidence[open] summary::after{content:"";transform:translateY(2px) rotate(225deg)}
+.evidence summary:hover,.evidence[open] summary{background:#f0f6f5;border-radius:7px}
+.evidence[open] summary{border-radius:7px 7px 0 0;border:0}
+.evidence[open]{border-color:#a8c2bf}
+.record-line{position:sticky;top:var(--measured-height,var(--reader-h));z-index:3;background:#e8f1f0;color:#154843;border-block:1px solid #cbdeda;margin:-16px -20px 16px;padding:0 18px;display:flex;align-items:center;gap:16px;min-height:var(--record-h);font-size:14px;line-height:1.4}
+.record-line strong{white-space:nowrap;color:var(--c)}
+.record-line span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.record-line button{font-size:14px;margin-left:auto;min-height:42px;white-space:nowrap;font-weight:700;color:var(--sea);text-decoration:underline;text-underline-offset:4px}
+.record-line button:focus-visible{outline-color:var(--sea)}
+.step{gap:32px;padding:24px 0}
+.step h3{margin-bottom:9px;font-size:19px}
+.step h3 span{font-size:16px}
+#picset-stop,.walk .step{scroll-margin-top:var(--record-h)}
+#use .decide{gap:28px;margin:26px 0 20px}
+#use .decide article{border-top:1px solid #94b7b2;padding-top:15px}
+#use .decide h3 span{margin-bottom:6px}
+#use .metric{background:#eff6f4;color:#174741;padding:15px 18px}
+#clock .tline{padding-block:16px}
+@media(max-width:1060px){
+  .chapter-head{gap:16px;padding-block:17px}
+  .chapter-head h1,.chapter-head h2{padding-left:16px}
+  .chapter-label{font-size:16px;gap:8px}
+  .chapter-label span{font-size:19px}
+  #use .decide{gap:16px}
+}
+@media(max-width:860px){
+  .record-line{margin:-12px -12px 12px;padding:0 12px;gap:10px}
+  .evidence summary{gap:5px 8px;padding:14px}
+  .evidence summary small{max-width:none;text-align:left}
+  .step{gap:12px;padding-block:20px}
+}
+@media(max-width:850px){
+  #how,#how tbody,#how tr,#how td,#how tbody th{display:block}#how thead{display:none}#how td{padding:0 0 8px;font-size:15px}#how td:before{content:attr(data-title);font-weight:bold}
+  #setup4 table,#how{margin-top:16px}
+  #setup4 tbody tr,#how tbody tr{padding:14px 12px}
+  #setup4 tbody tr:nth-child(even),#how tbody tr:nth-child(even){background:#f4f8f8}
+  #setup4 tbody th span,#how tbody th{color:#105c54}
+  #setup4 td:before,#how td:before{display:block;font-size:14px;line-height:1.7;color:#456376}
+  #setup4 tbody td,#how tbody td{line-height:1.68}
+  #how tbody th{padding:0 0 6px}
+}
+@media(max-width:760px){
+  :root{--inner:16px}
+  .chapter{margin-top:18px;border-radius:9px}
+  #top{margin-top:10px}
+  .chapter-head{display:grid;grid-template-columns:auto 1fr;column-gap:12px;padding:16px var(--inner);margin-bottom:14px;border-radius:8px 8px 0 0}
+  .chapter-head h1,.chapter-head h2{font-size:clamp(20px,4.2vw,25px);padding:0;border:0;line-height:1.42;text-wrap:balance}
+  .chapter-label{display:block;font-size:0}
+  .chapter-label span{display:block;font-size:21px;line-height:1.2}
+  .tabbar,#commercial .tabbar{margin:15px 0}
+  #commercial .receipts{gap:14px}
+  .receipts article+article{padding:13px 0 0;border-left:none;border-top:1px solid var(--edge)}
+  .chapter>.summary,#commercial .brief{padding:12px}
+  #photos figure:first-child{background:#f3f6f6}
+  .record-title{margin-top:18px;padding-top:18px;font-size:18px}
+  #use .decide{margin:18px 0 12px;gap:4px}
+  .record-line span{font-size:13px}
+  #setup4 tbody tr,#how tbody tr{padding:14px 10px}
+  #use .callout,#use .metric{padding:14px;font-size:16px}
+}
+@media(max-width:460px){
+  :root{--spread:100%;--inner:14px}
+  .chapter{border-radius:0;border-inline:none}
+  .chapter-head{border-radius:0}
+  #top{margin-top:0}
+  #directory{padding:0 14px}
+  footer{padding-inline:var(--inner)}
+  .record-line span{max-width:6em}
+  #photos .cap,#pair-grid .cap{margin-bottom:6px}
+  .record-line{padding-inline:9px;gap:6px}
+}
+@media(max-width:365px){
+  :root{--inner:11px}
+  #directory{padding:0 10px}
+  .record-line strong{font-size:13px}
+  .record-line button{font-size:13px}
+}
+@media print{
+  .reader,.record-line{display:none!important}
+  main{width:100%}.chapter{break-inside:auto;margin-top:18px;padding:0;border:0}.chapter-head{margin-inline:0;break-after:avoid}
+}
 </style></head>
 <body>
-<main id="top">
-<nav><strong>服装电商　/　2026.12.29　产品实测</strong><span><a href="#top">首轮成图</a><a class="to-test" href="#setup4">上手成本</a><a class="to-test" href="#commercial">电商能力补测</a><a href="#wb-retest" class="to-test">美图试衣实录</a><a href="#picset-retest" class="to-test">Picset 实录</a><a href="#instructions">实测界面</a><a href="#flow">操作差异</a><a href="#clock">计时</a><a href="#use">运营判断</a></span></nav>
-<h1>同一位模特、两款 T 恤，四个工具怎么交图？</h1>
+<nav class="reader" aria-label="实测章节">
+  <div class="reader-inner">
+    <button id="directory" aria-expanded="false" aria-controls="contents" type="button">
+      <span><b id="where-no">01</b> / 07 <strong id="where">首轮成图</strong></span>
+      <span>章节目录<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+    </button>
+    <div id="contents">
+      <div class="chapters">
+      <a href="#top" aria-current="location"><span>01</span>首轮成图</a>
+      <a href="#setup4"><span>02</span>上手成本</a>
+      <a href="#commercial"><span>03</span>电商能力补测</a>
+      <a href="#instructions"><span>04</span>实测界面</a>
+      <a href="#flow"><span>05</span>操作差异</a>
+      <a href="#clock"><span>06</span>计时口径</a>
+      <a href="#use"><span>07</span>运营判断</a>
+      </div>
+      <div class="shortcuts" role="group" aria-label="补测实录直达">
+        <a href="#wb-retest">美图试衣实录</a>
+        <a href="#picset-retest">Picset 实录</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+<section id="top" class="chapter" aria-labelledby="title-1">
+  <header class="chapter-head"><div class="chapter-label" title="服装电商 · 2026.12.29"><span>01</span>首轮成图</div><h1 id="title-1">同一位模特、两款 T 恤，四个工具怎么交图？</h1></header>
 <p class="hero">首轮四款都能换装。补测中，<a class="to-test" href="#commercial">WorkBuddy 美图试衣</a>补装组件、登录后交付两款，米白印花比例更接近平铺图。<a class="to-test" href="#picset-retest">豆包工作接入 Picset</a> 后，三张素材都过审，却在出图前用完了豆包的免费额度。</p>
 <div class="tabbar">
 <div class="group" role="group" aria-label="切换商品"><button id="navy" aria-pressed="true"><i class="sw" style="background:#18243d"></i>藏蓝胸袋款</button><button id="cream" aria-pressed="false"><i class="sw" style="background:#f4e6ce"></i>米白印花款</button></div>
@@ -318,9 +514,9 @@ nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
 <tr><th>Codex</th><td>0.77</td><td>1.62</td></tr></tbody></table>
 <div><p><b>先核对形状，再判断要不要返工。</b> 对藏蓝款圈出橙色织标，对米白款圈出整个落日和山形。用原始文件中对应颜色像素的最小水平外接框宽度除以高度。比值越大，形状越宽扁。</p><p>橙标只有十几至几十个像素宽，一两个像素就会影响结果。印花也会受衣褶、视角和人体曲面影响。这里用来找待核对的地方，无法直接判定实物还原度。</p>
 <p class="note">细节模式只改变屏幕显示范围。表中采用原始文件测量值，保留两位小数。商品平铺图和模特照的取景不同，不比较图案的绝对像素数。</p></div></div></details>
-<div id="setup4">
-<div class="kicker">首次使用　/　从选择入口到拿到成图</div>
-<h3>第一次试衣，商家要多走哪几步？</h3>
+</section>
+<section id="setup4" class="chapter" aria-labelledby="title-2">
+  <header class="chapter-head"><div class="chapter-label" title="从选择入口到拿到成图"><span>02</span>上手成本</div><h2 id="title-2">第一次试衣，商家要多走哪几步？</h2></header>
 <p><b>商家第一次试衣，最容易低估的是出图前的准备。</b> WorkBuddy 提交后才发现缺组件。豆包使用「电商商品素材」能直接交图，换用 Picset 就要另配密钥，还会受到两个平台的额度限制。</p>
 <table aria-label="四款产品本次试衣路径的首次使用条件"><thead><tr><th>本次路径</th><th>提交前做什么</th><th>还要完成什么</th><th>本次交付</th></tr></thead><tbody>
 <tr><th><span>千问办公</span><br>服装上身</th><td data-title="提交前">切到电商经营版，在服饰穿戴中选「服装上身」。选择衣服、参考图和规格。</td><td data-title="额外步骤">男模图上传素材库后要再次勾选。本次未另装试衣组件或登录外部服务。</td><td data-title="实测结果">两张均已取得。可保留参数换款。<a href="#trace-qwen">看操作</a></td></tr>
@@ -331,10 +527,9 @@ nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
 <tr><th><span>Codex</span><br>试衣指令模板</th><td data-title="提交前">复用本机已有模板，分配底图和商品图，由 Codex 编写指令。</td><td data-title="额外步骤">本次直接用内置图像编辑。没有连接独立电商插件。</td><td data-title="实测结果">两张均已取得。<a href="#cx-retest">看完整指令</a></td></tr>
 </tbody></table>
 <p class="note"><a href="#commercial">对照两件商品的成图 ↓</a>　美图的安装时间只计成功操作，Picset 的执行时间含排障停顿。电脑上的账号、预装组件和历史配置不同，未出现的步骤只代表这次路径。表中不计客户端下载安装，不把一次前台试用当作新用户平均耗时。</p>
-</div>
-<section id="commercial" class="block">
-<div class="kicker">补测　/　同一款商品，换一种做法</div>
-<h2>用上电商技能或试衣模板，交图更可靠吗？</h2>
+</section>
+<section id="commercial" class="chapter" aria-labelledby="title-3">
+  <header class="chapter-head"><div class="chapter-label" title="同一款商品，换一种做法"><span>03</span>电商能力补测</div><h2 id="title-3">用上电商技能或试衣模板，交图更可靠吗？</h2></header>
 <p class="hero"><b>WorkBuddy 的两张试衣图尺寸统一，米白款印花比例更接近原图。</b> 藏蓝款橙标变化很小。豆包工作和 Codex 换了做法后，米白印花比例没有更接近平铺图。</p>
 <p class="note">同一组素材，补测新增六张图。千问沿用首轮结果。下方豆包的补测图来自「电商商品素材」。另测的 <a href="#picset-stop">Picset 在参考图过审后中断</a>，没有成图可比。<a href="#setup4">回看首次使用条件 ↑</a></p>
 <div class="tabbar" id="compare-controls">
@@ -353,6 +548,7 @@ nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
 <article><h3>最值得检查的差异　｜　同尺寸，两种说法</h3><p>豆包首轮提醒未达 2048，电商技能回执写「2K 级」。四张文件都是 <b>1330 × 1773</b>。若店铺要求长边至少 2048 像素，四张都差 275 像素。<a href="#db-compare">对照两张回执</a></p></article>
 </div>
 <p class="summary"><span>给千问的建议</span>选图前告诉商家需要什么账号和额度。拿到成图后自动查规格，标出需要核对的商品细节。下次换款沿用模特和验收规则，看独立出图率、首次审核通过率和每张采用成本。</p>
+<h3 class="record-title">补测实录与完整指令</h3>
 <details class="evidence" id="wb-retest" style="--c:#086857"><summary><strong>WorkBuddy</strong><span>美图 AI 试衣交付两款。从装好技能到拿到成图，还要过哪几步？</span><small>6 段计时 · 7 张实录 · 续跑 4 分 54 秒</small></summary>
 <div class="walk">
 <p class="note">WorkBuddy 5.13.2　/　美图设计室 AI 试衣 v1.0.38　/　2026.12.29　点击图片查看原始界面局部。</p>
@@ -418,9 +614,8 @@ Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤�
 <div class="step"><div><h3><span>02</span>豆包工作 · Picset 插件</h3><p>这是初次查看时的能力说明。后续已接通电商设计服务，三图过审后遇到豆包免费额度限制。<a href="#picset-retest">对照连接前后的实录</a>。</p><br><h3>Codex · 创意制作</h3><p><a href="https://openai.com/index/codex-for-every-role-tool-workflow/" target="_blank" rel="noopener noreferrer">OpenAI 的创意制作示例</a>覆盖商品素材。Creative Production 未连接，未拿本机试衣模板的结果代表该插件。</p><br><h3>千问办公 · 服装上身</h3><p>首轮已使用行业版的专门应用，两次都关闭提示词。可回看<a href="#trace-qwen">提交界面</a>和<a href="https://help.aliyun.com/zh/qwenwork/cn-ecommerce-core-virtual-try-on" target="_blank" rel="noopener noreferrer">产品说明</a>。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/操作实录/p1.png" aria-label="放大查看豆包工作 · Picset 插件的能力说明，初查时尚未连接"><img src="./千问办公实测-服装上身/操作实录/p1.png" width="596" height="669" alt="豆包工作 · Picset 插件的能力说明，初查时尚未连接"></a></div></div>
 </div></details>
 </section>
-<section id="instructions" class="block">
-<div class="kicker">01　/　首轮 · 实测界面与完整指令</div>
-<h2>同样换两件衣服，具体怎么下达任务？</h2>
+<section id="instructions" class="chapter" aria-labelledby="title-4">
+  <header class="chapter-head"><div class="chapter-label" title="首轮 · 实测界面与完整指令"><span>04</span>实测界面</div><h2 id="title-4">同样换两件衣服，具体怎么下达任务？</h2></header>
 <p><b>千问用选项表达要求。WorkBuddy 和豆包工作收到相同的两条消息。Codex 根据上下文写了两条工具指令。</b></p>
 <div class="evidlinks"><b>同一组输入</b><a href="./千问办公实测-服装上身/01-商品平铺图-藏蓝胸袋橙标T恤.png" target="_blank" rel="noopener">01 藏蓝胸袋款 ↗</a><a href="./千问办公实测-服装上身/02-商品平铺图-米白落日山形T恤.png" target="_blank" rel="noopener">02 米白印花款 ↗</a><a href="./千问办公实测-服装上身/03-共用参考图-男模正面穿搭-3比4.png" target="_blank" rel="noopener">03 灰衣男模 ↗</a></div>
 <p class="note">前三款由 Codex 代操作和输入。实测路径不能代表全部入口。展开看操作步骤，点击图片可放大。补拍已标注，Codex 一栏为调用记录和返回图。</p>
@@ -452,8 +647,8 @@ Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤�
 <div class="step"><div><h3><span>02 B</span>米白款 · 02 ＋ 03</h3><p>发给图像编辑工具的完整指令</p><blockquote>请用内置图像编辑能力直接生成 1 张电商服装上身图。将图2（03 男模参考图）的灰色上衣换为图1（02 商品平铺图）的米白 T 恤，忠实保留版型、橙色落日、绿色山形和浅色曲线，不加胸袋。保持 03 的脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K。只用本次附件，输出一张完整的男模上身照片。</blockquote><p class="note">返回 11 · 1086 × 1448。没有把藏蓝款成图传给第二次请求。</p></div><div><a class="still productout" href="./千问办公实测-服装上身/11-Codex上身图-米白落日山形T恤.png" target="_blank" rel="noopener" aria-label="放大查看Codex · 米白款实际返回图"><img width="1086" height="1448" alt="Codex · 米白款实际返回图" src="./千问办公实测-服装上身/11-Codex上身图-米白落日山形T恤.png"></a></div></div>
 </div></details>
 </section>
-<section id="flow" class="block"><div class="kicker">02　/　首轮 · 从第一件到第二件</div>
-<h2>千问能直接换衣服，另三种路径也能复用男模</h2>
+<section id="flow" class="chapter" aria-labelledby="title-5">
+  <header class="chapter-head"><div class="chapter-label" title="首轮 · 从第一件到第二件"><span>05</span>操作差异</div><h2 id="title-5">千问能直接换衣服，另三种路径也能复用男模</h2></header>
 <p>同样想保留一位男模、换两件上衣。千问把试穿条件做成选项，WorkBuddy 和豆包工作靠对话衔接，Codex 同时发出两次独立编辑请求。<a href="#setup4">另看美图试衣等路径的首次使用条件 ↑</a></p>
 <table id="how"><thead><tr><th>工具</th><th>第一件怎么做</th><th>第二件沿用什么</th><th>交付前能检查什么</th></tr></thead><tbody>
 <tr><th>千问办公</th><td data-title="首款">进入电商经营的「服装上身」。衣服直接上传，模特图进素材库再勾选。选试穿 2.0、2K、3∶4。两次「提示词」都关闭，本次未手写。</td><td data-title="换款">在第一张生成时点「重新编辑」，参考图和参数保留，只换衣服。两次提交相隔 70 秒。</td><td data-title="验收">商品图和成图可并排放大。两张尺寸一致，下载时保留了可选的 AI 生成标识。本次首次找入口、选参考图都多走了几步。</td></tr>
@@ -462,9 +657,8 @@ Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤�
 <tr><th>Codex</th><td data-title="首款">调用内置图像编辑工具。将商品与原始男模分别指定为服装参考和编辑对象。</td><td data-title="换款">两次请求各用一件商品和同一张男模原图，并行提交。未使用首张成图，也未测试先做完一件再对话换款。</td><td data-title="验收">原始成图与参考模特的像素尺寸一致，均低于偏好的 2K。可接着核对文件、对比细节和整理报告。后续核验另计。</td></tr>
 </tbody></table>
 <p class="note">Windows 实测版本为千问办公 2.9.4、WorkBuddy 5.13.2、豆包工作 2.32.14。Codex 使用本会话内置图像生成工具。仅说明本次实际走过的路径，未穷举各产品入口或推断底层模型。</p></section>
-<section id="clock" class="block">
-<div class="kicker">03　/　首轮 · 计时口径</div>
-<h2>从首款提交，到两张图都能看到</h2>
+<section id="clock" class="chapter" aria-labelledby="title-6">
+  <header class="chapter-head"><div class="chapter-label" title="首轮 · 计时口径"><span>06</span>计时口径</div><h2 id="title-6">从首款提交，到两张图都能看到</h2></header>
 <p>前三项记录前台首次观察到第二张预览的时间，包含换款操作和等待。Codex 只记录并行工具调用到两张图片返回的时间，单独列出。</p>
 <div class="tfact">
 <div class="tline"><strong class="q">千问办公</strong><b>4 分 08 秒</b><p>70 秒后提交第二件，再等 2 分 58 秒。两张任务卡的等待时间重叠。</p></div>
@@ -479,9 +673,8 @@ Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤�
 <p><b>尺寸。</b> 若某店铺要求交付文件长边至少 2048 像素，本次千问和 WorkBuddy 的原文件均满足，豆包工作和 Codex 需要进一步处理。这是示例验收条件，像素数本身不能说明清晰度。豆包工作为 1330 × 1773，比例接近 3∶4。</p>
 </div></details>
 </section>
-<section id="use" class="block">
-<div class="kicker">04　/　行业运营判断 · 从试穿到上架</div>
-<h2>四款都能出图，商家为什么愿意在下次上新时再用千问？</h2>
+<section id="use" class="chapter" aria-labelledby="title-7">
+  <header class="chapter-head"><div class="chapter-label" title="从试穿到上架"><span>07</span>运营判断</div><h2 id="title-7">四款都能出图，商家为什么愿意在下次上新时再用千问？</h2></header>
 <div class="callout"><b>商家要交付的是一批能上架的商品图。</b> 千问值得投入的，是把反复要交代的要求变成选项，把容易漏掉的商品差异提前标出来，把审核通过的设置留给下一批新品。这样店铺运营少学几步就能开工，负责人也能更快判断哪些图能用、哪些需要返工。</div>
 <p style="margin-top:14px"><b>实测线索</b>　千问可以选图试穿、保留参数换款、并排看图。WorkBuddy 的美图技能还原印花较好，但首次提交后才发现要补装组件并登录。豆包的电商技能也能接着做第二款，但相同尺寸出现两种说明。同一客户端接入 Picset 后，第三方积分足够，仍因豆包的周免费额度用完而中断。下列建议要用商家实际的上新记录验证。</p>
 <div class="decide">
@@ -492,7 +685,7 @@ Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤�
 <p class="metric"><b>单张实际采用成本</b> ＝（生成费用 ＋ 本批分摊的首次配置成本 ＋ 备图、审核和返工的人力成本）÷ 最终采用张数</p>
 <p class="note">如果像本次 Picset 一样没有交图，就单独记录中断位置和已投入的工时。采用张数为零时，单张采用成本无法计算。</p>
 <p class="note">试点时，让同类店铺用现有方法和新流程各做一批难度相近的商品，按相同标准验收。先确认商品还原和采用率不下降，再看每张采用成本及下批复用。两轮只用了两件模拟商品，第二件事先已安排，尚未验证商家自主完成、真实上架或持续复用。</p></section>
-<footer><span>服装上身实测　/　3 张模拟输入 · 首轮 8 张 · 补测 6 张 · 仅限本次样本</span><a href="#top">回到成图 ↑</a></footer></main>
+<footer><span>服装电商 · 2026.12.29 服装上身实测　/　3 张模拟输入 · 首轮 8 张 · 补测 6 张 · 仅限本次样本</span><a href="#top">回到成图 ↑</a></footer></main>
 <dialog id="viewer" aria-labelledby="viewtitle"><div class="row"><strong id="viewtitle"></strong><div id="dialogops"><button id="prev" aria-label="上一张">← 上一张</button><button id="next" aria-label="下一张">下一张 →</button><a id="original" target="_blank" rel="noopener">打开原图</a><button id="close">关闭</button></div></div><img id="big" alt=""></dialog>
 <dialog id="evidence-view" aria-labelledby="evidence-label"><div class="row"><strong id="evidence-label"></strong><a id="evidence-file" target="_blank" rel="noopener">打开原图</a><button id="evidence-exit">关闭</button></div><img id="evidence-image" alt=""></dialog>
 <script>
@@ -616,14 +809,122 @@ document.querySelectorAll('.still').forEach(a=>a.addEventListener('click',e=>{
 }));
 el('evidence-exit').onclick=()=>evidenceViewer.close();
 evidenceViewer.addEventListener('click',e=>{if(e.target===evidenceViewer)evidenceViewer.close()});
+// 目录只反映当前阅读位置，不随滚动改写地址或浏览历史。
+const reader=document.querySelector('.reader'), directory=el('directory');
+const parts=[...reader.querySelectorAll('.chapters a')].map(a=>({a,section:el(a.hash.slice(1))}));
+const direct=[...reader.querySelectorAll('.shortcuts a')];
+const narrowReader=matchMedia('(max-width:980px)');
+const smallSteps=matchMedia('(max-width:560px)');
+const records=[...document.querySelectorAll('.evidence')].map(node=>{
+  const label=node.querySelector('summary strong').textContent;
+  const name=({'wb-retest':'美图试衣','picset-retest':'Picset 插件','db-retest':'豆包电商技能','cx-retest':'Codex 试衣模板'})[node.id]||label;
+  const line=document.createElement('div');
+  line.className='record-line';
+  const title=document.createElement('strong'), meter=document.createElement('span'), close=document.createElement('button');
+  title.textContent=name;
+  close.type='button';close.textContent='收起实录';close.setAttribute('aria-label','收起'+name+'实录');
+  line.append(title,meter,close);
+  node.querySelector('.walk').prepend(line);
+  close.addEventListener('click',()=>{
+    node.open=false;
+    node.querySelector('summary').focus({preventScroll:true});
+    node.scrollIntoView({block:'start'});
+  });
+  const steps=[...node.querySelectorAll('.walk .step')].map(step=>({
+    step, text:step.querySelector('h3')?.textContent.replace(/^\d{1,2}\s*/,'')||''
+  }));
+  return {node,line,steps,meter};
+});
+function setDirectory(expanded){
+  directory.setAttribute('aria-expanded',String(expanded));
+}
+directory.addEventListener('click',()=>setDirectory(directory.getAttribute('aria-expanded')!=='true'));
+reader.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&directory.getAttribute('aria-expanded')==='true'){
+    event.preventDefault();event.stopPropagation();setDirectory(false);directory.focus({preventScroll:true});
+  }
+});
+document.addEventListener('pointerdown',event=>{if(!reader.contains(event.target))setDirectory(false)});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&directory.getAttribute('aria-expanded')==='true')setDirectory(false);
+});
+reader.addEventListener('focusout',event=>{if(event.relatedTarget&&!reader.contains(event.relatedTarget))setDirectory(false)});
+function trackReading(){
+  const edge=reader.getBoundingClientRect().bottom;
+  const line=edge+Math.min(95,(innerHeight-edge)*.17);
+  let active=parts[0];
+  for(const part of parts)if(part.section.getBoundingClientRect().top<=line)active=part;
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)active=parts[parts.length-1];
+  if(reader.dataset.current!==active.section.id){
+    reader.dataset.current=active.section.id;
+    for(const part of parts){
+      if(part===active)part.a.setAttribute('aria-current','location');
+      else part.a.removeAttribute('aria-current');
+    }
+    el('where-no').textContent=active.a.firstElementChild.textContent;
+    el('where').textContent=active.a.lastChild.textContent;
+  }
+  let sub='';
+  for(const {node,steps,meter} of records){
+    if(!node.open)continue;
+    const rect=node.getBoundingClientRect();
+    if(rect.bottom<=edge||rect.top>innerHeight)continue;
+    if(rect.top<=line&&rect.bottom>line)sub=node.id;
+    let progress='';
+    for(const [i,{step,text}] of steps.entries()){
+      if(step.getBoundingClientRect().top>line+22)break;
+      progress=(i+1)+' / '+steps.length+(smallSteps.matches||!text?'':'　'+text);
+    }
+    if(!progress)progress=steps.length?'共 '+steps.length+' 步':'';
+    if(meter.textContent!==progress)meter.textContent=progress;
+  }
+  for(const a of direct)a.classList.toggle('is-here',a.hash==='#'+sub);
+}
+let readingFrame=0;
+function refreshReading(){
+  if(!readingFrame)readingFrame=requestAnimationFrame(()=>{readingFrame=0;trackReading()});
+}
+window.addEventListener('scroll',refreshReading,{passive:true});
+window.addEventListener('resize',refreshReading);
+window.addEventListener('pageshow',refreshReading);
+document.addEventListener('toggle',refreshReading,true);
+narrowReader.addEventListener('change',()=>setDirectory(false));
+if('ResizeObserver' in window){
+  const measureReader=new ResizeObserver(()=>{
+    document.documentElement.style.setProperty('--measured-height',reader.offsetHeight+'px');
+    refreshReading();
+  });
+  measureReader.observe(reader);
+  for(const {section} of parts)measureReader.observe(section);
+}
 function openEvidence(){
-  const node=document.getElementById(location.hash.slice(1));
+  const node=el(location.hash.slice(1));
   if(!node)return;
   const parent=node.closest('details.evidence');
-  if(parent){parent.open=true;node.scrollIntoView({block:'start'})}
+  if(parent)parent.open=true;
+  node.scrollIntoView({block:'start'});
+  refreshReading();
 }
+document.addEventListener('click',event=>{
+  const a=event.target.closest('a[href^="#"]');
+  if(!a||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  const target=el(a.hash.slice(1));
+  if(!target)return;
+  setDirectory(false);
+  const parent=target.closest('details.evidence');
+  if(parent)parent.open=true;
+  if(a.hash===location.hash){event.preventDefault();openEvidence()}
+  if(reader.contains(a)&&narrowReader.matches){
+    requestAnimationFrame(()=>{
+      const next=target.matches('details')?target.querySelector('summary'):target;
+      if(!next.hasAttribute('tabindex'))next.tabIndex=-1;
+      next.focus({preventScroll:true});
+    });
+  }
+});
 window.addEventListener('hashchange',openEvidence);
-openEvidence();
 show(0,'full');
+openEvidence();
+trackReading();
 </script>
 </body></html>
