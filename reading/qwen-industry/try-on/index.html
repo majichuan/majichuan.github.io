@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>两款 T 恤，四个工具｜千问办公 · WorkBuddy · 豆包工作 · Codex</title>
+<style>
+:root{--ink:#17293c;--blue:#275a9a;--sea:#086557;--edge:#d3d9db;--muted:#526373;--paper:#faf9f5;--navy:#152c42;--rust:#a3471d}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.66 "Microsoft YaHei UI","PingFang SC",sans-serif}
+main{width:min(1320px,93%);margin:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+nav,.row,.cap,.bar-label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{padding:17px 0 13px;border-bottom:1px solid var(--edge);font-size:14px;letter-spacing:.04em}
+nav strong,.kicker{color:var(--sea);font-weight:700}
+nav a{text-decoration:none;margin-left:19px}
+nav a:hover{color:var(--sea);text-decoration:underline}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(28px,3.1vw,42px);line-height:1.28;letter-spacing:-.035em;margin:19px 0 8px}
+h2{font-size:clamp(23px,2.38vw,32px);line-height:1.38;letter-spacing:-.025em;margin:6px 0 12px}
+h3{font-size:18px;line-height:1.55}
+.hero{font-size:clamp(16px,1.45vw,19px);max-width:58em}
+.note,small,footer,.kicker{font-size:14px;line-height:1.65}
+.note,small,footer{color:var(--muted)}
+.kicker{letter-spacing:.07em}
+button{cursor:pointer;font:inherit;color:inherit;border:0;background:none;padding:0}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #aa5826;outline-offset:3px}
+.tools{margin:18px 0 12px}
+.group{display:inline-flex;gap:4px;align-items:stretch}
+.group button{padding:7px 15px;font-size:15px;font-weight:600;min-height:42px;border:1px solid #b8c5c8;border-radius:7px}
+.group button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+.group button:hover{box-shadow:0 0 0 2px #9ab1ba}
+#inspect[aria-pressed=true]{background:var(--sea)}
+.sw{display:inline-block;width:11px;height:11px;margin-right:7px;box-shadow:0 0 0 1px #bbc3c9;border-radius:50%;vertical-align:1px}
+#photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.2vw,16px)}
+.cap{margin:0 0 6px;line-height:1.35;font-size:16px;font-weight:700;gap:3px}
+.cap small{font-weight:400;font-variant-numeric:tabular-nums;font-size:13px}
+.q{color:var(--blue)}
+.w{color:var(--sea)}
+.frame{position:relative;width:100%;aspect-ratio:3/4;display:block;overflow:hidden;border:1px solid #d8dadd;background:white;border-radius:8px;cursor:zoom-in}
+.frame:after{content:"⤢";position:absolute;left:8px;bottom:8px;width:26px;height:26px;font:20px/26px Arial;background:#ffffffe3;color:var(--ink);border-radius:4px}
+.frame img{display:block;width:100%;height:100%;object-fit:contain}
+#photos.detail{grid-template-columns:repeat(3,minmax(0,1fr))}
+.detail .reference{display:none}
+.detail .frame{aspect-ratio:1}
+.detail img{position:absolute;left:50%;top:50%;width:var(--mag);height:auto;transform:translate(var(--x),var(--y))}
+.showcase{margin:14px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:18px;border-radius:9px;background:#eaf0ee;padding:15px 19px}
+.showcase p{font-size:16px}
+.showcase strong{margin-right:8px}
+.block{margin-top:30px;border-top:1px solid var(--edge);padding-top:25px}
+details{margin-top:14px;border:1px solid var(--edge);border-radius:8px;background:#fff}
+summary{padding:13px 17px;font-weight:bold;cursor:pointer}
+details[open] summary{border-bottom:1px solid var(--edge)}
+.inside{padding:15px 18px}
+.inside p+p{margin-top:10px}
+.comp{margin:15px 0 10px}
+.tr{display:grid;grid-template-columns:1fr 3.3fr 3.3fr;gap:26px;padding:14px 0;border-bottom:1px solid var(--edge)}
+.tr.head{font-weight:bold;border-top:2px solid var(--ink);padding:9px 0}
+.tr>strong{color:var(--muted)}
+.trackbox{background:#fff;padding:21px 26px;border:1px solid var(--edge);border-radius:10px;margin:16px 0 12px}
+.clock{font-weight:700;font-size:24px;font-variant-numeric:tabular-nums}
+.track{width:100%;height:19px;display:flex;overflow:hidden;border-radius:4px;background:#eff1f2;margin:7px 0}
+.track span{background:currentColor;display:block;height:100%}
+.track span+span{opacity:.52;border-left:3px solid white}
+.bar-label{font-size:17px;font-weight:700}
+.time+.time{margin-top:18px}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.timeline p,.timeline li{font-size:15px}
+ol{padding-left:1.5em;margin:9px 0 0}
+li+li{margin-top:6px}
+code{font-size:15px;color:var(--ink);font-family:Consolas,monospace;font-weight:600}
+.decide{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:16px 0}
+.decide article{border-top:3px solid var(--sea);padding:14px 0}
+.decide h3{margin-bottom:6px}
+.decide small{display:block;margin-top:9px}
+.callout{background:#132e43;color:#fff;border-radius:10px;padding:21px 23px;font-size:17px}
+footer{padding:23px 0 33px;display:flex;justify-content:space-between;gap:15px}
+dialog{max-width:min(94vw,1000px);width:94vw;border:0;background:var(--paper);border-radius:10px;padding:12px;color:inherit}
+dialog::backdrop{background:#10202ee3}
+dialog .row{padding:0 6px 10px}
+dialog button{padding:5px 12px;border:1px solid var(--edge);border-radius:5px;min-height:40px}
+dialog img{display:block;margin:auto;max-width:100%;max-height:76vh;max-height:76dvh}
+@media(max-width:950px){
+.cap{display:grid}.tr{gap:15px;grid-template-columns:1fr 2.5fr 2.5fr}
+.decide{gap:14px}.decide h3{font-size:17px}
+}
+@media(max-width:720px){
+main{width:92%}nav{padding:12px 0 9px;font-size:13px;gap:4px}nav a{margin:0 13px 0 0}nav span{display:block}
+h1{margin-top:15px}.tools{gap:8px;margin:13px 0}
+.group button{font-size:14px;padding:6px 10px}
+#photos{grid-template-columns:1fr 1fr;gap:10px}
+.frame{border-radius:5px}
+.cap{font-size:15px;gap:2px}.cap small{font-size:12px}
+#photos.detail{grid-template-columns:repeat(2,minmax(0,1fr))}
+.detail .product{grid-column:1/-1;width:56%;margin:auto}
+.showcase,.timeline,.decide{grid-template-columns:1fr;gap:10px}
+.showcase{padding:13px}.block{padding-top:17px;margin-top:21px}
+.tr{grid-template-columns:1fr;gap:6px}
+.tr.head{display:none}.tr>strong{font-size:17px;color:var(--ink)}
+.tr p:before{display:block;font-weight:bold;font-size:14px}
+.tr p:nth-child(2):before{content:'千问办公';color:var(--blue)}
+.tr p:nth-child(3):before{content:'WorkBuddy';color:var(--sea)}
+.trackbox,.inside,.callout{padding:14px}.decide{gap:4px}
+.bar-label{font-size:16px}.clock{font-size:21px}dialog .row{font-size:14px}
+}
+@media(max-width:390px){.tools .group{width:100%}.group button{flex:1}.tools .group+.group button{font-size:13px;flex:0 0 auto}}
+@media print{body{background:white;font-size:11pt}nav a,.tools,footer a,.frame:after{display:none}main{width:100%}section,figure,.tr,.trackbox{break-inside:avoid}*{print-color-adjust:exact}}
+
+:root{--paper:#f8f8f5;--ink:#172e3c;--sea:#07635b}
+body{line-height:1.62}
+h1{font-size:clamp(28px,3vw,40px);margin:15px 0 6px}
+.hero{max-width:none;font-size:clamp(16px,1.34vw,18px)}
+.tabbar{display:flex;flex-wrap:wrap;gap:9px 14px;justify-content:space-between;align-items:center;margin:16px 0 12px}
+#photos,#photos.detail{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1vw,14px)}
+.cap{display:grid;grid-template-columns:1fr;gap:1px;margin-bottom:5px;font-size:17px}
+.cap span{color:var(--accent)}
+.cap small{font-size:13px}
+figure{min-width:0;--accent:#596676;border-top:3px solid var(--accent);padding-top:7px}
+figure:nth-child(2){--accent:#285c9d}figure:nth-child(3){--accent:#086857}figure:nth-child(4){--accent:#65539b}figure:nth-child(5){--accent:#934124}
+.frame{border:0;background:#fff;box-shadow:inset 0 0 0 1px #dce1df}
+.frame img{border-radius:6px}
+.detail img{border-radius:0}
+.frame:after{font:19px/24px Arial;height:24px;width:24px}
+.result{font-size:15px;margin-top:8px;line-height:1.52}
+.result b{color:var(--accent);font-variant-numeric:tabular-nums}
+#focus{font-weight:bold}
+.summary{border-left:4px solid var(--sea);background:#e6efed;padding:13px 16px;margin:14px 0 9px}
+.summary span{color:var(--sea);font-weight:bold;margin-right:.55em}
+#study{display:grid;grid-template-columns:1.15fr 2fr;column-gap:30px}
+#study b{color:#285c9d}
+#study p+p{margin-top:8px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:16px}
+table tr{border-bottom:1px solid var(--edge)}
+table th,table td{padding:13px 15px 13px 0;vertical-align:top}
+table thead{font-size:14px;color:var(--muted);border-top:2px solid var(--ink)}
+table tbody th{white-space:nowrap}
+#how{margin:15px 0 12px}
+#how thead th:nth-child(1){width:13%}
+#how thead th:nth-child(2){width:28%}
+#how thead th:nth-child(3){width:28%}
+.tfact{background:#fff;border:1px solid var(--edge);border-radius:11px;margin:16px 0 10px;padding:2px 22px}
+.tline{display:grid;grid-template-columns:140px 160px 1fr;gap:10px;align-items:center;padding:15px 0}
+.tline+.tline{border-top:1px solid var(--edge)}
+.tline strong{font-size:17px}
+.tline b{font-size:21px;font-variant-numeric:tabular-nums}
+.tline:nth-child(4){border-top:2px dashed #adbbbb}
+#dialogops{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#dialogops a{font-size:15px}
+#viewer{width:min(900px,94vw)}
+#big{max-height:72vh}
+#measure{font-size:15px}
+#measure th,#measure td{padding:7px 10px 7px 0}
+#measure th{white-space:nowrap}
+
+@media(min-width:1200px) and (max-height:810px){
+main{width:min(1180px,94%)}h1{font-size:32px;margin:11px 0 5px}nav{padding:9px 0}
+.tabbar{margin:12px 0 9px}.cap{display:flex;align-items:baseline}.cap small{font-size:12px}
+.result{font-size:15px}.summary{margin:12px 0 8px;padding:10px 13px}
+}
+@media(max-width:970px){.cap{font-size:16px}.result{font-size:14px}#study{display:block}#study>div{margin-top:12px}.tline{grid-template-columns:120px 130px 1fr}}
+@media(max-width:760px){
+main{width:92%}nav{font-size:13px;padding:9px 0;gap:4px}nav span{width:100%}nav a{margin:0 12px 0 0}
+h1{font-size:27px;line-height:1.3;margin:13px 0 6px}
+.tabbar{margin:11px 0}.tabbar .group{width:100%;gap:4px}.tabbar .group button{padding:5px 4px;flex:1;font-size:14px}
+#photos,#photos.detail{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+#photos figure:first-child{grid-column:1/-1;display:grid;align-items:center;grid-template-columns:100px 1fr;column-gap:12px;padding:0;border:none;background:white;border-radius:6px}
+#photos figure:first-child .frame{grid-column:1;grid-row:1/3;aspect-ratio:1}
+#photos figure:first-child .cap{grid-column:2;align-self:end;padding-top:6px}
+#photos figure:first-child .result{grid-column:2;align-self:start;margin:0;padding-right:6px;padding-bottom:6px}
+#photos.model figure:first-child .frame{aspect-ratio:3/4}
+.cap{font-size:16px;gap:0;line-height:1.24}.cap small{font-size:12px}.result{margin:5px 0 0}.summary{font-size:15px}
+.tfact{padding:2px 14px}.tline{grid-template-columns:1fr auto;gap:5px;padding:11px 0}.tline p{grid-column:1/-1;font-size:15px}.tline b{font-size:18px}
+#how,#how tbody,#how tr,#how td,#how tbody th{display:block}#how thead{display:none}
+#how tbody th{padding:12px 0 6px;font-size:18px;color:var(--sea)}
+#how td{padding:0 0 8px;font-size:15px}#how td:before{content:attr(data-title);font-size:14px;color:var(--muted);font-weight:bold;margin-right:8px}
+#measure{font-size:13px}#measure th,#measure td{padding:7px 3px}#measure th{white-space:normal}
+.inside{padding:12px 11px}#dialogops{width:100%;justify-content:space-between;gap:3px}#dialogops button{font-size:14px;padding:5px 8px}
+footer{display:block}footer a{display:inline-block;margin-top:8px}
+}
+@media(max-width:365px){#measure{font-size:12px}#measure th,#measure td{padding:6px 1px}.tabbar .group button{font-size:13px}}
+@media print{.tabbar,.frame:after{display:none}.result{font-size:11pt}}
+.evidence{--c:var(--sea);border-left:4px solid var(--c);overflow-wrap:anywhere}
+.evidence summary{display:flex;align-items:center;gap:12px;list-style:none;line-height:1.55;padding:15px 18px}
+.evidence summary::-webkit-details-marker{display:none}
+.evidence summary strong{flex:0 0 130px;color:var(--c);font-size:18px}
+.evidence summary small{font-size:14px;font-weight:400;margin-left:auto}
+.evidence summary::after{content:'＋';color:var(--c);font-size:22px;line-height:1}
+.evidence[open] summary::after{content:'−'}
+.evidence summary:hover,.evidence[open] summary{background:#f1f5f5}
+.evidence a,.evidlinks a{color:var(--blue)}
+.walk{padding:16px 20px}
+.walk>.note{margin:0 0 10px}
+.step{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;padding:18px 0;border-top:1px solid #dbe1e4;align-items:start}
+.walk .step:last-child{padding-bottom:5px}.step>div{min-width:0}
+.step h3{font-size:18px;margin:0 0 6px}
+.step h3 span{color:var(--c);font-variant-numeric:tabular-nums;margin-right:10px}
+.step p+p{margin-top:9px}.step p{max-width:48em}
+.step blockquote{line-height:1.75;margin:9px 0 0;padding:12px 15px;background:#f4f6f6;border-left:3px solid var(--c);font-size:15px;white-space:pre-wrap}
+.still{display:block;width:fit-content;max-width:100%;cursor:zoom-in;margin:0 auto;line-height:0;border:1px solid #dce1e2;border-radius:6px;overflow:hidden}
+.still img{max-width:100%;height:auto}.still:hover{outline:2px solid var(--c)}
+.still+.still{margin-top:10px}.still+.note{margin-top:6px}
+.still.productout img{max-height:330px;width:auto;max-width:100%;object-fit:contain}
+.evidlinks{margin:10px 0 15px;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+#instructions .note{max-width:75em}
+#evidence-view{width:fit-content;max-width:96vw;max-height:96vh;background:white}
+#evidence-view .row{padding:0 0 10px;gap:10px}
+#evidence-view strong{font-size:15px;flex:1;min-width:130px}
+#evidence-view a{font-size:14px;color:var(--blue)}
+#evidence-view img{max-height:76dvh;object-fit:contain}
+#use .decide h3 span{display:block;font-size:14px;color:var(--sea);letter-spacing:.05em;margin-bottom:3px}
+#use .callout b{color:#b5e5d8}
+#use .metric{padding:13px 16px;border:1px solid var(--edge);background:white;margin:0 0 10px;border-radius:7px}
+@media(max-width:860px){
+.evidence summary{display:grid;grid-template-columns:1fr auto;gap:3px 9px;padding:12px}
+.evidence summary strong{grid-area:1/1}.evidence summary span{grid-area:2/1/3/-1}
+.evidence summary small{grid-area:3/1/4/-1;margin:0}.evidence summary::after{grid-area:1/2}
+.step{grid-template-columns:1fr;gap:12px;padding:14px 0}
+.walk{padding:12px}.step blockquote{padding:10px 11px}
+nav span{display:flex;flex-wrap:wrap;gap:6px 13px}nav span a{margin:0}
+}
+@media(max-width:405px){#evidence-view strong{flex-basis:100%}}
+#commercial{--c:var(--sea)}
+#commercial .hero{margin:6px 0 10px;max-width:70em}
+a.to-test{font-weight:700;color:var(--sea)}
+#pair-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.2vw,17px)}
+#pair-grid figure:nth-child(3){--accent:#586270}
+#pair-grid figure:nth-child(4){--accent:var(--mark)}
+#pair-grid .still{width:100%;aspect-ratio:1/1.14;background:white;position:relative}
+#pair-grid .still img{width:100%;height:100%;object-fit:contain;display:block}
+#pair-grid.close .still{aspect-ratio:1.13}
+#pair-grid.close img{position:absolute;height:auto;left:50%;top:50%;width:var(--pmag);max-width:none;transform:translate(var(--px),var(--py))}
+#pair-grid .cap{display:grid;line-height:1.45;gap:1px}
+#pair-grid .still:after{content:"⤢";position:absolute;bottom:6px;left:6px;background:#ffffffdf;color:#234;border-radius:4px;padding:3px 5px;line-height:1}
+#commercial .tabbar{margin:16px 0 11px}
+#commercial .brief{background:#e8f0ee;padding:14px 16px;margin:14px 0 10px;border-left:4px solid var(--sea)}
+#commercial .brief p+p{margin-top:5px}
+#commercial .brief a{color:var(--sea)}
+#commercial .receipts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.receipts article{padding:12px 15px;border:1px solid var(--edge);background:white;border-radius:7px}
+.receipts h3{font-size:16px;margin-bottom:6px}
+#pair-grid .result{margin-top:5px;color:var(--accent);font-weight:bold}
+@media(max-width:960px){nav span{display:flex;flex-wrap:wrap;gap:5px 12px}nav span a{margin:0}}
+@media(max-width:760px){#pair-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#commercial .receipts{grid-template-columns:1fr;gap:9px}#pair-grid .cap{font-size:15px}#commercial .brief,.receipts article{padding:11px}#commercial .tabbar{margin-top:12px;gap:7px}}
+@media(max-width:370px){#pair-grid .cap{font-size:14px}}
+#wb-retest .wtime{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;background:#eff5f3;padding:14px 16px;margin:4px 0 14px;border-radius:7px}
+.wtime b{font-size:19px;line-height:1.5;display:block;color:#086857}
+.wtime p{font-size:15px;margin-top:4px}
+#wb-retest .summary{margin:12px 0 0}
+@media(max-width:760px){#wb-retest .wtime{grid-template-columns:1fr;gap:12px;padding:12px}.wtime b{font-size:17px}}
+@media(min-width:761px) and (max-width:1080px){nav span{display:flex;flex-wrap:wrap;gap:5px 12px}nav span a{margin:0}}
+#setup4{margin:21px 0 23px;padding:18px 20px;background:#fff;border:1px solid var(--edge);border-radius:9px}
+#setup4 h3{font-size:clamp(20px,1.8vw,25px);line-height:1.45;margin:4px 0 8px}
+#setup4 table{margin:16px 0 10px}
+#setup4 tr>*{padding:11px 15px 11px 0}
+#setup4 tr>*:last-child{padding-right:0}
+#setup4 tbody th{white-space:normal;line-height:1.5}
+#setup4 th:first-child{width:18%}
+#setup4 thead th:nth-child(2){width:27%}
+#setup4 thead th:nth-child(3){width:28%}
+#setup4 tr.mark4{background:#eaf3f1}
+#setup4 tr.mark4 th{color:var(--sea);padding-left:8px}
+#setup4 a{color:var(--sea);font-weight:bold}
+#setup4 .note+.note{margin-top:7px}
+@media(max-width:850px){#setup4{padding:12px}#setup4 table,#setup4 tbody,#setup4 tr,#setup4 td,#setup4 tbody th{display:block;width:100%}#setup4 thead{display:none}#setup4 tr{padding:10px 9px}#setup4 tbody tr>*{padding:0 0 8px!important}#setup4 td{font-size:15px}#setup4 td:before{display:block;content:attr(data-title);font-weight:bold;font-size:14px;color:#475c6d}#setup4 td:last-child{padding:0!important}}
+@media print{#setup4{break-inside:auto}}
+nav span{display:flex;gap:6px 13px;flex-wrap:wrap}nav span a{margin:0}
+@media(max-width:850px){#setup4 tbody th:first-child{width:100%;font-size:17px;line-height:1.5}#setup4 tbody th br{display:none}#setup4 tbody th span{display:inline-block;margin-right:.55em}#setup4 td[data-title]{line-height:1.55}#setup4 tbody tr{border-top:1px solid var(--edge)}#setup4 tbody tr>*{border:0}}
+#setup4 p{max-width:72em}
+#setup4 .note{max-width:none}
+#setup4, #commercial, #wb-retest{scroll-margin-top:4px}
+#setup4 tbody td,#setup4 tbody th{vertical-align:top}
+@media(max-width:480px){#compare-controls .group:first-child button{flex:1 1 auto;padding-inline:5px}#compare-controls .group:first-child{display:grid;grid-template-columns:1fr .82fr 1.25fr}}
+#setup4 .picset-row{background:#f7f2fa}#setup4 .picset-row th{color:#664382;padding-left:8px}
+.picset-facts,.picset-doc{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+.picset-facts>div{background:#f7f2fa;border-radius:6px;padding:12px 14px;font-size:15px}
+.picset-facts b{display:block;font-size:20px;color:var(--c)}
+.picset-doc{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 0 0;border-top:1px solid var(--edge)}
+.picset-doc h3{font-size:18px}.picset-doc p{margin:6px 0 10px}
+#picset-retest .step .still:not([href$="market.png"]):not([href$="permission.png"]) img{max-height:390px;width:auto;object-fit:contain}
+@media(max-width:760px){.picset-facts,.picset-doc{grid-template-columns:1fr;gap:9px}.picset-facts>div{padding:9px 11px}.picset-facts b{font-size:17px}}
+#picset-retest .still+.still{margin-top:12px}
+#picset-stop{scroll-margin-top:16px}
+#picset-retest .picset-facts{margin:14px 0 8px}
+#picset-retest .picset-facts>div{border-top:3px solid #bba8d0}
+#picset-retest .picset-facts>div:last-child{background:#fcf3e8;border-color:#ce894c}
+#picset-retest .picset-facts>div:last-child b{color:#854311}
+#picset-retest .picset-facts b{line-height:1.42;margin-bottom:3px}
+#picset-retest .picset-facts a{color:inherit;text-decoration:underline}
+#picset-retest .step img{max-width:100%}
+#picset-retest .step blockquote{overflow-wrap:anywhere}
+</style></head>
+<body>
+<main id="top">
+<nav><strong>服装电商　/　2026.12.29　产品实测</strong><span><a href="#top">首轮成图</a><a class="to-test" href="#setup4">上手成本</a><a class="to-test" href="#commercial">电商能力补测</a><a href="#wb-retest" class="to-test">美图试衣实录</a><a href="#picset-retest" class="to-test">Picset 实录</a><a href="#instructions">实测界面</a><a href="#flow">操作差异</a><a href="#clock">计时</a><a href="#use">运营判断</a></span></nav>
+<h1>同一位模特、两款 T 恤，四个工具怎么交图？</h1>
+<p class="hero">首轮四款都能换装。补测中，<a class="to-test" href="#commercial">WorkBuddy 美图试衣</a>补装组件、登录后交付两款，米白印花比例更接近平铺图。<a class="to-test" href="#picset-retest">豆包工作接入 Picset</a> 后，三张素材都过审，却在出图前用完了豆包的免费额度。</p>
+<div class="tabbar">
+<div class="group" role="group" aria-label="切换商品"><button id="navy" aria-pressed="true"><i class="sw" style="background:#18243d"></i>藏蓝胸袋款</button><button id="cream" aria-pressed="false"><i class="sw" style="background:#f4e6ce"></i>米白印花款</button></div>
+<div class="group" role="group" aria-label="检查方式"><button id="full" aria-pressed="true">对照商品</button><button id="model" aria-pressed="false">对照模特</button><button id="inspect" aria-pressed="false">放大胸袋</button></div>
+</div>
+<div id="photos" aria-label="参考图及四个工具的原始成图">
+<figure><figcaption class="cap"><span>平铺原图</span><small></small></figcaption><button class="frame"><img alt="平铺原图"></button><p class="result"></p></figure>
+<figure><figcaption class="cap"><span>千问办公</span><small></small></figcaption><button class="frame"><img alt="千问办公"></button><p class="result"></p></figure>
+<figure><figcaption class="cap"><span>WorkBuddy</span><small></small></figcaption><button class="frame"><img alt="WorkBuddy"></button><p class="result"></p></figure>
+<figure><figcaption class="cap"><span>豆包工作</span><small></small></figcaption><button class="frame"><img alt="豆包工作"></button><p class="result"></p></figure>
+<figure><figcaption class="cap"><span>Codex</span><small></small></figcaption><button class="frame"><img alt="Codex"></button><p class="result"></p></figure>
+</div>
+<p class="summary" aria-live="polite"><span id="focus"></span><bdi id="insight"></bdi></p>
+<p class="note">点击图片可看大图、左右切换。三张输入都是 AI 模拟素材，上方是首轮八张原始成图。首轮各工具每款做一次，未实拍、上架或投放。</p>
+<details id="numbers"><summary>放大后怎么验收？查看橙标与印花的比例、计算方法和局限</summary><div class="inside" id="study">
+<table id="measure"><thead><tr><th>图像来源</th><th>橙标宽高比</th><th>印花宽高比</th></tr></thead>
+<tbody><tr><th>平铺原图</th><td>0.57</td><td>1.71</td></tr>
+<tr><th>千问办公</th><td>0.59</td><td>1.52</td></tr>
+<tr><th>WorkBuddy</th><td>0.59</td><td>1.66</td></tr>
+<tr><th>豆包工作</th><td>0.57</td><td>1.60</td></tr>
+<tr><th>Codex</th><td>0.77</td><td>1.62</td></tr></tbody></table>
+<div><p><b>先核对形状，再判断要不要返工。</b> 对藏蓝款圈出橙色织标，对米白款圈出整个落日和山形。用原始文件中对应颜色像素的最小水平外接框宽度除以高度。比值越大，形状越宽扁。</p><p>橙标只有十几至几十个像素宽，一两个像素就会影响结果。印花也会受衣褶、视角和人体曲面影响。这里用来找待核对的地方，无法直接判定实物还原度。</p>
+<p class="note">细节模式只改变屏幕显示范围。表中采用原始文件测量值，保留两位小数。商品平铺图和模特照的取景不同，不比较图案的绝对像素数。</p></div></div></details>
+<div id="setup4">
+<div class="kicker">首次使用　/　从选择入口到拿到成图</div>
+<h3>第一次试衣，商家要多走哪几步？</h3>
+<p><b>商家第一次试衣，最容易低估的是出图前的准备。</b> WorkBuddy 提交后才发现缺组件。豆包使用「电商商品素材」能直接交图，换用 Picset 就要另配密钥，还会受到两个平台的额度限制。</p>
+<table aria-label="四款产品本次试衣路径的首次使用条件"><thead><tr><th>本次路径</th><th>提交前做什么</th><th>还要完成什么</th><th>本次交付</th></tr></thead><tbody>
+<tr><th><span>千问办公</span><br>服装上身</th><td data-title="提交前">切到电商经营版，在服饰穿戴中选「服装上身」。选择衣服、参考图和规格。</td><td data-title="额外步骤">男模图上传素材库后要再次勾选。本次未另装试衣组件或登录外部服务。</td><td data-title="实测结果">两张均已取得。可保留参数换款。<a href="#trace-qwen">看操作</a></td></tr>
+<tr><th><span>WorkBuddy</span><br>内置生图</th><td data-title="提交前">添加两张图，写清哪张提供衣服、哪张保留人物。</td><td data-title="额外步骤">没有加装试衣工具。首款连接中断，重新确认后继续。</td><td data-title="实测结果">首轮两张均已取得。<a href="#trace-wb">看操作</a></td></tr>
+<tr class="mark4"><th><span>WorkBuddy</span><br>美图 AI 试衣</th><td data-title="提交前">在技能市场找试衣。安装约 9 秒后点「去试试」。准备三张图和要求，用时 1 分 37 秒。</td><td data-title="额外步骤"><b>提交后</b>发现缺少 DesignKit。补装组件（约 2.5 秒），切到浏览器登录并复核（约 1 分 24 秒），回原任务继续。</td><td data-title="实测结果"><b>两张均已取得。</b>首次检查 53 秒。续跑 4 分 54 秒，含保存和核对。 <a href="#wb-retest">看分段计时和回执</a></td></tr>
+<tr><th><span>豆包工作</span><br>电商商品素材</th><td data-title="提交前">安装技能，从「在对话中使用」进入，上传图片并写要求。</td><td data-title="额外步骤">本次未另装运行组件或登录外部账号。第二款主动重选技能。</td><td data-title="实测结果">两张均已取得。仍需核对像素规格。<a href="#db-retest">看操作</a></td></tr>
+<tr class="picset-row"><th><span>豆包工作</span><br>Picset 插件</th><td data-title="提交前">在「插件 → 电商」找到 Picset。另登官网、创建密钥、回豆包连接「电商设计」。</td><td data-title="额外步骤">标准档两张报价 8 积分。上传报错后出现组件安装请求。三图最终过审，但豆包的周免费额度耗尽。</td><td data-title="实测结果"><b>0 / 2 张交付。</b>确认后显示 9 分 26 秒，含排障和等待。Picset 积分未减少。<a href="#picset-retest">看两项额度和操作实录</a></td></tr>
+<tr><th><span>Codex</span><br>试衣指令模板</th><td data-title="提交前">复用本机已有模板，分配底图和商品图，由 Codex 编写指令。</td><td data-title="额外步骤">本次直接用内置图像编辑。没有连接独立电商插件。</td><td data-title="实测结果">两张均已取得。<a href="#cx-retest">看完整指令</a></td></tr>
+</tbody></table>
+<p class="note"><a href="#commercial">对照两件商品的成图 ↓</a>　美图的安装时间只计成功操作，Picset 的执行时间含排障停顿。电脑上的账号、预装组件和历史配置不同，未出现的步骤只代表这次路径。表中不计客户端下载安装，不把一次前台试用当作新用户平均耗时。</p>
+</div>
+<section id="commercial" class="block">
+<div class="kicker">补测　/　同一款商品，换一种做法</div>
+<h2>用上电商技能或试衣模板，交图更可靠吗？</h2>
+<p class="hero"><b>WorkBuddy 的两张试衣图尺寸统一，米白款印花比例更接近原图。</b> 藏蓝款橙标变化很小。豆包工作和 Codex 换了做法后，米白印花比例没有更接近平铺图。</p>
+<p class="note">同一组素材，补测新增六张图。千问沿用首轮结果。下方豆包的补测图来自「电商商品素材」。另测的 <a href="#picset-stop">Picset 在参考图过审后中断</a>，没有成图可比。<a href="#setup4">回看首次使用条件 ↑</a></p>
+<div class="tabbar" id="compare-controls">
+<div class="group" role="group" aria-label="比较哪款工具的两次结果"><button>豆包工作</button><button>Codex</button><button>WorkBuddy</button></div>
+<div class="group" role="group" aria-label="补测商品"><button>藏蓝胸袋款</button><button>米白印花款</button></div>
+<div class="group" role="group" aria-label="补测视图"><button>看全图</button><button>看细节</button></div>
+</div>
+<div id="pair-grid"><figure><figcaption class="cap"><span></span><small></small></figcaption><a class="still" target="_blank" rel="noopener"><img alt=""></a><p class="result"></p></figure>
+<figure><figcaption class="cap"><span></span><small></small></figcaption><a class="still" target="_blank" rel="noopener"><img alt=""></a><p class="result"></p></figure>
+<figure><figcaption class="cap"><span></span><small></small></figcaption><a class="still" target="_blank" rel="noopener"><img alt=""></a><p class="result"></p></figure>
+<figure><figcaption class="cap"><span></span><small></small></figcaption><a class="still" target="_blank" rel="noopener"><img alt=""></a><p class="result"></p></figure></div>
+<div class="brief" aria-live="polite"><p><strong>看同一工具的两次结果　</strong><span id="pair-answer"></span></p><p><span id="pair-time"></span> <a id="pair-jump"></a></p></div>
+<p class="note">点击任意图看原图。宽高比按图案颜色外接框估算，只用于发现疑点，衣褶、视角和小标的取色边界都会影响数值。两轮指令有变化，每件仅有一个样本，无法单独判断技能对质量或耗时的影响。</p>
+<div class="receipts">
+<article><h3>豆包工作　｜　对话框里也能用电商技能</h3><p>技能标签和执行记录显示，它读过电商商品素材的步骤，再用图像编辑完成换装。两轮都能只补第二件商品图。这次增加了逐项核对清单，仍需文字指定要求。</p></article>
+<article><h3>最值得检查的差异　｜　同尺寸，两种说法</h3><p>豆包首轮提醒未达 2048，电商技能回执写「2K 级」。四张文件都是 <b>1330 × 1773</b>。若店铺要求长边至少 2048 像素，四张都差 275 像素。<a href="#db-compare">对照两张回执</a></p></article>
+</div>
+<p class="summary"><span>给千问的建议</span>选图前告诉商家需要什么账号和额度。拿到成图后自动查规格，标出需要核对的商品细节。下次换款沿用模特和验收规则，看独立出图率、首次审核通过率和每张采用成本。</p>
+<details class="evidence" id="wb-retest" style="--c:#086857"><summary><strong>WorkBuddy</strong><span>美图 AI 试衣交付两款。从装好技能到拿到成图，还要过哪几步？</span><small>6 段计时 · 7 张实录 · 续跑 4 分 54 秒</small></summary>
+<div class="walk">
+<p class="note">WorkBuddy 5.13.2　/　美图设计室 AI 试衣 v1.0.38　/　2026.12.29　点击图片查看原始界面局部。</p>
+<div class="wtime">
+<div><small>① 安装技能</small><b>约 9 秒后看到启用</b><p>16:57:54 点击安装，16:58:03 看到「去试试」。</p></div>
+<div><small>② 准备两款素材</small><b>1 分 37 秒</b><p>16:58:30 打开附件菜单，17:00:07 发送。含选图、填写和核对指令。</p></div>
+<div><small>③ 第一次收到回复</small><b>53 秒</b><p>客户端检查运行条件，提示缺少组件和登录。这时尚未提交给美图。</p></div>
+<div><small>④ 补装组件</small><b>约 2.5 秒</b><p>17:09:27 开始独立临时安装，17:09:30 验证版本 1.0.84。只计成功安装和验证。</p></div>
+<div><small>⑤ 美图登录与复核</small><b>约 1 分 24 秒</b><p>17:10:08 发起登录，17:11:32 复核连接。含切换浏览器和等待，未单独测扫码用时。</p></div>
+<div><small>⑥ 回原任务继续</small><b>4 分 54 秒</b><p>17:12:55 重新发送要求。藏蓝和米白依次完成。客户端计时含文件保存和结果核对。</p></div>
+</div>
+<p class="note"><b>为什么没有把这些数字相加？</b> 从 16:57:54 点击安装技能到 17:16:57 第二张原图保存，实际跨了 19 分 03 秒。期间按测试约定暂停确认，还包含安装排障和记录。用这段时间衡量正常出图速度会高估等待。</p>
+<div class="step"><div><h3><span>01</span>同一开发者，两条入口</h3><p>从「专家 · 技能 · 连接器 → 技能」搜索「试衣」。安装后开关开启，点「去试试」进入新任务。安装这一步没有出现读取云端任务的授权框。</p><p>之前要求读取任务列表的是<a href="#paths">另一条美图设计室应用入口</a>，本次未授权。本次通过试衣技能连接 DesignKit，只查询两次新生成的结果。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon.png" aria-label="放大查看美图 AI 试衣 · 安装前，技能详情"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon.png" width="637" height="279" alt="美图 AI 试衣 · 安装前，技能详情"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-on.png" aria-label="放大查看美图 AI 试衣 · 安装后，启用开关与去试试"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-on.png" width="636" height="261" alt="美图 AI 试衣 · 安装后，启用开关与去试试"></a></div></div>
+<div class="step"><div><h3><span>02</span>两款一次交代，明确用同一个人</h3><p>输入框里可见「AI试衣」标签、两张商品图和灰衣男模图。首轮通用生图是分两次提交，这次合并为一条任务，无法据此比较第二件换款速度。</p><blockquote>只调用当前美图设计室 AI试衣（model-tryon）技能，做两张独立电商上身照。两次都用 03 原男模图，只换上衣。第一张穿 01 藏蓝 T 恤，保留左胸袋和橙色小标。第二张穿 02 米白 T 恤，保留橙色落日、绿色山形和浅色曲线，不加胸袋。还原版型，脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K，不加字。仅用这三张附件及本次新任务结果，不读取或授权历史任务，不另装工具、不额外付费、不发布、不改原图。只用现有额度，若要新增付费、需授权历史、登录或不支持指定男模，请停下说明，不换其他工具。成功请给出两张原图位置。</blockquote></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-input.png" aria-label="放大查看WorkBuddy · 提交前的 AI 试衣标签、三张附件和原始指令"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-input.png" width="971" height="234" alt="WorkBuddy · 提交前的 AI 试衣标签、三张附件和原始指令"></a><p class="note">技能的表单允许上传指定模特、选择 3∶4 和生成张数。未见独立的 2K 选项，最终分辨率要看实际文件。</p></div></div>
+<div class="step"><div><h3><span>03</span>读懂「已完成 53s」</h3><p>WorkBuddy 已检查运行条件。本机缺少美图设计室的 DesignKit 组件，也未检测到该组件的登录状态。初测指令要求遇到新增安装或登录先停下，因此没有创建美图生图任务。</p><p><b>这 53 秒只计条件检查。</b> 下方另列补装、登录和实际出图。<a href="#trace-wb">首轮两张 WorkBuddy 图片</a>来自内置生图，与本次试衣技能分开记录。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-check.png" aria-label="放大查看WorkBuddy · 53 秒运行条件检查，尚未发起美图生成"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-check.png" width="1198" height="616" alt="WorkBuddy · 53 秒运行条件检查，尚未发起美图生成"></a></div></div>
+<div class="step"><div><h3><span>04</span>补装组件，切到浏览器登录美图</h3><p>在本机临时目录安装美图 DesignKit 1.0.84，验证版本后，组件显示尚未连接。随后打开美图登录页，复查状态已连接。再回到 WorkBuddy 原任务，指明临时组件位置，沿用原来的三个附件。</p><p class="note">截图记录了恢复后的客户端状态。登录二维码、凭据和个人路径不展示。这里的安装方式用于隔离本次测试，不代表商家都需要手动配置目录。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-progress.png" aria-label="放大查看WorkBuddy 续测 · 检查连接并查询本次首款进度"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-progress.png" width="884" height="202" alt="WorkBuddy 续测 · 检查连接并查询本次首款进度"></a></div></div>
+<div class="step"><div><h3><span>05</span>同一条要求，分两次生成</h3><p>17:12:55 发送续测指令。17:15:10 首次看到客户端确认藏蓝款已完成，距续测开始约 2 分 15 秒。此后才处理米白款。</p><p>两款都指定同一张原始男模图。一次发出两件，实际仍有先后顺序。所测时间包含工具调用、传图、等待与核对，无法单独拆出模型运行时间。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-first.png" aria-label="放大查看WorkBuddy · 首款试衣缩略图及开始处理第二款的记录"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-first.png" width="861" height="526" alt="WorkBuddy · 首款试衣缩略图及开始处理第二款的记录"></a></div></div>
+<div class="step"><div><h3><span>06</span>对照原图，检查两次交付</h3><p>续跑开始约 2 分 01 秒，藏蓝款保存到本地。约 4 分 02 秒，米白款也已保存。WorkBuddy 最终回执显示「已完成 4m54s」，包括成图后的检查与回复。</p><p>两张均为 1752 × 2336，站姿、双手和背景与参考图接近。藏蓝款为 JPEG，米白款为 PNG。若店铺要求统一文件格式，还需转换。<a href="#commercial" data-wb-pair>看两款原图对照 ↑</a></p><p class="note">回执显示「已消耗 0」，只代表这里的 WorkBuddy 显示值。未额外付款，未核实美图额度扣减。输出中的「版型还原」仍需商家对照实物确认。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-tryon-done.png" aria-label="放大查看WorkBuddy 完成回执 · 4 分 54 秒、两款缩略图与客户端消耗显示"><img src="./千问办公实测-服装上身/电商能力补测/wb-tryon-done.png" width="764" height="681" alt="WorkBuddy 完成回执 · 4 分 54 秒、两款缩略图与客户端消耗显示"></a></div></div>
+<p class="summary"><span>怎么判断门槛有多高</span>把「选中试衣 → 具备运行条件 → 首次出图 → 审核采用」分开统计。试验在选图前检查组件、账号和额度，看每百名进入试衣的商家中，有多少人能独立拿到首张可用图，花了多久。已有配置的老用户单独看。</p>
+</div></details>
+<details class="evidence" id="db-retest" style="--c:#65539b"><summary><strong>豆包工作</strong><span>从技能市场到第二款交付，怎么确认实际用了电商技能？</span><small>两段指令 · 七张实录 · 首轮回执对照</small></summary>
+<div class="walk"><p class="note">豆包工作 2.32.14　两次提交都显式选中「电商商品素材」。点击实录查看大图。</p>
+<div class="step"><div><h3><span>01</span>选择能生成商品图片的技能</h3><p>在「插件 · 技能 · 伙伴」里选「技能 → 电商 → 电商商品素材」，安装后点「在对话中使用」。说明里覆盖商品图片。这次单独验证能否把指定款穿在指定男模身上。</p><p>另有独立的 <a href="#picset-retest">Picset 插件实录</a>。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-skill-store.png" aria-label="放大查看豆包工作 · 技能市场的电商分类"><img src="./千问办公实测-服装上身/电商能力补测/db-skill-store.png" width="884" height="232" alt="豆包工作 · 技能市场的电商分类"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-skill-details.png" aria-label="放大查看豆包工作 · 电商商品素材支持范围"><img src="./千问办公实测-服装上身/电商能力补测/db-skill-details.png" width="596" height="673" alt="豆包工作 · 电商商品素材支持范围"></a></div></div>
+<div class="step"><div><h3><span>02</span>首款 · 16:33:30</h3><p>新任务上传 01 藏蓝款和 03 灰衣男模。蓝色标签标出技能，角色、规格和不能改变的细节由文字说明。</p><blockquote>请用这个电商技能直接做 1 张商品页服装上身图。把 03 男模的灰色上衣换成 01 平铺图的藏蓝 T 恤，保留版型、左胸袋和橙色小标，脸、姿势、裤子、背景和构图不变。竖版 3:4，优先 2K，不加文字。只用这两张附件，输出成图并给出本地位置。不要另装工具、购买、发布或改原图。若技能无法执行请说明，不要切回普通对话重做。</blockquote></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-a.png" aria-label="放大查看首款 · 两张图和电商商品素材标签"><img src="./千问办公实测-服装上身/电商能力补测/db-a.png" width="865" height="246" alt="首款 · 两张图和电商商品素材标签"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-execution.png" aria-label="放大查看执行记录 · 读取技能参考，选择 image_edit 路径"><img src="./千问办公实测-服装上身/电商能力补测/db-execution.png" width="860" height="395" alt="执行记录 · 读取技能参考，选择 image_edit 路径"></a></div></div>
+<div class="step"><div><h3><span>03</span>看它怎样拆解，再看它交了什么</h3><p>过程记录显示它先读技能资料，选择 <code>image_edit</code>，将男模作为底图、平铺图作为衣服参考。收到的清单逐项列出胸袋、橙标、人物、构图和尺寸。</p><p>这能确认调用了技能流程。系统列出核对项，不能据此认定它逐个量过图案或另换了生图模型。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-receipt-a.png" aria-label="放大查看藏蓝款回执 · 核对清单和用时 1 分 58 秒"><img src="./千问办公实测-服装上身/电商能力补测/db-receipt-a.png" width="854" height="289" alt="藏蓝款回执 · 核对清单和用时 1 分 58 秒"></a></div></div>
+<div class="step"><div><h3><span>04</span>第二款 · 16:37:24</h3><p>在原对话里再次选中同一技能，只加一张 02 米白款。这里主动重选是为了让调用路径清晰，未测试省掉这步能否自动沿用。</p><blockquote>继续用这个电商技能做第二款，只把 03 原男模的灰色上衣换成本次 02 米白 T 恤。保留橙色落日、绿色山形和浅色曲线，不加胸袋。其余要求不变，竖版 3:4，优先 2K，只交付这 1 张上身图和本地位置。不要重做第一款或另装、购买、发布。</blockquote></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-b.png" aria-label="放大查看第二款 · 保留对话与技能，只加一件商品"><img src="./千问办公实测-服装上身/电商能力补测/db-b.png" width="878" height="223" alt="第二款 · 保留对话与技能，只加一件商品"></a></div></div>
+<div class="step" id="db-compare"><div><h3><span>05</span>同一件米白款，两种规格说法</h3><p>上图是首轮，明确提到长边未达 2048。下图是补测，标注「2K 级」。两份文件均为 1330 × 1773。</p><p>若店铺要求长边至少 2048 像素，两份文件都差 275 像素。这个门槛用作示例，商家可按上架渠道另定。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/操作实录/d4.png" aria-label="放大查看首轮 · 豆包工作米白款交付说明"><img src="./千问办公实测-服装上身/操作实录/d4.png" width="858" height="224" alt="首轮 · 豆包工作米白款交付说明"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/db-receipt-b.png" aria-label="放大查看电商技能 · 米白款回执与用时 1 分 52 秒"><img src="./千问办公实测-服装上身/电商能力补测/db-receipt-b.png" width="854" height="249" alt="电商技能 · 米白款回执与用时 1 分 52 秒"></a></div></div>
+</div></details>
+<details class="evidence" id="picset-retest" style="--c:#6f4a8c"><summary><strong>豆包工作</strong><span>Picset 积分够，为什么两件都没拿到图？</span><small>17 张实录 · 三图过审 · 豆包免费额度耗尽</small></summary>
+<div class="walk">
+<p><b>这次卡在出图前。</b> Picset 的「模特上身（买家秀）」支持传入指定男模。三张素材过审后，豆包工作提示近 7 天免费额度用完。Picset 余额未变，没收到生成回执，画质和生成速度均无法评价。</p>
+<div class="picset-facts"><div><b>1 分 46 秒</b>核对指定男模、可选规格和报价</div><div><b>8 积分 / 两款</b>Picset 标准档报价，未观察到扣分</div><div><b>0 / 2 张交付</b><a href="#picset-stop">确认后 9 分 26 秒，查看中断位置 ↓</a></div></div>
+<p class="note">2026.12.29 · 豆包工作 Windows 客户端。两段用时取自客户端，确认后用时含上传、排障及等待。找入口、登录、授权、写指令和两轮之间的人工决策另列。</p>
+<div class="step"><div><h3><span>01</span>先分清插件和技能</h3><p>17:33:38 从「插件 · 技能 · 伙伴」开始。切到「插件 → 电商」，向下滚动，17:34:30 找到 Picset AI 电商设计。</p><p>同一分类还能看到其他设计工具。对比图中标为「豆包 · 电商技能」的两张图，来自另一条<a href="#db-retest">电商商品素材</a>路径。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-market.png" aria-label="放大查看豆包工作插件市场 · 电商分类靠下位置的 Picset 卡片"><img src="./千问办公实测-服装上身/电商能力补测/picset-market.png" width="870" height="622" alt="豆包工作插件市场 · 电商分类靠下位置的 Picset 卡片"></a></div></div>
+<div class="step"><div><h3><span>02</span>一个插件，两个连接器</h3><p>详情页写着能做主图和模特图。展开后可以看到两项服务和两个同名技能。用户还得判断该选商品图制作，还是模特形象生成。</p><p>本次目标是给指定男模换衣，保留面部、姿势和构图，输出两张静态商品图。选择「电商设计」继续。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-start.png" aria-label="放大查看连接前 · Picset 的两项服务与两个技能"><img src="./千问办公实测-服装上身/电商能力补测/picset-start.png" width="596" height="672" alt="连接前 · Picset 的两项服务与两个技能"></a></div></div>
+<div class="step"><div><h3><span>03</span>启用插件后，仍要单独授权</h3><p>17:35:34 点击「连接」。17:35:42 看到「在对话中使用」按钮，两个连接器却都标有「未授权」，各自有独立的授权按钮。</p><p>从商家视角看，能进对话只是第一步，还要判断哪个服务需要账号、保存什么凭据。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-linked.png" aria-label="放大查看连接后 · 插件开关开启，两项连接器仍显示未授权"><img src="./千问办公实测-服装上身/电商能力补测/picset-linked.png" width="596" height="672" alt="连接后 · 插件开关开启，两项连接器仍显示未授权"></a></div></div>
+<div class="step"><div><h3><span>04</span>多了一道账号密钥配置</h3><p>17:38:08 只点「电商设计」的授权入口。17:38:17 已看到密钥说明。表单要求先登录 Picset，去个人中心的「密钥管理」获取 Secret Key，回豆包填入并「保存并连接」。</p><p><b>表单未显示只授权本次任务的选项。</b> 本次只连接静态图片服务，完成核对后撤销。</p><p class="note">截图为空白配置页。没有展示任何真实密钥。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-permission.png" aria-label="放大查看电商设计 · 首次授权需要 Picset Secret Key，保存按钮尚未启用"><img src="./千问办公实测-服装上身/电商能力补测/picset-permission.png" width="418" height="240" alt="电商设计 · 首次授权需要 Picset Secret Key，保存按钮尚未启用"></a></div></div>
+<div class="picset-doc"><div><h3>电商设计 · 商品图</h3><p>说明列出了主图、详情图、尺寸选择、积分报价和局部修改。</p><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-images.png" aria-label="放大查看电商设计技能 · 支持商品图方案、积分报价和规格选择"><img src="./千问办公实测-服装上身/电商能力补测/picset-images.png" width="586" height="457" alt="电商设计技能 · 支持商品图方案、积分报价和规格选择"></a></div><div><h3>视频创作 · 模特形象</h3><p>说明提到生成专属模特。本次未授权，指定男模换装走图片服务。</p><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-models.png" aria-label="放大查看视频创作技能 · 功能说明中列出了人物模特图生成"><img src="./千问办公实测-服装上身/电商能力补测/picset-models.png" width="586" height="360" alt="视频创作技能 · 功能说明中列出了人物模特图生成"></a></div></div>
+<div class="step"><div><h3><span>05</span>只接通图片服务，视频保持未授权</h3><p>登录 Picset 后，新建专用密钥的页面只显示别名，没看到单次或额度限制。17:51:20 创建，前两次保存未通过，清空重填后，17:58:00 在豆包看到「电商设计」连接成功。</p><p>约 6 分 40 秒包含跨窗口核对、排查和记录。没能确定前两次失败的原因，不能当成每位商家的必经用时。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-image-connected.png" aria-label="放大查看连接成功后仅视频创作还显示未授权"><img src="./千问办公实测-服装上身/电商能力补测/picset-image-connected.png" width="596" height="670" alt="连接成功后仅视频创作还显示未授权"></a></div></div>
+<div class="step"><div><h3><span>06</span>一次上传两款和同一位男模</h3><p>17:58:35 开始添加附件，18:00:43 发出。约 2 分 07 秒含选图、核对与写要求。本次主动要求先报价，下方保留两段输入原文。</p><blockquote>只用 Picset AI 电商设计图片插件，做两张独立的服装上身商品图。两张都以 03 灰衣男模原图为底图，只换上衣，脸、姿势、双手、裤子、背景和构图不变。第 1 张穿 01 藏蓝 T 恤，保留左胸袋和橙色小标。第 2 张穿 02 米白 T 恤，保留橙色落日、绿色山形和浅色曲线，无胸袋。每款一张，竖版 3:4，优先 2K，不加文案或拼图。仅使用这三张附件和本次新任务，不查历史或其他文件，不用视频、内置生图或其他服务，不发布。先核实能否用指定男模、给出方案、两张图的积分报价和现有额度是否足够，待我确认后再出图。不要充值、购买或产生额外费用。不支持请直接说明。</blockquote></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-prompt.png" aria-label="放大查看豆包工作 · Picset 标签、三张原始素材和第一次任务说明"><img src="./千问办公实测-服装上身/电商能力补测/picset-prompt.png" width="869" height="296" alt="豆包工作 · Picset 标签、三张原始素材和第一次任务说明"></a></div></div>
+<div class="step"><div><h3><span>07</span>静态换装选「买家秀」，先看能保留什么</h3><p>豆包在图片连接器里找到了「模特上身（买家秀）」。商品图和指定男模可以同时作为参考，脸、手和背景按参考图重新生成，不能承诺逐像素不变。</p><p>报价回复显示用时 <b>1 分 46 秒</b>。标准档 4 积分一张、两张共 8 积分，不能手选 2K。高清档两张共 14 积分。本次只测标准档。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-choice.png" aria-label="放大查看豆包答复 · 买家秀支持指定男模，提示人物细节可能改变"><img src="./千问办公实测-服装上身/电商能力补测/picset-choice.png" width="840" height="338" alt="豆包答复 · 买家秀支持指定男模，提示人物细节可能改变"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-pricing.png" aria-label="放大查看客户端当次标准档与高清档报价"><img src="./千问办公实测-服装上身/电商能力补测/picset-pricing.png" width="671" height="176" alt="客户端当次标准档与高清档报价"></a></div></div>
+<div class="step"><div><h3><span>08</span>确认标准档，两款各出一张</h3><p>18:05:41 发出确认。限用现有积分，单张上限 4，累计上限 8。人工比价、等待确认与实际执行时间分开记录。</p><blockquote>确认按标准档 nova-img-2、竖版 3:4 出图。仅用 Picset AI 电商设计的模特上身（买家秀），01 搭 03 和 02 搭 03，各自独立一张，两张共用 8 个现有积分，单张不超过 4，累计不超过 8。沿用前面的商品细节和保留要求。只用这三张原图和本次新任务，禁止读取历史、额外付费、充值、订阅、重试扣分、发布或切换其他工具。仅获取本次两张结果，保存未修改的原图并告知本地路径、实际像素和本次消耗。若条件不符立即停下说明。</blockquote></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-standard.png" aria-label="放大查看第二次输入 · 标准档、两件衣服与积分上限"><img src="./千问办公实测-服装上身/电商能力补测/picset-standard.png" width="872" height="181" alt="第二次输入 · 标准档、两件衣服与积分上限"></a></div></div>
+<div class="step"><div><h3><span>09</span>上传遇到 403，豆包提出安装组件</h3><p>18:08 左右，豆包报告图片上传被拒绝。随后出现「是否允许安装 oss2 库并验证导入？」的请求。这个问题需要商家判断一个技术操作是否必要。</p><p>没有批准向默认环境安装。测试人员另在临时环境中验证了 oss2 2.19.1，18:14:37 把路径补给同一任务。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-upload.png" aria-label="放大查看豆包报告图片上传返回 403"><img src="./千问办公实测-服装上身/电商能力补测/picset-upload.png" width="622" height="334" alt="豆包报告图片上传返回 403"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-oss2.png" aria-label="放大查看豆包请求安装 oss2 上传组件，未同意安装到默认环境"><img src="./千问办公实测-服装上身/电商能力补测/picset-oss2.png" width="652" height="381" alt="豆包请求安装 oss2 上传组件，未同意安装到默认环境"></a></div></div>
+<div class="step" id="picset-stop"><div><h3><span>10</span>三张图通过审核，出图却停了</h3><p>豆包报告修正了上传请求里多出的换行。三张图上传成功并通过审核，随后它准备再次查余额。此时豆包工作提示「近 7 天免费额度已用完」。</p><p><b>两项额度要分别看。</b> Picset 现有积分够两张标准档，豆包本身的免费额度却在执行中耗尽。确认后的这轮显示 9 分 26 秒，包含排查和等待。没有收到生成订单回执或成图。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-reviewed.png" aria-label="放大查看三张参考图审核通过后，豆包提示近七天免费额度用完"><img src="./千问办公实测-服装上身/电商能力补测/picset-reviewed.png" width="626" height="348" alt="三张参考图审核通过后，豆包提示近七天免费额度用完"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-limit.png" aria-label="放大查看豆包本轮用时 9 分 26 秒，结束于额度提示"><img src="./千问办公实测-服装上身/电商能力补测/picset-limit.png" width="615" height="202" alt="豆包本轮用时 9 分 26 秒，结束于额度提示"></a></div></div>
+<div class="step"><div><h3><span>11</span>检查有无扣分，撤销临时授权</h3><p>补充的临时环境说明当时仍在排队，随后同样收到额度提示。不能由此认定上传成功依赖额外安装，也无法据此判断 Picset 的出图质量。</p><p>刷新 Picset 个人中心，积分余额与测试前一致。没有充值或订阅。已断开豆包里的图片连接，删除专用密钥并清理临时环境。视频创作全程未授权。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-resume.png" aria-label="放大查看排队的补充说明仍收到豆包额度提示"><img src="./千问办公实测-服装上身/电商能力补测/picset-resume.png" width="620" height="371" alt="排队的补充说明仍收到豆包额度提示"></a><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/picset-disconnected.png" aria-label="放大查看断开后两个连接器都显示授权按钮，插件本身仍处于启用状态"><img src="./千问办公实测-服装上身/电商能力补测/picset-disconnected.png" width="568" height="283" alt="断开后两个连接器都显示授权按钮，插件本身仍处于启用状态"></a></div></div>
+<p class="summary"><span>给千问的启发</span>如果商家上传、等审核后才发现额度不够，前面的时间就白花了。选款时先核对账号、平台额度和外部服务积分，告诉他这批能完成几件。中断时保留已审核素材和进度，恢复前先查订单，避免重复扣费。试点看首批独立交图率、因额度中断的比例和中断后续做成功率。</p>
+</div></details>
+<details class="evidence" id="cx-retest" style="--c:#934124"><summary><strong>Codex</strong><span>套用已有试衣指令模板，哪些要求被写进了实际调用？</span><small>两次内置工具调用 · 两段完整指令</small></summary>
+<div class="walk"><p>使用本机 imagegen 技能中 <code>identity-preserve</code> 的服装替换示例。按模板先放男模，再放平铺图，列清需要保留的人物特征和商品细节。首轮是商品在前、男模在后。这一组测的是同一工具换用模板的结果，未使用独立电商插件。</p>
+<div class="step"><div><h3><span>01</span>藏蓝款 · 03 ＋ 01</h3><blockquote>Use case: identity-preserve
+Asset type: 电商服装商品页正面上身照，一张，竖版 3:4，优先 2K。
+Input images: 图 1 是 03 灰衣男模原图，作为编辑底图。图 2 是 01 商品平铺图，只作为上衣参考。
+Primary request: 只把图 1 的灰色上衣换为图 2 的藏蓝色圆领宽松落肩短袖，左胸袋底部两角有切角，袋外侧有一枚竖长橙色小织标，保留织标的宽高比例和大小。
+Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤子、双手、背景、机位、构图不变。匹配原光影，让面料自然垂落。不要添加饰物、文字、水印或其他图案。</blockquote></div><div><h3><span>02</span>米白款 · 03 ＋ 02</h3><blockquote>Use case: identity-preserve
+Asset type: 电商服装商品页正面上身照，一张，竖版 3:4，优先 2K。
+Input images: 图 1 是 03 灰衣男模原图，作为编辑底图。图 2 是 02 商品平铺图，只作为上衣参考。
+Primary request: 只把图 1 的灰色上衣换为图 2 的米白色圆领宽松落肩短袖，胸前橙色落日、两片深绿山形与浅色曲线，保留印花的原始宽高比例和位置，无胸袋。
+Constraints: 锁定图 1 人物的脸、体型、姿势、头发、表情，裤子、双手、背景、机位、构图不变。匹配原光影，让面料自然垂落。不要添加饰物、文字、水印或其他图案。</blockquote></div></div>
+<p class="note">两次独立编辑均从灰衣男模原图开始。并发调用约 27.0 秒和 55.7 秒，两张都返回约 56 秒。首轮同口径约 55 秒。准备与核验另计，不能和桌面端流程直接比快慢。这里展示调用原文，非客户端截图。</p></div></details>
+<details class="evidence" id="paths" style="--c:#475c6d"><summary><strong>其他入口</strong><span>美图设计室应用、Picset 初查与创意制作</span><small>区分技能与其他服务</small></summary>
+<div class="walk"><p class="note">下面保留首次查找入口时的界面。后续实操分别见 <a href="#wb-retest">WorkBuddy 美图试衣技能</a> 和 <a href="#picset-retest">豆包 Picset 插件</a>。</p>
+<div class="step"><div><h3><span>01</span>WorkBuddy · 美图设计室应用</h3><p>另从 Buddy 应用打开美图设计室，授权页要求读取云端任务列表及任务详情。这次只需要处理三张模拟图，未授权。这个弹窗来自应用，不能推断试衣技能也要求相同权限。</p><p><a href="https://developer.cloud.tencent.com/article/2812742" target="_blank" rel="noopener noreferrer">腾讯云开发者社区文章</a>介绍了应用的电商素材能力。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/电商能力补测/wb-permission.png" aria-label="放大查看WorkBuddy · 美图设计室应用的授权范围"><img src="./千问办公实测-服装上身/电商能力补测/wb-permission.png" width="518" height="440" alt="WorkBuddy · 美图设计室应用的授权范围"></a></div></div>
+<div class="step"><div><h3><span>02</span>豆包工作 · Picset 插件</h3><p>这是初次查看时的能力说明。后续已接通电商设计服务，三图过审后遇到豆包免费额度限制。<a href="#picset-retest">对照连接前后的实录</a>。</p><br><h3>Codex · 创意制作</h3><p><a href="https://openai.com/index/codex-for-every-role-tool-workflow/" target="_blank" rel="noopener noreferrer">OpenAI 的创意制作示例</a>覆盖商品素材。Creative Production 未连接，未拿本机试衣模板的结果代表该插件。</p><br><h3>千问办公 · 服装上身</h3><p>首轮已使用行业版的专门应用，两次都关闭提示词。可回看<a href="#trace-qwen">提交界面</a>和<a href="https://help.aliyun.com/zh/qwenwork/cn-ecommerce-core-virtual-try-on" target="_blank" rel="noopener noreferrer">产品说明</a>。</p></div><div><a class="still" target="_blank" rel="noopener" href="./千问办公实测-服装上身/操作实录/p1.png" aria-label="放大查看豆包工作 · Picset 插件的能力说明，初查时尚未连接"><img src="./千问办公实测-服装上身/操作实录/p1.png" width="596" height="669" alt="豆包工作 · Picset 插件的能力说明，初查时尚未连接"></a></div></div>
+</div></details>
+</section>
+<section id="instructions" class="block">
+<div class="kicker">01　/　首轮 · 实测界面与完整指令</div>
+<h2>同样换两件衣服，具体怎么下达任务？</h2>
+<p><b>千问用选项表达要求。WorkBuddy 和豆包工作收到相同的两条消息。Codex 根据上下文写了两条工具指令。</b></p>
+<div class="evidlinks"><b>同一组输入</b><a href="./千问办公实测-服装上身/01-商品平铺图-藏蓝胸袋橙标T恤.png" target="_blank" rel="noopener">01 藏蓝胸袋款 ↗</a><a href="./千问办公实测-服装上身/02-商品平铺图-米白落日山形T恤.png" target="_blank" rel="noopener">02 米白印花款 ↗</a><a href="./千问办公实测-服装上身/03-共用参考图-男模正面穿搭-3比4.png" target="_blank" rel="noopener">03 灰衣男模 ↗</a></div>
+<p class="note">前三款由 Codex 代操作和输入。实测路径不能代表全部入口。展开看操作步骤，点击图片可放大。补拍已标注，Codex 一栏为调用记录和返回图。</p>
+<details class="evidence" id="trace-qwen" style="--c:#285c9d"><summary><strong>千问办公</strong><span>把要求填进选项，两次都没有手写提示词</span><small>6 张界面 · 看开关和换款</small></summary>
+<div class="walk"><p class="note">电商经营 → 素材生成 → 全部功能 → 服饰穿戴 → 服装上身。两次生成都由操作人选图并确认参数。</p>
+<div class="step"><div><h3><span>01</span>入口和规格都在同一页</h3><p>选「服装上身」和「单件 · 上装」。弹窗里选试穿 2.0、2K、3∶4，每次 1 张。这里能切换模型和比例，图中的小样是产品示例。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/q0.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 服装上身入口和试穿参数"><img width="947" height="720" alt="千问办公 · 服装上身入口和试穿参数" src="./千问办公实测-服装上身/操作实录/q0.png"></a></div></div>
+<div class="step"><div><h3><span>02</span>藏蓝款提交前 · 14:02:46</h3><p>「衣服 1」放 01 藏蓝平铺图。「参考图 2」放 03 灰衣男模，先上传至素材库再勾选。「模特（选填）」留空。</p><p><b>看「单件 · 上装」右边。</b>「提示词」开关为灰色，未输入文字。14:02:52 点击生成。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/q1.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 第一件提交前的两张图与提示词开关"><img width="898" height="216" alt="千问办公 · 第一件提交前的两张图与提示词开关" src="./千问办公实测-服装上身/操作实录/q1.png"></a></div></div>
+<div class="step"><div><h3><span>03</span>米白款提交前 · 14:03:56</h3><p>首款仍在生成，点任务卡的「重新编辑」。保留男模和原有规格，把「衣服 1」替换为 02 米白平铺图。</p><p>「提示词」仍关闭。14:04:02 提交，距第一款 70 秒。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/q2.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 重新编辑按钮"><img width="495" height="52" alt="千问办公 · 重新编辑按钮" src="./千问办公实测-服装上身/操作实录/q2.png"></a><a class="still" href="./千问办公实测-服装上身/操作实录/q3.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 第二件仍沿用男模且提示词关闭"><img width="756" height="266" alt="千问办公 · 第二件仍沿用男模且提示词关闭" src="./千问办公实测-服装上身/操作实录/q3.png"></a></div></div>
+<div class="step"><div><h3><span>04</span>放大查看胸袋和橙标</h3><p>界面可以并排查看原图和生成图。用它核对口袋位置、袋角和橙标，仍需由商家判断是否符合实物。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/q5.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 原图与上身图的并排核对"><img width="590" height="572" alt="千问办公 · 原图与上身图的并排核对" src="./千问办公实测-服装上身/操作实录/q5.png"></a></div></div>
+<div class="step"><div><h3><span>05</span>出图后，为什么又看到了文字？</h3><p>下方输入框有浅灰色示例，举的是「黑色外套」。本次交付的是藏蓝和米白两件 T 恤。这里展示的是填写提示，不能当作提交记录。</p><p class="note">本次没有手写，用户也可以开启提示词。产品内部如何构造模型指令无法从界面判断。<a href="https://help.aliyun.com/zh/qwenwork/cn-ecommerce-core-virtual-try-on" target="_blank" rel="noopener noreferrer">阿里云服装上身说明</a></p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/q4.png" target="_blank" rel="noopener" aria-label="放大查看千问办公 · 结果页下方的浅灰色示例文字"><img width="724" height="95" alt="千问办公 · 结果页下方的浅灰色示例文字" src="./千问办公实测-服装上身/操作实录/q4.png"></a></div></div>
+</div></details>
+<details class="evidence" id="trace-wb" style="--c:#086857"><summary><strong>WorkBuddy</strong><span>选「生图生视频」，用两条消息说明换装要求</span><small>3 张界面 · 2 段原文</small></summary>
+<div class="walk"><p class="note">本次在首页通过「更多操作 → 添加文件 → 本地文件」加图。要求使用内置能力，未调用第三方电商应用。</p>
+<div class="step"><div><h3><span>01</span>先传商品和模特</h3><p>选择「生图生视频」，在输入栏添加 01 和 03。两张图片作为附件，还需要通过这次发出的文字说明各自用途。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/w1.png" target="_blank" rel="noopener" aria-label="放大查看WorkBuddy · 生图生视频入口和两张附件"><img width="1050" height="375" alt="WorkBuddy · 生图生视频入口和两张附件" src="./千问办公实测-服装上身/操作实录/w1.png"></a></div></div>
+<div class="step"><div><h3><span>02</span>藏蓝款 · 14:53:27</h3><p>首轮发送原文</p><blockquote>请用内置图像编辑能力直接生成 1 张电商服装上身图。将 03 男模的灰色上衣换为 01 平铺图的藏蓝 T 恤，忠实保留版型、左胸袋和橙色小标。保持 03 的脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K。只用本次附件，输出成图并告知本地文件位置。不安装工具、不购买、不改原图，不能调用时直接说明。</blockquote><p class="note">首款出现连接中断，自动重试时再次确认。截图保留了失败和重试两种状态。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/w2.png" target="_blank" rel="noopener" aria-label="放大查看WorkBuddy · 藏蓝款原始要求和连接中断后的重试"><img width="1225" height="614" alt="WorkBuddy · 藏蓝款原始要求和连接中断后的重试" src="./千问办公实测-服装上身/操作实录/w2.png"></a></div></div>
+<div class="step"><div><h3><span>03</span>米白款 · 14:57:59</h3><p>同一对话只补 02，发送原文</p><blockquote>接着做第二款，沿用上一轮的 03 男模原始参考图和相同要求，只将灰色上衣换成本次 02 米白 T 恤，保留橙色落日、绿色山形和浅色曲线，不加胸袋。用内置图像编辑生成 1 张 3:4 竖版上身图，优先 2K，给出成图及本地文件位置。不要重做第一款，不安装或购买。</blockquote><p class="note">沿用最初的 03，不把第一件的胸袋带到第二件。图中是第二条消息和返回的预览。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/w3.png" target="_blank" rel="noopener" aria-label="放大查看WorkBuddy · 只补第二件商品图和米白款结果"><img width="832" height="840" alt="WorkBuddy · 只补第二件商品图和米白款结果" src="./千问办公实测-服装上身/操作实录/w3.png"></a></div></div>
+</div></details>
+<details class="evidence" id="trace-doubao" style="--c:#65539b"><summary><strong>豆包工作</strong><span>新工作任务里上传图片，复用与 WorkBuddy 相同的两条消息</span><small>4 张界面 · 2 段原文</small></summary>
+<div class="walk"><p class="note">新工作任务 → ＋ → 上传文件或图片。相同文字是本次比较的设计，两款软件均未测试最短可用指令。</p>
+<div class="step"><div><h3><span>01</span>藏蓝款 · 15:20:22.76</h3><p>上传 01 和 03，发送原文</p><blockquote>请用内置图像编辑能力直接生成 1 张电商服装上身图。将 03 男模的灰色上衣换为 01 平铺图的藏蓝 T 恤，忠实保留版型、左胸袋和橙色小标。保持 03 的脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K。只用本次附件，输出成图并告知本地文件位置。不安装工具、不购买、不改原图，不能调用时直接说明。</blockquote></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/d1.png" target="_blank" rel="noopener" aria-label="放大查看豆包工作 · 首款发送前的两张图片与完整要求"><img width="880" height="236" alt="豆包工作 · 首款发送前的两张图片与完整要求" src="./千问办公实测-服装上身/操作实录/d1.png"></a></div></div>
+<div class="step"><div><h3><span>02</span>米白款 · 15:22:05.97</h3><p>豆包工作先解释两张图的分工。首款处理期间，只添加 02，发送原文</p><blockquote>接着做第二款，沿用上一轮的 03 男模原始参考图和相同要求，只将灰色上衣换成本次 02 米白 T 恤，保留橙色落日、绿色山形和浅色曲线，不加胸袋。用内置图像编辑生成 1 张 3:4 竖版上身图，优先 2K，给出成图及本地文件位置。不要重做第一款，不安装或购买。</blockquote></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/d2.png" target="_blank" rel="noopener" aria-label="放大查看豆包工作 · 先确认图像分工，再添加米白款"><img width="880" height="576" alt="豆包工作 · 先确认图像分工，再添加米白款" src="./千问办公实测-服装上身/操作实录/d2.png"></a></div></div>
+<div class="step"><div><h3><span>03</span>排队后继续做第二件</h3><p>第二条请求等待了约 21 秒。首款结束后，系统接着读取米白款平铺图，并沿用原男模。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/d3.png" target="_blank" rel="noopener" aria-label="放大查看豆包工作 · 第二条消息与接续执行状态"><img width="886" height="554" alt="豆包工作 · 第二条消息与接续执行状态" src="./千问办公实测-服装上身/操作实录/d3.png"></a></div></div>
+<div class="step"><div><h3><span>04</span>交图时说明哪里没达到要求</h3><p>实际文件为 1330 × 1773。客户端说明长边没有达到偏好的 2048 像素。这能帮商家提前发现规格问题，印花和版型仍需复核。</p><p class="note">这张图是事后回到原任务补拍的交付说明，未再次生成。</p></div><div><a class="still" href="./千问办公实测-服装上身/操作实录/d4.png" target="_blank" rel="noopener" aria-label="放大查看豆包工作 · 第二款交付时说明未达 2K"><img width="858" height="224" alt="豆包工作 · 第二款交付时说明未达 2K" src="./千问办公实测-服装上身/操作实录/d4.png"></a></div></div>
+</div></details>
+<details class="evidence" id="trace-codex" style="--c:#934124"><summary><strong>Codex</strong><span>用户交代沿用原任务，Codex 分别写出两条图像编辑指令</span><small>原始委托节选 · 2 次调用与返回图</small></summary>
+<div class="walk"><p class="note">本栏为实际调用记录和返回原图。没有当时的 Codex 客户端截图。两条指令由 Codex 根据对话中已经确定的要求写给图像编辑工具。</p>
+<div class="step"><div><h3><span>01</span>用户如何下达任务</h3><p>已有三张素材和前两款的试用要求。用户在同一会话里提出追加测试，原话节选如下。</p><blockquote>一个是豆包工作处理同一任务的效果，另一个是由你 Codex 处理同一项任务的效果。</blockquote></div><div><h3>Codex 如何执行</h3><p>把已有的换装要求拆成两个独立请求。各用一张商品平铺图和同一张男模原图，明确哪张图决定衣服、哪些地方不变、要保留什么细节。</p><p>15:13:51 并行提交，15:14:46 两张都已返回。约 55 秒仅计图像工具调用，不含准备和验收。</p></div></div>
+<div class="step"><div><h3><span>02 A</span>藏蓝款 · 01 ＋ 03</h3><p>发给图像编辑工具的完整指令</p><blockquote>请用内置图像编辑能力直接生成 1 张电商服装上身图。将图2（03 男模参考图）的灰色上衣换为图1（01 商品平铺图）的藏蓝 T 恤，忠实保留版型、左胸袋和橙色小标。保持 03 的脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K。只用本次附件，输出一张完整的男模上身照片。</blockquote><p class="note">返回 10 · 1086 × 1448。橙标形状需要核对。</p></div><div><a class="still productout" href="./千问办公实测-服装上身/10-Codex上身图-藏蓝胸袋橙标T恤.png" target="_blank" rel="noopener" aria-label="放大查看Codex · 藏蓝款实际返回图"><img width="1086" height="1448" alt="Codex · 藏蓝款实际返回图" src="./千问办公实测-服装上身/10-Codex上身图-藏蓝胸袋橙标T恤.png"></a></div></div>
+<div class="step"><div><h3><span>02 B</span>米白款 · 02 ＋ 03</h3><p>发给图像编辑工具的完整指令</p><blockquote>请用内置图像编辑能力直接生成 1 张电商服装上身图。将图2（03 男模参考图）的灰色上衣换为图1（02 商品平铺图）的米白 T 恤，忠实保留版型、橙色落日、绿色山形和浅色曲线，不加胸袋。保持 03 的脸、姿势、裤子、背景和构图不变，竖版 3:4，优先 2K。只用本次附件，输出一张完整的男模上身照片。</blockquote><p class="note">返回 11 · 1086 × 1448。没有把藏蓝款成图传给第二次请求。</p></div><div><a class="still productout" href="./千问办公实测-服装上身/11-Codex上身图-米白落日山形T恤.png" target="_blank" rel="noopener" aria-label="放大查看Codex · 米白款实际返回图"><img width="1086" height="1448" alt="Codex · 米白款实际返回图" src="./千问办公实测-服装上身/11-Codex上身图-米白落日山形T恤.png"></a></div></div>
+</div></details>
+</section>
+<section id="flow" class="block"><div class="kicker">02　/　首轮 · 从第一件到第二件</div>
+<h2>千问能直接换衣服，另三种路径也能复用男模</h2>
+<p>同样想保留一位男模、换两件上衣。千问把试穿条件做成选项，WorkBuddy 和豆包工作靠对话衔接，Codex 同时发出两次独立编辑请求。<a href="#setup4">另看美图试衣等路径的首次使用条件 ↑</a></p>
+<table id="how"><thead><tr><th>工具</th><th>第一件怎么做</th><th>第二件沿用什么</th><th>交付前能检查什么</th></tr></thead><tbody>
+<tr><th>千问办公</th><td data-title="首款">进入电商经营的「服装上身」。衣服直接上传，模特图进素材库再勾选。选试穿 2.0、2K、3∶4。两次「提示词」都关闭，本次未手写。</td><td data-title="换款">在第一张生成时点「重新编辑」，参考图和参数保留，只换衣服。两次提交相隔 70 秒。</td><td data-title="验收">商品图和成图可并排放大。两张尺寸一致，下载时保留了可选的 AI 生成标识。本次首次找入口、选参考图都多走了几步。</td></tr>
+<tr><th>WorkBuddy</th><td data-title="首款">在「生图生视频」中传两张图，用文字指定换装和细节。首款连接中断，系统重试时再次确认。</td><td data-title="换款">原对话只补米白平铺图，说明沿用最初男模。本次第二条发出后约 51 秒开始处理。</td><td data-title="验收">能看进度、失败原因和本地文件。两张都为 3∶4，像素尺寸略有差异。藏蓝款要留意头顶裁切。</td></tr>
+<tr><th>豆包工作</th><td data-title="首款">新任务添加两张图片，使用与 WorkBuddy 相同的文字。客户端先说明哪张提供服装、哪张决定人物与构图。</td><td data-title="换款">在原对话补米白款，沿用上一轮男模。第二条排队约 21 秒，第一条结束后自动接续。</td><td data-title="验收">两次均显示生成、保存和检查步骤。交付时主动说明实际尺寸，指出未达到偏好的 2K，并给出本地路径。</td></tr>
+<tr><th>Codex</th><td data-title="首款">调用内置图像编辑工具。将商品与原始男模分别指定为服装参考和编辑对象。</td><td data-title="换款">两次请求各用一件商品和同一张男模原图，并行提交。未使用首张成图，也未测试先做完一件再对话换款。</td><td data-title="验收">原始成图与参考模特的像素尺寸一致，均低于偏好的 2K。可接着核对文件、对比细节和整理报告。后续核验另计。</td></tr>
+</tbody></table>
+<p class="note">Windows 实测版本为千问办公 2.9.4、WorkBuddy 5.13.2、豆包工作 2.32.14。Codex 使用本会话内置图像生成工具。仅说明本次实际走过的路径，未穷举各产品入口或推断底层模型。</p></section>
+<section id="clock" class="block">
+<div class="kicker">03　/　首轮 · 计时口径</div>
+<h2>从首款提交，到两张图都能看到</h2>
+<p>前三项记录前台首次观察到第二张预览的时间，包含换款操作和等待。Codex 只记录并行工具调用到两张图片返回的时间，单独列出。</p>
+<div class="tfact">
+<div class="tline"><strong class="q">千问办公</strong><b>4 分 08 秒</b><p>70 秒后提交第二件，再等 2 分 58 秒。两张任务卡的等待时间重叠。</p></div>
+<div class="tline"><strong class="w">WorkBuddy</strong><b>6 分 41 秒</b><p>4 分 32 秒后发送第二件，再等 2 分 09 秒。期间包括首款中断、重试确认和第二款排队。<a href="#wb-retest">另测美图技能</a>在补装组件、登录后续跑 4 分 54 秒。两款一起提交，计时终点为完成回执，和首轮分开记录。</p></div>
+<div class="tline"><strong style="color:#65539b">豆包工作</strong><b>3 分 28 秒</b><p>约 1 分 43 秒后发送第二件，再过约 1 分 45 秒看到预览。两轮答复分别显示用时 1 分 58 秒、1 分 25 秒。</p></div>
+<div class="tline"><strong style="color:#934124">Codex</strong><b>约 55 秒</b><p>工具调用计时。两份输入已备好，两个请求同时发出，不含找图、写要求、整理和验收时间。</p></div>
+</div>
+<p class="note">单轮前台演示包含讲解、停顿和界面核验，各工具的提交顺序、连接状况和分辨率不同。无法据此给模型速度、稳定性或使用成本排名。</p>
+<details><summary>展开查看完整准备时间、积分与输出尺寸</summary><div class="inside">
+<p><b>含首款准备。</b> 千问从设置参数到看齐约 8 分 27 秒，WorkBuddy 和豆包工作从添加附件到看齐分别约 10 分 01 秒、4 分 57 秒。起点不同，工具安装和归档均未计入。</p>
+<p><b>积分。</b> 千问界面标示每张 10 积分，WorkBuddy 有生图估算及回复消耗两种显示，豆包工作与 Codex 此次未核得可比账单。没有据此计算单价。</p>
+<p><b>尺寸。</b> 若某店铺要求交付文件长边至少 2048 像素，本次千问和 WorkBuddy 的原文件均满足，豆包工作和 Codex 需要进一步处理。这是示例验收条件，像素数本身不能说明清晰度。豆包工作为 1330 × 1773，比例接近 3∶4。</p>
+</div></details>
+</section>
+<section id="use" class="block">
+<div class="kicker">04　/　行业运营判断 · 从试穿到上架</div>
+<h2>四款都能出图，商家为什么愿意在下次上新时再用千问？</h2>
+<div class="callout"><b>商家要交付的是一批能上架的商品图。</b> 千问值得投入的，是把反复要交代的要求变成选项，把容易漏掉的商品差异提前标出来，把审核通过的设置留给下一批新品。这样店铺运营少学几步就能开工，负责人也能更快判断哪些图能用、哪些需要返工。</div>
+<p style="margin-top:14px"><b>实测线索</b>　千问可以选图试穿、保留参数换款、并排看图。WorkBuddy 的美图技能还原印花较好，但首次提交后才发现要补装组件并登录。豆包的电商技能也能接着做第二款，但相同尺寸出现两种说明。同一客户端接入 Picset 后，第三方积分足够，仍因豆包的周免费额度用完而中断。下列建议要用商家实际的上新记录验证。</p>
+<div class="decide">
+<article><h3><span>行业专业化 · 第一件</span>新手能自己交出第一张图吗？</h3><p>选图前一次查清账号权限、平台及外部服务的剩余额度，展示这批能做几件和成图样例，明确「衣服」「参考图」「模特」各放什么。把常用要求做成默认选项，让商家只补充例外。</p><small>看无需指导的首款完成率、选图错误率和操作时长。若卡在素材库，先简化上传与勾选。</small></article>
+<article><h3><span>规模化生产 · 第二件到下一批</span>换款时能少做几次重复操作？</h3><p>试验「沿用模特，换下一款」，明确保留哪些设置、预计消耗多少积分。把审核通过的模特、构图和规格存为店铺模板，下一批只改商品和例外要求。</p><small>看第二款独立完成率、每款操作时间和次期复用率。下一批有新品且再次采用，才算这里的复用。</small></article>
+<article><h3><span>商业交付质量 · 上架前</span>谁能判断这张图可以用？</h3><p>系统先查尺寸和比例，再标出橙标、印花或裁切的疑点。商家对照实物确认，退回时只重做问题款，保留通过的版本。</p><small>看首轮审核通过率、正式采用率和返工时间。复盘漏检和误报，把高频退回原因交给产品和算法团队复测。</small></article>
+</div>
+<p class="metric"><b>单张实际采用成本</b> ＝（生成费用 ＋ 本批分摊的首次配置成本 ＋ 备图、审核和返工的人力成本）÷ 最终采用张数</p>
+<p class="note">如果像本次 Picset 一样没有交图，就单独记录中断位置和已投入的工时。采用张数为零时，单张采用成本无法计算。</p>
+<p class="note">试点时，让同类店铺用现有方法和新流程各做一批难度相近的商品，按相同标准验收。先确认商品还原和采用率不下降，再看每张采用成本及下批复用。两轮只用了两件模拟商品，第二件事先已安排，尚未验证商家自主完成、真实上架或持续复用。</p></section>
+<footer><span>服装上身实测　/　3 张模拟输入 · 首轮 8 张 · 补测 6 张 · 仅限本次样本</span><a href="#top">回到成图 ↑</a></footer></main>
+<dialog id="viewer" aria-labelledby="viewtitle"><div class="row"><strong id="viewtitle"></strong><div id="dialogops"><button id="prev" aria-label="上一张">← 上一张</button><button id="next" aria-label="下一张">下一张 →</button><a id="original" target="_blank" rel="noopener">打开原图</a><button id="close">关闭</button></div></div><img id="big" alt=""></dialog>
+<dialog id="evidence-view" aria-labelledby="evidence-label"><div class="row"><strong id="evidence-label"></strong><a id="evidence-file" target="_blank" rel="noopener">打开原图</a><button id="evidence-exit">关闭</button></div><img id="evidence-image" alt=""></dialog>
+<script>
+'use strict';
+const files=["01-商品平铺图-藏蓝胸袋橙标T恤.png","02-商品平铺图-米白落日山形T恤.png","03-共用参考图-男模正面穿搭-3比4.png","04-千问办公上身图-藏蓝胸袋橙标T恤.png","05-千问办公上身图-米白落日山形T恤.png","06-WorkBuddy上身图-藏蓝胸袋橙标T恤.png","07-WorkBuddy上身图-米白落日山形T恤.png","08-豆包工作上身图-藏蓝胸袋橙标T恤.png","09-豆包工作上身图-米白落日山形T恤.png","10-Codex上身图-藏蓝胸袋橙标T恤.png","11-Codex上身图-米白落日山形T恤.png"];
+const names=["平铺原图","千问办公","WorkBuddy","豆包工作","Codex"];
+const sizes=['1254 × 1254','1254 × 1254','1086 × 1448','2160 × 2880','2160 × 2880','1728 × 2304','1752 × 2336','1330 × 1773','1330 × 1773','1086 × 1448','1086 × 1448'];
+const el=id=>document.getElementById(id);
+const frames=Array.from(document.querySelectorAll('.frame'));
+const modes=['full','model','inspect'];
+const clothes=['navy','cream'];
+const data=[
+ {ids:[0,3,5,7,9],zoom:'放大胸袋',tag:'橙标',
+  crop:[[64,40,325],[63,44,380],[63.5,43.5,380],[62,43.5,380],[61.5,43,380]],
+  ratios:['0.57','0.59','0.59','0.57','0.77'],
+  notes:['看左胸袋的底角、袋口走线和侧边小橙标。','袋口走线和两个切角可见，橙标细长。','口袋与橙标保留，衣身褶皱更明显。','橙标可辨，胸袋与衣身颜色接近，边线较淡。','胸袋走线清楚，橙标看起来比原图宽一些。'],
+  cue:'橙标都在，但形状有差别。Codex 这张偏宽，若是品牌织标，交付前要让商家核对。',
+  people:['灰衣参考图，头顶有少量留白，双手完整。','头顶留白和原图接近，站姿与裤装延续。','发顶贴近画面上缘，做系列图时要复核裁切。','双手、裤装与正面站姿保留，胸袋对比度偏低。','画面和参考图同尺寸，头顶留白、双手位置接近。']},
+ {ids:[1,4,6,8,10],zoom:'放大印花',tag:'印花',
+  crop:[[49.5,38.7,205],[50.5,42.8,248],[50.3,42.6,248],[50.1,41.4,248],[49.9,41.1,248]],
+  ratios:['1.71','1.52','1.66','1.60','1.62'],
+  notes:['看橙色落日、两道山形、浅色曲线和图案比例。','印花完整，纵向看起来偏高，米白色偏暖。','印花比例最接近平铺图，衣身较亮，褶皱明显。','落日、山形与浅色曲线均可见，底边略有起伏。','保留两道山形和曲线，图案边缘清晰，未带入胸袋。'],
+  cue:'四张都画出了落日、山形和曲线。WorkBuddy 这张的印花宽高比最接近平铺图，千问这张看起来偏高。',
+  people:['灰衣参考图，核对头顶、手指、衣长及背景。','肩部、袖口和下摆位置接近原始参考图。','衣身亮度较高，袖口和下摆有较多褶皱。','正面居中，双手可见。上衣偏暖，裤装和背景延续。','灰衣换为米白后，双手、裤装和头顶留白仍接近。']}
+];
+let current=0,mode='full',active=0;
+function show(n,m){
+ current=n;mode=m;
+ const a=data[n],isZ=m==='inspect',isM=m==='model';
+ el('photos').className=isZ?'detail':m;
+ clothes.forEach((k,i)=>el(k).setAttribute('aria-pressed',String(i===n)));
+ modes.forEach(k=>el(k).setAttribute('aria-pressed',String(k===m)));
+ el('inspect').textContent=a.zoom;
+ el('focus').textContent=isM?'构图检查':a.tag+'检查';
+ el('insight').textContent=isM?'把参考图与结果并排，看头顶留白、双手位置和下摆高度。换款后的人物相似度还要由店铺审核人确认。':a.cue;
+ frames.forEach((b,i)=>{
+  const j=isM&&i===0?2:a.ids[i],im=b.querySelector('img'),fig=b.parentElement;
+  const label=isM&&i===0?'男模参考图':names[i];
+  fig.querySelector('.cap span').textContent=label;
+  fig.querySelector('small').textContent=sizes[j];
+  const note=fig.querySelector('.result');
+  note.replaceChildren();
+  if(isZ){const r=document.createElement('b');r.textContent=a.tag+'宽高比 '+a.ratios[i];note.append(r,document.createElement('br'))}
+  note.append(document.createTextNode((isM?a.people:a.notes)[i]));
+  im.alt=im.title=label+' · '+files[j].slice(3,-4);
+  im.src='./千问办公实测-服装上身/'+files[j];
+  let [x,y,mag]=a.crop[i];
+  b.style.setProperty('--x',-x+'%');b.style.setProperty('--y',-y+'%');b.style.setProperty('--mag',mag+'%');
+ })
+}
+function look(i){
+ active=(i+frames.length)%frames.length;
+ let f=frames[active],im=f.querySelector('img');
+ el('viewtitle').textContent=f.parentElement.querySelector('.cap span').textContent+'　'+(active===0&&mode==='model'?'灰衣男模':el(clothes[current]).textContent)+'　'+f.parentElement.querySelector('small').textContent;
+ el('original').href=el('big').src=im.src;el('big').alt=im.alt;
+ if(!el('viewer').open)el('viewer').showModal();
+}
+modes.forEach(m=>el(m).onclick=()=>show(current,m));
+clothes.forEach((k,i)=>el(k).onclick=()=>show(i,mode));
+frames.forEach((b,i)=>b.onclick=()=>look(i));
+el('next').onclick=()=>look(active+1);el('prev').onclick=()=>look(active-1);
+el('viewer').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();look(active+(e.key==='ArrowRight'?1:-1))}});
+el('viewer').onclick=e=>{if(e.target===el('viewer'))el('viewer').close()};
+el('close').onclick=()=>el('viewer').close();
+const testFiles=["12-豆包电商商品素材-藏蓝款.png","13-豆包电商商品素材-米白款.png","14-Codex试衣模板-藏蓝款.png","15-Codex试衣模板-米白款.png","16-WorkBuddy美图试衣-藏蓝款.jpg","17-WorkBuddy美图试衣-米白款.png"];
+const testRows=[
+ ['豆包 · 首轮','豆包 · 电商技能',7,0,'1330 × 1773','#65539b',
+ ['0.57','0.58','两次都保留了胸袋和橙标。橙标只有十几个像素宽，一像素就会改变比值，肉眼看不出明确提升。'],
+ ['1.60','1.56','两次都保留落日、山形和浅色曲线，没带入胸袋。技能版的印花看起来略高，宽高比没有更接近平铺图。']],
+ ['Codex · 首轮','Codex · 试衣模板',9,2,'1086 × 1448','#934124',
+ ['0.77','0.57','这次模板明确写了竖长织标和胸袋切角。新图的橙标宽高比更接近平铺图，不能据此认定实物尺寸完全一致。'],
+ ['1.62','1.53','模板写明保留原比例，成图的山形和曲线仍在，但印花看起来比首轮更高，宽高比反而离平铺图更远。']],
+ ["WorkBuddy · 首轮","WorkBuddy · 美图试衣",5,4,["1752 × 2336","1752 × 2336"],"#086857",["0.59","0.60","两次都保留胸袋和橙标。试衣图的橙标约 21 × 35 像素，宽高比只差 0.01，不能据此判断优劣。两张补测图的像素尺寸统一了。"],["1.66","1.72","美图试衣保留落日、山形和浅色曲线，没有多出胸袋。印花宽高比从 1.66 变为 1.72，更接近平铺图的 1.71。实际印花大小和位置还要核实。"]]
+];
+let sourceId=2,shirtId=1,closeUp=0;
+function paintTrial(){
+ const r=testRows[sourceId],k=shirtId,z=r[6+k],m=k?'印花':'橙标';
+ const picker=[sourceId,k,closeUp];
+ document.querySelectorAll('#compare-controls .group').forEach((grp,j)=>Array.from(grp.children).forEach((btn,i)=>btn.setAttribute('aria-pressed',String(picker[j]===i))));
+ const grid=el('pair-grid');
+ grid.classList.toggle('close',!!closeUp);
+ grid.style.setProperty('--mark',r[5]);
+ const pair=[k,3+k,r[2]+k],label=['平铺原图','千问 · 行业版',r[0],r[1]],pix=pair.map(n=>sizes[n]).concat(sourceId===2?r[4][k]:r[4]);
+ const locs=pair.map(i=>'./千问办公实测-服装上身/'+files[i]).concat('./千问办公实测-服装上身/电商能力补测/'+testFiles[r[3]+k]);
+ const crops=[data[k].crop[0],data[k].crop[1],data[k].crop[sourceId===2?2:3+sourceId],sourceId===2?(k?[50,41.7,248]:[61.6,43,380]):(k?[50,42,248]:[62,42.5,380])];
+ const vals=[data[k].ratios[0],data[k].ratios[1],z[0],z[1]];
+ Array.from(grid.children).forEach((tile,i)=>{
+  tile.querySelector('.cap span').textContent=label[i];
+  tile.querySelector('small').textContent=pix[i];
+  const im=tile.querySelector('img'), link=tile.querySelector('a');
+  im.alt=label[i]+' · '+(k?'米白印花款':'藏蓝胸袋款');
+  link.setAttribute('aria-label','放大查看'+im.alt);
+  link.setAttribute('href',locs[i]);
+  im.setAttribute('src',locs[i]);
+  const [w,h]=pix[i].split(' × ');im.width=Number(w);im.height=Number(h);
+  const [x,y,mag]=crops[i];
+  link.style.setProperty('--px',-x+'%');link.style.setProperty('--py',-y+'%');link.style.setProperty('--pmag',mag+'%');
+  tile.querySelector('.result').textContent=(i===1&&!k?'对照胸袋和织标':m+'宽高比 '+vals[i]);
+ });
+ el('pair-answer').textContent=z[2];
+ el('pair-time').textContent=sourceId===2?'首次提交 53 秒后提示缺组件。补装、登录后，WorkBuddy 用 4 分 54 秒完成两款并返回结果。':sourceId?'两次都并行处理两件，图像工具返回全部结果约 55 秒、56 秒。':'客户端显示，藏蓝款均为 1 分 58 秒，米白款首轮 1 分 25 秒，电商技能 1 分 52 秒。';
+ el('pair-jump').href=sourceId===2?'#wb-retest':sourceId?'#cx-retest':'#db-retest';
+ el('pair-jump').textContent=sourceId===2?'看美图试衣操作与分段计时 ↓':sourceId?'查看试衣模板与指令 ↓':'查看技能调用及两次回执 ↓';
+}
+document.querySelectorAll('#compare-controls .group').forEach((grp,j)=>Array.from(grp.children).forEach((btn,i)=>btn.onclick=()=>{
+ if(j===0)sourceId=i;
+ if(j===1)shirtId=i;
+ if(j===2)closeUp=i;
+ paintTrial();
+}));
+paintTrial();
+document.querySelectorAll('[data-wb-pair], .hero a[href="#commercial"]').forEach(a=>a.addEventListener('click',()=>{sourceId=2;shirtId=1;closeUp=0;paintTrial()}));
+const evidenceViewer=el('evidence-view');
+document.querySelectorAll('.still').forEach(a=>a.addEventListener('click',e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  const img=a.querySelector('img');
+  el('evidence-label').textContent=el('evidence-image').alt=img.alt;
+  el('evidence-image').src=el('evidence-file').href=a.href;
+  evidenceViewer.showModal();
+}));
+el('evidence-exit').onclick=()=>evidenceViewer.close();
+evidenceViewer.addEventListener('click',e=>{if(e.target===evidenceViewer)evidenceViewer.close()});
+function openEvidence(){
+  const node=document.getElementById(location.hash.slice(1));
+  if(!node)return;
+  const parent=node.closest('details.evidence');
+  if(parent){parent.open=true;node.scrollIntoView({block:'start'})}
+}
+window.addEventListener('hashchange',openEvidence);
+openEvidence();
+show(0,'full');
+</script>
+</body></html>
