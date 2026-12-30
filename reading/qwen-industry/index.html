@@ -563,26 +563,150 @@ html:has(#edu-modal[open]){overflow:hidden}
 .field-story .case-top h3 span{display:inline-block;max-width:100%;font:inherit;color:inherit;letter-spacing:0}.field-story .field-case:target .case-top h3 span{background:none;box-shadow:none;color:inherit}.field-story .research-line b{white-space:nowrap}#adoption .ed-banner em{display:inline-block}#adoption.case-conclusion p a{color:#07584c}#market #qwenstory{margin-top:0}
 @media screen and (max-width:530px){#adoption.case-conclusion .ed-banner h2{font-size:clamp(19px,5.2vw,22px)}.field-story .case-top h3{font-size:21px}.field-story .research-line{row-gap:0}.field-story .field-case .field-links small{font-size:14px}.field-story .field-case .field-links{column-gap:9px}}
 </style>
+
+<style id="nine-style">
+:root{--nDark:#17314a;--nTeal:#086254;--nGold:#903a14;--nBar:var(--bar,var(--top));--nText:#2c4656}
+html{scroll-padding-top:calc(var(--nBar) + 6px)}
+html body main [id]{scroll-margin-top:4px}
+html body main details.vFold [id],html body main details.vFold summary{scroll-margin-top:50px!important}
+html body main details.vFold>summary{scroll-margin-top:6px!important}
+html body main details.vFold.vChild>summary{scroll-margin-top:49px!important}
+html body main details.vFold>.vBody .nineRelay{scroll-margin-top:48px}
+main .nineIntro,main .nineNote,main .nineLines,main .nineFactors,main .nineNext,main .nineFormula,main .nineClose{font-size:clamp(16px,1.28vw,18px);line-height:1.76;color:var(--nText);text-wrap:pretty}
+main .nineIntro{margin:12px 0 22px;max-width:69em}
+main .nineIntro strong,main .nineLines strong,main .nineNote strong{color:var(--nDark)}
+main .nineLines{margin:19px 0 24px;border-block:2px solid var(--nDark)}
+main .nineLines>div{display:grid;grid-template-columns:minmax(9em,22%) 1fr;column-gap:25px;padding:16px 6px}
+main .nineLines>div+div{border-top:1px solid #c6d4d6}
+main .nineLines b,main .nineFactors b{color:var(--nTeal)}
+main .ninePick>div:first-child>b{color:#933612}
+main .ninePlan>div{padding-block:22px}
+main .nineClose{margin:28px 0 6px;background:#163851;color:white;padding:24px 28px;border-left:6px solid #54b49f}
+main .nineClose b{color:#a6e5d2;font-size:16px;letter-spacing:.08em}
+main .nineClose p{font-weight:650;font-size:clamp(19px,1.65vw,24px);margin:4px 0 0;color:white}
+main .nineNote,main .nineFormula{padding:14px 18px;background:#e5f1eb;margin:16px 0;border-inline-start:4px solid #126957}
+main .nineFormula{font-weight:700;color:var(--nDark);font-size:clamp(18px,1.48vw,23px)}
+main .nineFactors{display:grid;grid-template-columns:repeat(4,1fr);background:#ebf2ef;margin:20px 0 24px;padding:16px 0}
+main .nineFactors div{padding:0 clamp(15px,1.5vw,24px)}
+main .nineFactors div+div{border-left:1px solid #a9c7bf}
+main .nineFactors b{display:block;margin-bottom:4px}
+main .nineNext{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid #bbcdca;margin-top:28px;padding-top:14px}
+main .nineNext a{color:#085f54;white-space:nowrap;font-weight:bold}
+html body main .nineSub{font-size:clamp(21px,2vw,29px);line-height:1.45;margin:26px 0 10px;color:var(--nDark);font-weight:750;letter-spacing:0;text-wrap:pretty}
+html body main details.vFold{--fv:#086254;--ft:#174f49;--fb:#f0f7f4;--fh:#dceee7;--fl:#abcac2;display:block!important;margin:14px 0!important;border:1px solid #bbcecf!important;border-radius:8px!important;padding:0!important;overflow:visible!important;background:#fffefa!important;max-width:100%;min-width:0;clear:both}
+html body main details.vFold.vChild{--fv:#3c5e81;--ft:#254e71;--fb:#f2f6fb;--fh:#e1ebf5;--fl:#b3c9db;margin:16px 0 12px 4px!important;border-radius:5px!important}
+html body main details.vFold.nineTeacher{--fv:#9e4215;--ft:#85330e;--fl:#d8b38e;--fb:#fff8ed;--fh:#f9e6c9;border-color:#d39864!important;background:#fff8ed!important}
+html body main details.vFold[open]{border-color:var(--fl)!important;border-left:5px solid var(--fv)!important;border-bottom:3px solid var(--fv)!important;background:var(--fb)!important;margin:18px 0 30px!important}
+html body main details.vFold>summary{list-style:none!important;min-height:52px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;cursor:pointer!important;font-weight:660!important;line-height:1.52!important;font-size:clamp(16px,1.32vw,19px)!important;letter-spacing:0!important;color:var(--ft)!important;padding:15px 18px!important;margin:0!important;background:transparent!important;border:0!important;border-radius:7px!important;position:relative!important;text-decoration:none!important;text-align:left!important}
+html body main details.vFold>summary::marker{content:""}
+html body main details.vFold>summary::-webkit-details-marker{display:none}
+html body main details.vFold>summary::before{content:none!important;display:none!important}
+html body main details.vFold>summary::after{content:"＋ 展开"!important;font:650 14px/1.5 "Microsoft YaHei",sans-serif!important;position:static!important;display:block!important;white-space:nowrap!important;color:var(--fv)!important;border:1px solid var(--fl)!important;background:#ffffffc9!important;border-radius:5px!important;padding:3px 9px!important;transform:none!important;letter-spacing:0!important;flex:none;width:auto!important;height:auto!important;margin:0!important}
+html body main details.vFold>summary:hover{background:var(--fb)!important}
+html body main details.vFold>summary:focus-visible{outline:3px solid #1776a5;outline-offset:2px}
+html body main details.vFold[open]>summary{padding-left:14px!important;background:var(--fh)!important;font-weight:750!important;border-radius:3px 7px 0 0!important;border-bottom:1px solid var(--fl)!important}
+html body main details.vFold[open]>summary::after{content:"− 收起"!important;color:white!important;background:var(--fv)!important;border-color:var(--fv)!important}
+html body main details.vFold.vChild>summary{font-size:clamp(16px,1.23vw,18px)!important;padding-block:11px!important}
+html body main details.vFold>.vBody{display:flow-root;min-width:0;max-width:100%;padding:clamp(16px,2vw,26px) clamp(16px,2.1vw,32px) clamp(20px,2vw,30px);border-radius:0 0 6px 3px;background:var(--fb);overflow-wrap:anywhere}
+html body main .vBody>:first-child{margin-top:0!important}
+html body main .vBody>:last-child{margin-bottom:0!important}
+html body main details.vFold:not([open])>.vBody{display:none!important}
+.nineRelay{container-type:inline-size;min-width:0}.nineRelay .relay{margin-top:0}.nineRelay .relay ol{padding:0;list-style:none;margin:0}.nineRelay .relay li{white-space:normal}
+html body main .nineRelay>.returnPath{margin:12px 0 0}
+html body main details.vFold .vBody>p{line-height:1.78}
+#nineTrail{position:fixed;top:var(--nBar);z-index:2;display:flex;align-items:center;gap:8px;background:#dfefe8;color:#154e45;border:1px solid #a4c9bd;border-left:5px solid #086254;border-radius:0 0 6px 0;box-shadow:0 4px 6px #17394110;line-height:1.3;padding:4px 10px;font-size:15px}
+#nineTrail[hidden]{display:none}
+#nineTrail[data-level="child"]{background:#e2edf6;color:#254e71;border-color:#aec2d6;border-left-color:#3c5e81}
+#nineTrail[data-level="demo"]{background:#fbecd7;color:#813410;border-color:#cf9057;border-left-color:#a34619}
+#nineTrail button{border:0;background:transparent;color:inherit;cursor:pointer;line-height:1.4;font-size:inherit;font-weight:650;font-family:inherit;padding:4px 5px;border-radius:3px;min-height:31px}
+#nineTrail button:hover{background:#ffffffc9}
+#nineTrail button:first-child{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+#nineTrail button:last-child{flex:none}
+@media(max-width:1080px){
+ main .nineFactors{grid-template-columns:repeat(2,1fr);row-gap:16px}
+ main .nineFactors div:nth-child(3){border-left:0}
+}
+@media(max-width:740px){
+ main .nineLines>div{display:block;padding:13px 2px}
+ main .nineLines b{display:block;margin-bottom:5px}
+ main .nineNext{display:block}main .nineNext a{display:block;margin-top:6px}
+ main .nineClose{padding:16px 15px}main .nineNote,main .nineFormula{padding:12px}
+ html body main details.vFold>summary,html body main details.vFold[open]>summary{gap:8px!important;padding:12px 10px!important}
+ html body main details.vFold>summary::after{font-size:13px!important;padding:3px 5px!important}
+ html body main details.vFold[open]{border-left-width:4px!important;margin-bottom:24px!important}
+ html body main details.vFold>.vBody{padding:13px 10px 18px}
+ html body main details.vFold.vChild{margin-left:0!important}
+ html body main details.vFold.vChild>.vBody{padding-inline:7px}
+ #nineTrail{padding:3px 4px;font-size:14px}
+}
+@media(max-width:475px){main .nineFactors{display:block;padding:4px 12px}main .nineFactors div{display:block;padding:10px 0}
+main .nineFactors b{display:inline;margin-right:10px}main .nineFactors div+div{border-left:0;border-top:1px solid #bececb}}
+@media print{#nineTrail{display:none!important}}
+
+html body header{z-index:8}
+html body header nav{display:flex;flex-flow:row nowrap;justify-content:space-between;gap:clamp(12px,1.45vw,22px);align-self:stretch}
+html body header nav a{white-space:nowrap;width:auto;min-width:max-content;display:flex;align-items:center;justify-content:center;padding:0;flex:none}
+html body #scale.growth{margin-top:0;border-top:0;background:var(--paper)}
+html body main #action{min-height:calc(100svh - var(--bar))}
+html body main #fit #group{padding:0;border-top:0;margin:22px 0 14px}
+html body main #fit #group h3.nineSub{margin-top:0}
+html body main #fit .eyebrow .nexttopic+.nexttopic, html body main #metrics .eyebrow .nexttopic+.nexttopic{margin-left:0}
+#fit #group .lead{font-size:clamp(16px,1.32vw,19px);margin:10px 0 15px;line-height:1.66}
+html body main #fit #group .route{margin-top:12px}
+html body main #group .step p{font-size:clamp(16px,1.21vw,18px)}
+html body main #fit .projectbar{margin:24px 0}
+html body main .projectbar .nineDesc{display:block;font-size:16px;line-height:1.6;color:#334e62;letter-spacing:0;font-weight:400;text-decoration:none;margin:6px 0}
+html body #fit .projectbar .webMain{display:block}
+html body #fit .projectbar .webMain strong{display:block}
+html body main #diagnosis .dx{margin-bottom:18px}
+html body main #works h2,html body main #model h2{font-size:clamp(21px,1.9vw,29px)}
+html body main #diagnosis{margin:30px 0 20px}
+html body main #product .flow12{margin-bottom:22px}
+@media(max-width:1200px){
+ html body header .brand small{display:none}
+}
+@media(max-width:970px){
+ :root{--bar:94px}
+ html body header .header.wrap{display:block;min-height:0;margin-inline:auto}
+ html body header .brand{height:44px;font-size:17px}html body header .brand small{display:inline;font-size:14px}
+ html body header nav{width:100%;height:49px;overflow:auto hidden;scrollbar-width:thin;gap:12px}
+ html body header nav a{font-size:15px}
+}
+@media(max-width:700px){
+ :root{--bar:104px}
+ html body header .header.wrap{width:94%}
+ html body header .brand{height:34px;font-size:15px;gap:6px}
+ html body header .brand small{font-size:13px}
+ html body header nav{height:68px;display:flex;flex-wrap:wrap;justify-content:center;gap:0;overflow:visible}
+ html body header nav a{min-width:0!important;width:20%;height:34px;line-height:1;font-size:14px}
+ html body header nav a:nth-child(n+6){width:25%}
+ html body header nav a[aria-current]{background:#e1f1ec;border-radius:4px 4px 0 0}
+}
+@media(max-width:365px){html body header nav a{font-size:13px}}
+@media(max-height:510px) and (max-width:970px){
+ :root{--bar:45px}
+ html body header .brand{display:none}
+ html body header nav{flex-wrap:nowrap;overflow:auto hidden;height:44px;gap:15px;justify-content:space-between}
+ html body header nav a,html body header nav a:nth-child(n+6){width:auto}
+}
+</style>
 </head>
 <body>
 <header><div class="header wrap">
 <div class="brand">千问办公 <small>AI 垂直行业运营 · 马积川</small></div>
-<nav aria-label="章节导航"><a href="#role" aria-current="location">岗位<span class="optional">理解</span></a><a href="#fit">经历<span class="optional">与作品</span></a><a href="#market">千问<span class="optional">业务</span></a><a href="#users">行业<span class="optional">路径</span></a><a href="#agent">Agent<span class="optional"> 实践</span></a><a href="#product">产品<span class="optional">运营</span></a><a href="#metrics">指标<span class="optional">诊断</span></a><a href="#model"><span class="optional">投入</span>取舍</a></nav>
+<nav aria-label="章节导航"><a href="#role" aria-current="location">岗位理解</a><a href="#fit">经历作品</a><a href="#market">千问实测</a><a href="#users">用户增长</a><a href="#agent">Agent</a><a href="#product">产品取舍</a><a href="#scale">规模推广</a><a href="#metrics">数据诊断</a><a href="#action">行动计划</a></nav>
 </div></header>
 <main>
 <section id="role"><div class="wrap">
 <div class="eyebrow"><em>01</em> 岗位理解　/　四重运营职责 <a href="#jd" class="nexttopic">查看完整 JD ↓</a></div>
 <h1><span style="display:inline-block">让更多行业用户</span><span style="display:inline-block">持续用 AI 完成工作</span></h1>
-<p class="lead"><strong>行业用户增长</strong>是 JD 列出的第一项职责。我会从一项反复发生的工作切入，先看用户能否做出愿意采用的成果，再看下次能否独立完成，最后把有效的方法推广给更多同类用户。</p>
-<div class="fourJobs">
+<p class="lead">我理解这个岗位首先对<strong>行业用户增长</strong>负责。我会看多少人把 AI 产出用进了真实工作，下次遇到同类任务时，又有多少人能独立再做一次。</p><div class="fourJobs">
 <ol class="jobFlow" aria-label="岗位的四重职责与协作顺序">
 <li><div class="jobQ"><span>01　行业运营</span><strong>谁有真实需求？</strong></div><p>深入行业，了解用户的工作流程，抓住关键业务需求。</p></li>
 <li><div class="jobQ"><span>02　产品运营</span><strong>AI 能帮他做什么？</strong></div><p>把 AI 产品能力转化为行业解决方案，明确验收标准。</p></li>
 <li><div class="jobQ"><span>03　渠道运营</span><strong>去哪里找到这些人？</strong></div><p>借助行业平台、伙伴和社群，为方案找到最匹配的用户。</p></li>
 <li><div class="jobQ"><span>04　用户运营</span><strong>怎样让他持续使用？</strong></div><p>帮用户完成首次任务，推动独立复用和长期留存。</p></li>
 </ol>
-<div class="relay"><b>协作方式</b><ol aria-label="协作方式"><li>抓住行业需求</li><li>形成 AI 解决方案</li><li>触达匹配用户</li><li>首次有效使用</li><li>主动复用</li><li>长期留存</li><li>复制推广</li></ol></div>
-<p class="returnPath"><b>跟进使用结果</b>　首次没做成，核对需求和产品障碍。下次能独立完成，再请伙伴带同类用户试用。付费意愿另行验证。</p>
 </div>
 <h3 class="sub">把四重职责落实到三个增长阶段</h3>
 <div class="route">
@@ -590,34 +714,9 @@ html:has(#edu-modal[open]){overflow:hidden}
 <div class="step"><div class="q">第二层　为什么会再用？</div><h3>让用户真正用起来</h3><p>第一次就让用户带走可采用的成果。留下他认可的材料和方法，下次再做同类工作时能独立完成。</p></div>
 <div class="step"><div class="q">第三层　怎样带动更多人？</div><h3><a class="rollLink" href="#scale">实现规模化复制</a></h3><p>把共性做成模板、工作流和渠道工具包，让伙伴带下一家店、下一个教研组或校区，检查是否仍需专人代做。</p></div>
 </div>
-<details><summary>怎样判断先服务哪类用户？</summary><p><b>需求强度</b>看现有做法的损失，<b>使用频率</b>看任务多久再发生，<b>产品价值</b>看算上核对和修改后还省多少时间，<b>触达成本</b>看找到用户并带他第一次做成要付出多少。</p>
-<p>五步执行顺序　找到真实需求 → 匹配产品与伙伴 → 让首批用户完成任务 → 验证持续使用 → 推广给同类用户。每轮根据实际结果调整优先级。</p></details>
-<div class="topicTurn"><span>推广工具时，我会把用户愿意试、真的用成、业务有没有改善分开看。这是我在美团优选做群接龙时学到的。</span><a href="#fit">02　经历与作品 ↓</a></div>
-</div></section>
-<section id="fit"><div class="wrap">
-<div class="eyebrow"><em>02</em> 匹配经历与作品 <a href="#works" class="nexttopic">两件 AI 作品 ↓</a><a href="#market" class="nexttopic">进入千问业务 ↓</a></div>
-<h2>我怎样把一线问题变成可复用的工具？</h2>
-<p class="lead">我有 7 年以上互联网运营经验，做过社区电商、在线教育和零售。在<strong>美团优选</strong>，我从团长走访入手，推动群接龙工具迭代和推广。两件个人 AI 作品分别展示我如何根据证据调整分析、把重复任务做成可复用的流程。</p>
-<div class="projectbar">
-<a href="#group"><small>业务实践</small><strong>美团优选 · 群接龙</strong><span>看一线推广与复盘 ↓</span></a>
-<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener"><small>模拟业务 · 受控分析原型</small><strong>增长分析 Copilot</strong></a><div class="webWays"><a href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="co">离线报告</button></div></div>
-<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener"><small>合成零售数据 · 已发布的工作流</small><strong>Excel 分析与 PPT Skill</strong></a><div class="webWays"><a href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="xl">离线报告</button></div></div></div>
-<details class="crossmap"><summary>八项岗位职责与三个项目对照</summary>
-<table class="evidence jobs" aria-label="八项职责与三个项目的具体工作对照">
-<thead><tr><th scope="col">岗位职责</th><th scope="col">美团群接龙</th><th scope="col">Copilot · Agent</th><th scope="col">Excel · Skill</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span>1</span>行业用户增长</th><td data-k="群接龙">按区域看团长参与和购买表现</td><td data-k="Copilot">拆解激活下降的原因</td><td data-k="Skill" class="noev">—</td></tr>
-<tr><th scope="row"><span>2</span>行业与场景</th><td data-k="群接龙">访谈团长，核对推品障碍</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">从经营复盘提炼共性需求</td></tr>
-<tr><th scope="row"><span>3</span>应用案例</th><td data-k="群接龙">分析接龙机制和实际使用效果</td><td data-k="Copilot">根据证据选工具，验证推断</td><td data-k="Skill" class="noev">—</td></tr>
-<tr><th scope="row"><span>4</span>产品运营</th><td data-k="群接龙">为选品和补贴迭代提供依据</td><td data-k="Copilot">设计澄清、确认与验收流程</td><td data-k="Skill">把高频分析做成可复用步骤</td></tr>
-<tr><th scope="row"><span>5</span>渠道运营</th><td data-k="群接龙">联合一线 BD 推广工具</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">适配发布平台，验证安装路径</td></tr>
-<tr><th scope="row"><span>6</span>用户运营</th><td data-k="群接龙">设计区域激励赛，观察参与变化</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">完善跟做教程和常见问题解答</td></tr>
-<tr><th scope="row"><span>7</span>运营资产</th><td data-k="群接龙">梳理平峰与大促的选品方法</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">交付案例、操作说明和工作流</td></tr>
-<tr><th scope="row"><span>8</span>数据与复盘</th><td data-k="群接龙">分析商品、团长画像和推荐表现</td><td data-k="Copilot">核验漏斗与实验分组</td><td data-k="Skill">把经营指标转成行动建议</td></tr>
-</tbody></table>
-<p class="foot">“—”表示该项目不作为这项职责的主要证据。内部 BD 协同和工具发布只是渠道工作的部分经验。作品页含背景、界面和报告。断网时可直接查看已保存的报告。</p>
-</details>
-<details id="jd"><summary>查看完整 JD · 八项职责与七项要求</summary>
+<details class="vFold"><summary>四项职责怎样配合？从发现需求到反馈结果</summary><div class="vBody"><div class="nineRelay"><div class="relay"><b>协作方式</b><ol aria-label="协作方式"><li>抓住行业需求</li><li>形成 AI 解决方案</li><li>触达匹配用户</li><li>首次有效使用</li><li>主动复用</li><li>长期留存</li><li>复制推广</li></ol></div>
+<p class="returnPath"><b>跟进使用结果</b>　首次没做成，核对需求和产品障碍。下次能独立完成，再请伙伴带同类用户试用。付费意愿另行验证。</p>
+</div></div></details><details id="jd" class="vFold"><summary>查看完整 JD · 八项职责与七项要求</summary><div class="vBody">
 <h3>企业AI事业部-AI 垂直行业运营-杭州</h3>
 <p>阿里集团　·　运营类　·　杭州　·　本科　·　工作年限 3 年　·　更新于 2026-12-23</p>
 <h3 class="sub">职位描述</h3><div class="jdlines"><p>1、负责行业用户增长：制定重点垂直行业的用户拓展与运营策略，推动目标用户规模持续增长，并对行业用户增长结果负责。</p>
@@ -645,17 +744,26 @@ html:has(#edu-modal[open]){overflow:hidden}
 <li><b>沟通与呈现</b>　将分析依据和行动建议组织成报告、演示稿和跟做教程，方便他人复核和使用。</li>
 <li><b>AI 实践</b>　用受控分析 Agent 验证如何根据证据选择下一步，并保留人工确认环节。<a href="#agent">看行业任务与作品对照</a></li>
 </ol>
-</details>
-<div id="group" class="workcase">
-<div class="eyebrow">美团优选　/　2023 年团长推品运营</div>
-<h2>团长愿意发起，群成员就会买吗？</h2>
-<p class="lead"><strong>团长发起接龙，只说明工具被采用。群成员是否参与、购买有没有增加，还要分别验证。</strong>我核心负责运营迭代和推广，前两期活动表现低于预期后，我把这三步分开复盘。</p>
+</div></details>
+<div class="topicTurn"><span>推广工具时，我会把用户愿意试、真的用成、业务有没有改善分开看。这是我在美团优选做群接龙时学到的。</span><a href="#fit">02　经历与作品 ↓</a></div>
+</div></section>
+<section id="fit"><div class="wrap">
+<div class="eyebrow"><em>02</em> 匹配经历与作品 <a href="#works" class="nexttopic">两件 AI 作品 ↓</a><a href="#market" class="nexttopic">进入千问业务 ↓</a></div>
+<h2>我怎样把一线问题变成可复用的工具？</h2>
+<p class="lead">我有 7 年以上互联网运营经验，做过社区电商、在线教育和零售。我在美团优选推动团长使用群接龙。两件个人 AI 作品分别展示如何根据证据调整分析、怎样把重复工作做成可复用流程。</p><div id="group" class="workcase">
+<h3 class="nineSub">美团优选群接龙 · 团长愿意发起，群成员就会买吗？</h3>
+<p class="lead">我负责群接龙的运营迭代和推广。前两期活动表现低于预期，我把选品是否合适、团长是否愿意用、用户是否购买分开复盘。</p>
 <div class="route">
-<div class="step"><div class="q">工具效果</div><h3>发起后，能成功吗？</h3><p>走访团长、研究竞品，再把群内反馈与日常数据对照，给算法团队提供补贴和选品调整的依据。</p></div>
+<div class="step"><div class="q">工具效果</div><h3>什么商品值得推？</h3><p>走访团长、研究竞品，再把群内反馈与日常数据对照，给算法团队提供补贴和选品调整的依据。</p></div>
 <div class="step"><div class="q">工具采用</div><h3>谁愿意试一次？</h3><p>我设计区域激励赛，联合 BD 和产品内触点推广。潮州 8 月 15 日至 16 日，单日参与渗透率从 <b>1.6% 到 6.8%</b>。</p></div>
-<div class="step"><div class="q">业务价值</div><h3>带来什么结果？</h3><p>复盘商品、推荐表现和团长画像。平峰期关注算法选品带来的购买人数，大促期关注人工低价选品的销售表现。</p></div></div>
+<div class="step"><div class="q">业务价值</div><h3>如何判断选品效果？</h3><p>平峰期我建议先看算法选品带来的购买人数，大促期再看人工低价选品的销售贡献。两种策略分别验证。</p></div></div>
 <p class="foot">渗透率按当日参与接龙团长数除以应接龙团长数计算。两日对比能说明短期参与变化，活动后的持续使用和净增仍需另验。</p>
-<details id="transfer"><summary>把群接龙的经验用到千问办公，哪些环节需要重新验证？</summary>
+</div>
+<div class="projectbar">
+<a href="#group"><small>业务实践</small><strong>美团优选 · 群接龙</strong><span class="nineDesc">走访团长、推动工具使用，区分短期参与和购买增量。</span><span>回看项目判断 ↑</span></a>
+<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener"><small>模拟业务 · 受控分析原型</small><strong>增长分析 Copilot</strong><span class="nineDesc">按新证据选择分析路径，保留可核验的判断依据。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="co">离线报告</button></div></div>
+<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener"><small>合成零售数据 · 已发布的工作流</small><strong>Excel 分析与 PPT Skill</strong><span class="nineDesc">把分析与交付做成可复用流程。下载超过 3000 次，使用人数另计。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="xl">离线报告</button></div></div></div>
+<details id="transfer" class="vFold"><summary>把群接龙的经验用到千问办公，哪些环节需要重新验证？</summary><div class="vBody">
 <table class="evidence shift" aria-label="群接龙与千问办公行业应用的七个环节"><thead><tr><th scope="col">业务环节</th><th scope="col">群接龙 · 实际经历</th><th scope="col">千问办公 · 我的设想</th></tr></thead><tbody>
 <tr><th scope="row">目标用户</th><td data-k="群接龙">团长向群成员推荐商品</td><td data-k="千问办公">店主和运营备货上新，教师和教务安排讲评与跟进</td></tr>
 <tr><th scope="row">用户需求</th><td data-k="群接龙">推荐的商品有吸引力，能带来访问和购买</td><td data-k="千问办公">减少准备和返工，保留业务人员的判断</td></tr>
@@ -664,23 +772,33 @@ html:has(#edu-modal[open]){overflow:hidden}
 <tr><th scope="row">触达渠道</th><td data-k="群接龙">一线 BD、区域团队、产品内触点</td><td data-k="千问办公">商家服务商、教研组织与骨干教师</td></tr>
 <tr><th scope="row">首次采用</th><td data-k="群接龙">分开发起参与和接龙成功</td><td data-k="千问办公">运营采用素材上架，教师采纳建议并实际讲评</td></tr>
 <tr><th scope="row">长期价值</th><td data-k="群接龙">看后续使用与购买贡献，活动后留存尚未验证</td><td data-k="千问办公">下一批任务能否独立完成，伙伴能否教会另一家店或另一个备课组</td></tr>
-</tbody></table></details>
-</div>
-<div id="works" class="workcase">
-<div class="eyebrow">个人 AI 作品　/　设计、验证与交付</div>
-<h2>哪些判断交给 Agent，哪些方法做成 Skill？</h2>
+</tbody></table></div></details>
+<details id="works" class="vFold"><summary>两件 AI 作品 · 分析过程、交付样例与离线报告</summary><div class="vBody"><h2>哪些判断交给 Agent，哪些方法做成 Skill？</h2>
 <p class="lead"><strong>分析路径会随证据变化，交给 Agent 判断下一步。重复且规则清楚的交付，做成 Skill。</strong>两者都要让业务人员能回查依据、确认关键决策。</p><div class="pair portfolio">
 <article><small>01　受控分析 Agent 原型</small><h3>激活率下降，下一步查什么？</h3><p>我设计了问题澄清、指标口径、分析范围和结果验收，借助 AI 实现。渠道构成解释不了下降，就继续查设备、版本和漏斗，再用同版本随机分组核验新增必填步骤的影响。</p><p><b>一次模拟业务实跑</b>　5 类工具、19 条受控查询。业务人员确认分析范围和最终改动，原型尚未验证客户部署效果。</p>
 <a class="webGo" target="_blank" rel="noopener" href="https://majichuan.github.io/works/copilot.html">作品介绍与界面 ↗</a><button type="button" data-show="co">查看离线报告</button><a class="jumpAgent" href="#agent">行业能力对照 ↓</a></article>
 <article><small>02　已发布的 Excel 分析与 PPT Skill</small><h3>收入增加，广告还该加投吗？</h3><p>我把检查口径、发现矛盾、补查依据、给出行动建议做成工作流。先生成可复核的 HTML 报告，再按需生成可编辑演示稿。案例中收入增长，广告投入产出回落，需要先核实付费渠道效率。</p><p><b>上线与引导</b>　适配 SkillHub、魔搭等入口，检查安装路径并完善教程。累计下载超过 3000 次，活跃与留存需另计。</p>
 <a class="webGo" target="_blank" rel="noopener" href="https://majichuan.github.io/works/excel.html">作品介绍与界面 ↗</a><button type="button" data-show="xl">查看离线报告</button></article>
-</div></div>
+</div></div></details><details class="crossmap vFold"><summary>八项岗位职责与三个项目对照</summary><div class="vBody">
+<table class="evidence jobs" aria-label="八项职责与三个项目的具体工作对照">
+<thead><tr><th scope="col">岗位职责</th><th scope="col">美团群接龙</th><th scope="col">Copilot · Agent</th><th scope="col">Excel · Skill</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span>1</span>行业用户增长</th><td data-k="群接龙">按区域看团长参与和购买表现</td><td data-k="Copilot">拆解激活下降的原因</td><td data-k="Skill" class="noev">—</td></tr>
+<tr><th scope="row"><span>2</span>行业与场景</th><td data-k="群接龙">访谈团长，核对推品障碍</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">从经营复盘提炼共性需求</td></tr>
+<tr><th scope="row"><span>3</span>应用案例</th><td data-k="群接龙">分析接龙机制和实际使用效果</td><td data-k="Copilot">根据证据选工具，验证推断</td><td data-k="Skill" class="noev">—</td></tr>
+<tr><th scope="row"><span>4</span>产品运营</th><td data-k="群接龙">为选品和补贴迭代提供依据</td><td data-k="Copilot">设计澄清、确认与验收流程</td><td data-k="Skill">把高频分析做成可复用步骤</td></tr>
+<tr><th scope="row"><span>5</span>渠道运营</th><td data-k="群接龙">联合一线 BD 推广工具</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">适配发布平台，验证安装路径</td></tr>
+<tr><th scope="row"><span>6</span>用户运营</th><td data-k="群接龙">设计区域激励赛，观察参与变化</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">完善跟做教程和常见问题解答</td></tr>
+<tr><th scope="row"><span>7</span>运营资产</th><td data-k="群接龙">梳理平峰与大促的选品方法</td><td data-k="Copilot" class="noev">—</td><td data-k="Skill">交付案例、操作说明和工作流</td></tr>
+<tr><th scope="row"><span>8</span>数据与复盘</th><td data-k="群接龙">分析商品、团长画像和推荐表现</td><td data-k="Copilot">核验漏斗与实验分组</td><td data-k="Skill">把经营指标转成行动建议</td></tr>
+</tbody></table>
+<p class="foot">“—”表示该项目不作为这项职责的主要证据。内部 BD 协同和工具发布只是渠道工作的部分经验。作品页含背景、界面和报告。断网时可直接查看已保存的报告。</p>
+</div></details>
 <div class="topicTurn"><span>我用千问办公试了两个任务。商家拿到一张图、老师拿到一份讲评建议后，还要花多少工夫才能放心用上？</span><a href="#market">03　千问业务与实测 ↓</a></div>
 </div></section>
 <section id="market"><div class="wrap">
-<div class="eyebrow"><em>03</em> 千问业务　/　行业实测 <a class="nexttopic short-trial" href="#tryon">电商</a><a class="nexttopic short-trial" href="#education">教育</a><a class="nexttopic" href="#adoption">共同启发 ↓</a><a class="nexttopic" href="#research-notes">市场与竞品</a><a class="ds-go" href="#discovery">体验发现 · 教师选工具</a></div>
-<h2 class="case-heading"><span>四款 AI 工具能帮商家</span><span>和老师做到哪一步？</span></h2>
-<div class="field-story" id="same-task">
+<div class="eyebrow"><em>03</em> 千问业务与行业实测 <a class="nexttopic" href="#tryon">电商</a><a class="nexttopic" href="#education">教育</a><a class="nexttopic" href="#adoption">共同启发</a><a class="nexttopic" href="#research-notes">市场与竞品</a></div><h2 class="case-heading"><span>四款 AI 工具能帮商家</span><span>和老师做到哪一步？</span></h2>
+<p class="nineIntro"><strong>千问办公让用户从具体任务开始。</strong>电商经营版可以直接选「服装上身」，教育版可从「作业学情」找到相关工具。通用 AI 也能出图、分析错题，行业版能否让用户少做准备、少返工，下一次还愿意用？我选了两项工作来验证，服饰上新看一批图能否保持一致，错题讲评看新证据能否改变判断。</p><div class="field-story" id="same-task">
 <p class="research-line"><span>每项任务使用同一套模拟材料，对照<b>千问办公</b>、<b>WorkBuddy</b>、<b>豆包工作</b>和 <b>Codex</b>。</span><time>2026.12.29–30</time></p>
 <div class="compare-two">
 <article class="field-case" id="tryon" aria-labelledby="tr-name">
@@ -702,13 +820,13 @@ html:has(#edu-modal[open]){overflow:hidden}
 </div>
 <article id="adoption" class="case-conclusion" aria-labelledby="adopt-title">
 <div class="ed-banner"><h2 id="adopt-title">千问办公的机会在于降低<em>从生成到采用的成本</em></h2><p>商家要核对商品，老师要核对分组。我会看成果首次通过率、每份成果的复核和返工用时，以及下一次能独立复用的用户比例。</p></div>
-<details><summary>怎样衡量采用成本和下一次复用？</summary>
+<details class="vFold"><summary>怎样衡量采用成本和下一次复用？</summary><div class="vBody">
 <p><b>每份采用成果的人工用时</b> ＝ 同批任务的准备、操作、复核和返工总人时 ÷ 最终采用份数。失败尝试也算投入。无人采用时单列失败和投入，不计算平均值。</p>
 <p>电商按商家批准上架的商品图计算，教育按教师确认用于讲评的方案计算。各行业分别与原流程比较，另记付费、等待时长和严重错误。用同一批有下一次同类任务的首次采用者作分母，观察有多少人无需协助再次采用。</p>
 <p><b>投入怎么排？</b>　如果任务都做完了，成果却很少被采用，先查被退回的理由和复核时间。如果第一次能用，下一次仍要从头开始，再优先做可复用的店铺设置和班级记录。</p>
-<p>本次是模拟任务，尚未验证真实上架、课堂效果或长期复用。<a href="#same-task">回看两组任务与结果 ↑</a></p></details>
+<p>本次是模拟任务，尚未验证真实上架、课堂效果或长期复用。<a href="#same-task">回看两组任务与结果 ↑</a></p></div></details>
 </article>
-<div id="photo-check"><details class="evidence-fold"><summary>现场对照　·　放大两款衣服，检查印花和胸袋</summary>
+<div id="photo-check"><details class="evidence-fold vFold"><summary>现场对照　·　放大两款衣服，检查印花和胸袋</summary><div class="vBody">
 <div class="tr-head"><small>电商实测　/　同一男模 · 两款 T 恤　/　2026.12.29</small></div>
 <p class="tr-copy"><strong>四款首轮都能换装。千问办公的差异在于，商家不用学提示词，就能沿用同一套要求连续换款。</strong>这次两款都没写提示词。选好模特和规格，第二款点「重新编辑」更换衣服即可。<span class="q-bound"><b>能否直接上架，还要看商品还原。</b>美图试衣补测的米白印花比例更接近原图。下一步我会让商家保存审核过的设置，交付前自动标出印花、织标和尺寸疑点，再看第二款能否独立完成、首审能否通过、下批是否复用。</span></p>
 <div class="tr-tabs">
@@ -725,14 +843,14 @@ html:has(#edu-modal[open]){overflow:hidden}
 </div>
 <p class="tr-note">首轮 8 张，补测新增 6 张。补测沿用千问首轮图。每条路径每款只测一次，第二件提前安排，尚未验证真实上架和下批复用。</p>
 <div class="tr-links"><a href="#education">回看教育任务 ↑</a><a class="tr-open " data-part="#setup4" href="https://majichuan.github.io/reading/qwen-industry/try-on/#setup4" target="_blank" rel="noopener noreferrer">首次上手成本</a><a class="tr-open " data-part="#instructions" href="https://majichuan.github.io/reading/qwen-industry/try-on/#instructions" target="_blank" rel="noopener noreferrer">操作界面与指令</a><a class="tr-open " data-part="#commercial" href="https://majichuan.github.io/reading/qwen-industry/try-on/#commercial" target="_blank" rel="noopener noreferrer">补测原图</a><a class="tr-open " data-part="#picset-stop" href="https://majichuan.github.io/reading/qwen-industry/try-on/#picset-stop" target="_blank" rel="noopener noreferrer">Picset 中断现场</a><a href="#agent" class="tr-agent">看 Agent 如何验收 ↓</a></div>
-<details class="tr-follow"><summary>怎样判断哪条路径更省事？看时间从哪一步开始算</summary>
+<details class="tr-follow vFold vChild"><summary>怎样判断哪条路径更省事？看时间从哪一步开始算</summary><div class="vBody">
 <p><strong>首轮。</strong> 从首款提交到两张预览都可见，千问办公 4 分 08 秒、WorkBuddy 6 分 41 秒、豆包工作 3 分 28 秒。Codex 两次并行调用约 55 秒，仅计工具返回。提交顺序、等待和交付分辨率不同，不能据此排速度名次。</p>
 <p><strong>补测。</strong> WorkBuddy 提交后 53 秒发现缺少组件。补装 DesignKit、登录美图后，续跑 4 分 54 秒交付两款。豆包「电商商品素材」技能交付两张。另测 Picset，标准档两张报价 8 积分，三图过审后豆包周免费额度用完。客户端显示 9 分 26 秒，含排障和等待，未收到成图，Picset 余额未下降。</p>
 <p><strong>怎么验收。</strong> 让同类店铺用原流程和改进流程各做一批难度相近的新品。先看第二款独立完成率、首轮审核通过率，再比较每张采用成本和下一批有上新需求时的复用率。配置、试错、审核和返工都要计入成本。</p>
-<p><a class="tr-open " data-part="#clock" href="https://majichuan.github.io/reading/qwen-industry/try-on/#clock" target="_blank" rel="noopener noreferrer">展开各项计时与口径 ↗</a>　<a class="tr-open " data-part="#use" href="https://majichuan.github.io/reading/qwen-industry/try-on/#use" target="_blank" rel="noopener noreferrer">查看采用成本计算与验证方案 ↗</a></p></details>
+<p><a class="tr-open " data-part="#clock" href="https://majichuan.github.io/reading/qwen-industry/try-on/#clock" target="_blank" rel="noopener noreferrer">展开各项计时与口径 ↗</a>　<a class="tr-open " data-part="#use" href="https://majichuan.github.io/reading/qwen-industry/try-on/#use" target="_blank" rel="noopener noreferrer">查看采用成本计算与验证方案 ↗</a></p></div></details>
 
-</details></div>
-<div id="lesson-check"><details class="ec-old"><summary>现场对照　·　三份答案都是 1/3，老师为什么要分开辅导？</summary>
+</div></details></div>
+<div id="lesson-check"><details class="ec-old vFold"><summary>现场对照　·　三份答案都是 1/3，老师为什么要分开辅导？</summary><div class="vBody">
 <p class="ed-intro"><strong>千问、WorkBuddy 和豆包都能据原卷调整建议，老师仍要核对谁该换组。</strong>同一道 1/2 + 1/3，看到计算步骤后，三个学生需要的帮助完全不同。</p><div class="ec-papers"><div><b>S02　通分时只改了分母</b><img src="data:image/webp;base64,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" alt="1/6 加 1/6 等于 1/3"><p>请他解释分子为什么也要变。</p></div><div><b>S04　通分正确，加法算错</b><img src="data:image/webp;base64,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" alt="3/6 加 2/6 错写为 2/6"><p>先重算分子，不用重练通分。</p></div><div><b>S28　原卷上只有答案</b><img src="data:image/webp;base64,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" alt="只写了 1/3"><p>先请他口述，暂不判断错因。</p></div></div><div class="ec-take"><b>千问值得优先改的一步</b><p>下一次讲评先列出需要调整的学生，点开能查原式、订正和换题记录。用同一份明细生成名单和总数，交给老师确认。</p></div><p class="ec-evidence">千问的 30 条通过汇总成 29 条，WorkBuddy 的 32 条实交逐题相加成了 35 条，豆包在新题缺交时推断学生原本就会。以上来自同一套模拟作业。Codex 已知验收标准，仅用于复核。</p>
 <div class="ed-row"><span>千问办公　/　班级错题工作台</span><button class="ed-launch" type="button" data-proof="start">千问单项实测 ↗</button></div>
 <div class="ed-tabs" role="group" aria-label="切换三轮实测证据">
@@ -758,9 +876,9 @@ html:has(#edu-modal[open]){overflow:hidden}
 <p class="ed-watch"><b>老师怎么用</b>　先让全班写出一道新题的算式，再决定要不要重讲。未交的单独跟进，不能算作答错。</p></div></div>
 <div class="ed-links"><button type="button" data-proof="picture">查看千问读图原答</button><button type="button" data-proof="revise">复核订正数 · 29 还是 30？</button><button type="button" data-proof="cost">操作界面与计时</button><a href="#adoption">回看两行业共同启发 ↑</a></div>
 <p class="ed-context">千问单次连续任务现场 21 分 43 秒，含核对、截图和一次重试。模拟数据与清晰排版图片，未测真实手写识别、课堂效果或跨班复用。</p>
-<div class="ed-verdict x4" id="edu-summary-archive" role="region" aria-labelledby="four-ed-title"><div class="x-head"><div class="x-label">教育同题对照　 /　4 款工具 · 3 轮任务</div><h3 id="four-ed-title">四款工具在三轮讲评中分别做到了什么？</h3></div><div class="x-layout"><div role="table" aria-label="四款产品的三轮讲评表现"><div class="x-row x-th" role="row"><div role="columnheader">工具与路径</div><div role="columnheader">01　成绩表 → 首次讲评</div><div role="columnheader">02　补原卷 → 调分组</div><div role="columnheader">03　换题后 → 谁还需帮助</div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">千问办公<small>班级错题工作台</small></div><div role="cell" data-step="首次讲评"><span>180 条明细导入正确。25 条需订正记录已有过程，讲评时却说都没转录。</span></div><div role="cell" data-step="补看原卷"><span>同答 1/3，S02 练通分，S04 重算加法，S28 先问过程。</span></div><div role="cell" data-step="订正追踪"><span>找到第六题换题又错的 3 人。原题通过数合计 30 条，<mark>汇总写成 29 条</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">WorkBuddy<small>企鹅教师助手</small></div><div role="cell" data-step="首次讲评"><span>先核人数，再抽查作答。11 人需改多题，12 人订正一题，7 人全对。</span></div><div role="cell" data-step="补看原卷"><span>列对这批图的 10 条订正记录。对其余 22 人暂不判断，首表中其实有 16 人留下了错题步骤。</span></div><div role="cell" data-step="订正追踪"><span>找全原题通过、换题仍错的 6 人 7 条。汇总已交 32 条，<mark>逐题相加却是 35 条</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">豆包工作<small>教学伙伴转主对话</small></div><div role="cell" data-step="首次讲评"><span>23 人名单与题号核对一致。回显时曾把 S04 的 1/3 读成 2/5。</span></div><div role="cell" data-step="补看原卷"><span>把 S04、S20 调到同分母运算组，S28 先保留判断。</span></div><div role="cell" data-step="订正追踪"><span>算对 30 条通过，也找全这 6 人 7 条。但 S28 没交新题，<mark>仍推断他原来就会</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">Codex<small>已知标准 · 本地复核</small></div><div role="cell" data-step="首次讲评"><span>核对批改和原式。35 条需订正，其中只有 10 条缺过程。</span></div><div role="cell" data-step="补看原卷"><span>把 8 张图关联到 48 条旧记录。10 条需订正，9 条有步骤，1 条只有答案。</span></div><div role="cell" data-step="订正追踪"><span>21 人交过，20 人交齐。换题仍错 9 条，其中原题已通过的有 6 人 7 条。</span></div></div></div><p class="x-check"><b>比较边界</b>　同一组模拟材料，30 人、6 题、8 张排版清晰的批改图。Codex 事先见过验收标准，仅供复核。未验证真实手写识别、课堂效果和长期复用。各轮用时口径有差异。</p></div><details class="x-explain"><summary>核对依据、操作路径与耗时</summary><div class="x-compare"><p><b>同一名学生，怎样避免误判？</b>　S28 首次只写答案，后来原题订正通过，新题未交。WorkBuddy 把他放进补交组，豆包推断他原本就会。这里应先让他独立做一道新题。S12 两道原题订正都通过，换题都错，值得先听他解释为什么选加法或减法。</p></div><p><b>人数和记录数怎么验？</b>　35 条原题中，32 条已交，2 条仍需订正，所以通过 30 条。换题后 31 条已交，22 条正确。仍需订正的 9 条中，7 条原题已通过，另外两条是 S11 的第二题和 S14 的第三题。未交单列。</p><p><b>WorkBuddy 的 35 和 32 差在哪？</b>　第 2、3、6 题各缺交 1 条。逐题表把应交的 6、5、5 条填进了提交列，实交是 5、4、4 条。另有两组复查名单，只有 S11 同时在两组，文字说明却多写了 S12。</p><p><b>怎么验证改动？</b>　用同等难度的下一份作业，比较教师核对名单的时间、错分漏分人数，以及下次能否独立完成并采用建议。</p><p><b>千问办公</b>　教育版选「班级错题工作台」。现场 21 分 43 秒，包括核数、截图和一次重试。第二、三轮客户端分别显示 1 分 32 秒和 2 分 17 秒。</p><p><b>WorkBuddy</b>　连接「企鹅教师助手」后，在同一新任务分四次提交。核数 1 分 23 秒，首版 2 分 43 秒，补图 1 分 58 秒，追踪 1 分 55 秒。客户端合计 7 分 59 秒，含加附件、核对和留证的现场跨度为 17 分 22 秒，另计前期授权等待。</p><p><b>豆包工作</b>　教师教学助手接单后未回显，重传首表后由主对话处理。四次有效回复共 9 分 46 秒，从重传提交到看到完整结果共 14 分 18 秒。此前额度等待和转交耗时另计。</p><p><b>Codex</b>　逐轮读表、看图转录、核算。读取首表到交付追踪建议 5 分 14 秒，穿插其他操作，未计另做展示页的时间。各工具计时起点不同，不排速度名次。</p></details></div></details>
+<div class="ed-verdict x4" id="edu-summary-archive" role="region" aria-labelledby="four-ed-title"><div class="x-head"><div class="x-label">教育同题对照　 /　4 款工具 · 3 轮任务</div><h3 id="four-ed-title">四款工具在三轮讲评中分别做到了什么？</h3></div><div class="x-layout"><div role="table" aria-label="四款产品的三轮讲评表现"><div class="x-row x-th" role="row"><div role="columnheader">工具与路径</div><div role="columnheader">01　成绩表 → 首次讲评</div><div role="columnheader">02　补原卷 → 调分组</div><div role="columnheader">03　换题后 → 谁还需帮助</div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">千问办公<small>班级错题工作台</small></div><div role="cell" data-step="首次讲评"><span>180 条明细导入正确。25 条需订正记录已有过程，讲评时却说都没转录。</span></div><div role="cell" data-step="补看原卷"><span>同答 1/3，S02 练通分，S04 重算加法，S28 先问过程。</span></div><div role="cell" data-step="订正追踪"><span>找到第六题换题又错的 3 人。原题通过数合计 30 条，<mark>汇总写成 29 条</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">WorkBuddy<small>企鹅教师助手</small></div><div role="cell" data-step="首次讲评"><span>先核人数，再抽查作答。11 人需改多题，12 人订正一题，7 人全对。</span></div><div role="cell" data-step="补看原卷"><span>列对这批图的 10 条订正记录。对其余 22 人暂不判断，首表中其实有 16 人留下了错题步骤。</span></div><div role="cell" data-step="订正追踪"><span>找全原题通过、换题仍错的 6 人 7 条。汇总已交 32 条，<mark>逐题相加却是 35 条</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">豆包工作<small>教学伙伴转主对话</small></div><div role="cell" data-step="首次讲评"><span>23 人名单与题号核对一致。回显时曾把 S04 的 1/3 读成 2/5。</span></div><div role="cell" data-step="补看原卷"><span>把 S04、S20 调到同分母运算组，S28 先保留判断。</span></div><div role="cell" data-step="订正追踪"><span>算对 30 条通过，也找全这 6 人 7 条。但 S28 没交新题，<mark>仍推断他原来就会</mark>。</span></div></div><div class="x-row" role="row"><div class="x-tool" role="rowheader">Codex<small>已知标准 · 本地复核</small></div><div role="cell" data-step="首次讲评"><span>核对批改和原式。35 条需订正，其中只有 10 条缺过程。</span></div><div role="cell" data-step="补看原卷"><span>把 8 张图关联到 48 条旧记录。10 条需订正，9 条有步骤，1 条只有答案。</span></div><div role="cell" data-step="订正追踪"><span>21 人交过，20 人交齐。换题仍错 9 条，其中原题已通过的有 6 人 7 条。</span></div></div></div><p class="x-check"><b>比较边界</b>　同一组模拟材料，30 人、6 题、8 张排版清晰的批改图。Codex 事先见过验收标准，仅供复核。未验证真实手写识别、课堂效果和长期复用。各轮用时口径有差异。</p></div><details class="x-explain vFold vChild"><summary>核对依据、操作路径与耗时</summary><div class="vBody"><div class="x-compare"><p><b>同一名学生，怎样避免误判？</b>　S28 首次只写答案，后来原题订正通过，新题未交。WorkBuddy 把他放进补交组，豆包推断他原本就会。这里应先让他独立做一道新题。S12 两道原题订正都通过，换题都错，值得先听他解释为什么选加法或减法。</p></div><p><b>人数和记录数怎么验？</b>　35 条原题中，32 条已交，2 条仍需订正，所以通过 30 条。换题后 31 条已交，22 条正确。仍需订正的 9 条中，7 条原题已通过，另外两条是 S11 的第二题和 S14 的第三题。未交单列。</p><p><b>WorkBuddy 的 35 和 32 差在哪？</b>　第 2、3、6 题各缺交 1 条。逐题表把应交的 6、5、5 条填进了提交列，实交是 5、4、4 条。另有两组复查名单，只有 S11 同时在两组，文字说明却多写了 S12。</p><p><b>怎么验证改动？</b>　用同等难度的下一份作业，比较教师核对名单的时间、错分漏分人数，以及下次能否独立完成并采用建议。</p><p><b>千问办公</b>　教育版选「班级错题工作台」。现场 21 分 43 秒，包括核数、截图和一次重试。第二、三轮客户端分别显示 1 分 32 秒和 2 分 17 秒。</p><p><b>WorkBuddy</b>　连接「企鹅教师助手」后，在同一新任务分四次提交。核数 1 分 23 秒，首版 2 分 43 秒，补图 1 分 58 秒，追踪 1 分 55 秒。客户端合计 7 分 59 秒，含加附件、核对和留证的现场跨度为 17 分 22 秒，另计前期授权等待。</p><p><b>豆包工作</b>　教师教学助手接单后未回显，重传首表后由主对话处理。四次有效回复共 9 分 46 秒，从重传提交到看到完整结果共 14 分 18 秒。此前额度等待和转交耗时另计。</p><p><b>Codex</b>　逐轮读表、看图转录、核算。读取首表到交付追踪建议 5 分 14 秒，穿插其他操作，未计另做展示页的时间。各工具计时起点不同，不排速度名次。</p></div></details></div></div></details>
 </div>
-<details id="research-notes" class="background-study"><summary>市场与竞品　·　千问办公、WorkBuddy、豆包工作怎样进入行业？</summary>
+<details id="research-notes" class="background-study vFold"><summary>市场与竞品　·　千问办公、WorkBuddy、豆包工作怎样进入行业？</summary><div class="vBody">
 <ol class="era" aria-label="办公 AI 发展的三个代表性节点">
 <li><small>2023 年 3 月</small><h3>进入办公软件</h3><p><a href="https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/" target="_blank" rel="noopener">Microsoft 365 Copilot</a> 在文档、表格和演示中协助起草与分析。</p></li>
 <li><small>2025 年 7 月</small><h3>跨工具完成任务</h3><p><a href="https://openai.com/index/introducing-chatgpt-agent/" target="_blank" rel="noopener">ChatGPT agent</a> 能查资料、操作网页，再交付表格或演示稿。</p></li>
@@ -775,16 +893,72 @@ html:has(#edu-modal[open]){overflow:hidden}
 <tr><th scope="row"><a href="https://docs.volcengine.com/docs/force/03-personal-to-enterprise-value?lang=zh" target="_blank" rel="noopener">豆包工作</a></th><td data-k="切入口">从岗位工作台出发，结合飞书资料和企业系统处理业务。</td><td data-k="验证">员工采纳建议后，下一位同事能否在原有流程里接着办？</td></tr>
 </tbody></table>
 <p class="foot">选取公开产品节点说明能力变化。三家路径有所交叉，右栏是拟验证的问题。公开资料截至 2026 年 12 月 28 日。　<a href="#same-task"><b>回看两组实测 ↑</b></a></p>
-</details>
-<details id="qwenstory"><summary>为什么看电商和教育？从一个店主的 430 款鞋说起</summary>
+</div></details>
+<details id="qwenstory" class="vFold"><summary>为什么看电商和教育？从一个店主的 430 款鞋说起</summary><div class="vBody">
 <div class="pair"><article><h3>电商 · 选款经验能否带到下次上新</h3>
 <p><a href="https://www.xinhuanet.com/tech/20261014/fc39a7dd2ad544afac093315a45306d3/c.html" target="_blank" rel="noopener">新华网 10 月 14 日报道</a>，当时千问办公全部付费用户中，电商用户占 <b>20%</b>。这项数据说明付费用户的构成，无法推出商家付费率。</p>
 <p><a href="https://www.nbd.com.cn/articles/2026-10-16/4606560.html" target="_blank" rel="noopener">一位女鞋商家</a>原来要翻 43 页数据挑选主推款。连接生意参谋后，他把判断经验写进看板。我会追踪下一批商品的筛选耗时和实际采纳。</p></article>
 <article><h3>教育 · 管理员开放后，教师会再用吗</h3>
 <p>12 月 16 日的<a href="https://docs.qwenwork.cn/release-notes/admin" target="_blank" rel="noopener">管理后台更新</a>提供教育教学模式开关。学校开放权限只是起点，还要看教师是否在下一次讲评时独立沿用方法。</p>
 <p><a href="https://docs.qwenwork.cn/podcasts/qwenwork-2-team-agent" target="_blank" rel="noopener">千问办公 2.0</a> 已支持团队共编和自动任务。两类场景都要核对谁能提供资料、谁判断结果、谁负责下一步。</p></article></div>
-</details>
-<article id="discovery" aria-labelledby="discovery-heading">
+</div></details>
+<div class="nineNext"><span>商家要敢用，教师要能核实。要验证用户会不会再来，先找愿意带着下一批任务回来的人。</span><a href="#users">用户增长 ↓</a></div></div></section>
+<section id="users"><div class="wrap">
+<div class="eyebrow"><em>04</em> 行业用户增长策略 </div><h2>谁愿意先试，谁能推动下一次使用？</h2><p class="nineIntro"><strong>先找出高频难题，再找能带动一线试用的人。</strong>电商可以由店主推动，也可以由运营先做出一款好图。教育要取得组织支持，再靠一线同行示范。两个行业都要追到当事人下一次能否独立完成。</p><div class="nineFactors"><div><b>需求强度</b>现在最费时、最容易出错的是哪一步？</div><div><b>使用频率</b>下次上新或讲评在什么时候？</div><div><b>产品价值</b>加上复核和返工，还能省多少时间？</div><div><b>触达成本</b>找到使用者、带他做成一次要花多少？</div></div><div class="paths">
+<article class="path"><h3><span>电商</span>老板推动与运营带动，两条路相互促进</h3>
+<div class="item"><h4>自上而下 · 中小商家老板</h4><p class="pathline">平台小二、服务商、商家专场 → 店主 → 店铺团队</p><p>请店主用一次经营复盘决定哪些商品继续投。下周用新数据回看决定，再带店内运营一起跟踪。</p></div>
+<div class="item"><h4>自下而上 · 电商运营人员</h4><p class="pathline">灵感库、代运营团队、实操课 → 运营 → 同事和店主</p><p>用一款真实商品做出经审核能上架的素材。下一批上新复用同一标准，把有效做法介绍给团队。</p></div></article>
+<article class="path edu"><h3><span>教育</span>组织推动试用，同行示范带动日常使用</h3>
+<div class="item"><h4>学校教研 · 一线教师</h4><p class="pathline">区域教研、学校 → 备课组长 → 同学科教师</p><p>请骨干教师示范如何用错题安排补讲。另一位老师用本班作答独立整理，核对后带进下一堂课。</p></div>
+<div class="item"><h4>机构服务 · 教育机构运营人员</h4><p class="pathline">连锁总部、软件商培训 → 校区负责人 → 一线运营</p><p>围绕服务交接找出遗漏，由校区运营安排跟进。下次例会复查处理结果，再交给另一校区试用。</p></div></article>
+</div>
+<div class="note"><b>扩大投入前先验证两件事　</b>同一用户能否独立再做一次？换一家店或另一个教研组，能否用更少的指导达到同样的质量？ <a href="#scale">看推广路径 ↓</a></div>
+<p class="foot">以上为建议路径。开通、到场和实际采用分别统计。教育机构的软件商渠道需另行洽谈。</p>
+<details class="refs vFold"><summary>公开依据与适用边界</summary><div class="vBody">
+<p><b>电商</b>　<a href="https://docs.qwenwork.cn/release-notes/web" target="_blank" rel="noopener">小二邀请码</a>和<a href="https://startup.aliyun.com/info/1093779.html" target="_blank" rel="noopener">商家专场招募</a>说明可触达的入口。<a href="https://docs.qwenwork.cn/activity/ecommerce-certification-benefit" target="_blank" rel="noopener">认证规则</a>允许同店多人分别认证。<a href="https://docs.qwenwork.cn/ecommerce/core/inspiration-library" target="_blank" rel="noopener">灵感库</a>支持从行业案例开始制作。渠道效果须再验证。</p>
+<p><b>教育</b>　<a href="https://www.dskb.cn/articles/2026-12-17/E1zOYveXXT0" target="_blank" rel="noopener">余杭教研合作</a>展示了区域与学校的推广路径。<a href="https://www.xiaobaoonline.com/news/detail/69083c223e4a7903bbf8fda2" target="_blank" rel="noopener">校宝的机构实训</a>与<a href="https://helpcenter.xiaogj.com/help-list/detail-456.html" target="_blank" rel="noopener">校管家的多岗位培训</a>仅作行业渠道参考，未确认与千问联合推广。</p></div></details>
+<div class="nineNext"><span>用户选好了，还要判断任务里哪些步骤可以固定，哪些需要临场判断。</span><a href="#agent">Agent ↓</a></div></div></section>
+<section id="agent"><div class="wrap">
+<div class="eyebrow"><em>05</em> 行业 Agent 设计 <a class="nexttopic" href="#same-task">回看两行业实测 ↑</a></div><h2><span class="keep">行业里的判断，</span><span class="keep">怎样交给 Agent？</span></h2>
+<p class="nineIntro"><strong>判断标准是新证据会不会改变下一步。</strong>固定格式用模板，成熟方法做成 Skill，顺序明确的步骤交给工作流。需要看完中间结果再决定查什么、改什么时，让 Agent 选择下一步。上架、教学安排和业务改动由人确认。</p><table class="match" aria-label="两类行业任务与个人增长分析 Agent 的六项能力对照">
+<thead><tr><th scope="col">核心能力</th><th scope="col">电商 · 服饰上新</th><th scope="col">教育 · 错题讲评</th><th scope="col">我的作品 · 增长分析 Copilot</th></tr></thead>
+<tbody>
+<tr><th scope="row">明确目标</th><td>挑出符合品牌和商品要求的上新图</td><td>决定下节课全班补讲什么</td><td>查明 24 小时激活率为何下降</td></tr>
+<tr><th scope="row">获取信息</th><td>商品资料、品牌规范、好图与淘汰图</td><td>原题、实际作答、课堂记录</td><td>注册渠道、行为记录、设备版本和实验分组</td></tr>
+<tr class="reason"><th scope="row">判断下一步</th><td>风格偏差可重做，规格冲突先核实</td><td>共性问题全班讲，个别问题单独练</td><td>渠道构成解释不了，继续查版本和流失环节</td></tr>
+<tr><th scope="row">调用工具</th><td>连接生图工具，批量生成和筛选</td><td>整理错题，关联知识点与订正记录</td><td>按证据选择分析工具，用受控 SQL 取数计算</td></tr>
+<tr><th scope="row">核验结果</th><td>对照实物检查颜色、版型和文字。<a href="#tryon">看两款实测</a></td><td>对照原答，分清错在哪和可能的原因。<a href="#education">看三轮实测</a></td><td>用同版本内的随机分流核验单项改动的影响</td></tr>
+<tr><th scope="row">人工决策</th><td>运营审核后决定哪些图上架</td><td>教师确认错因，安排补讲和练习</td><td>业务负责人决定是否简化或后置必填步骤</td></tr>
+</tbody></table>
+<div class="note proof"><b>我的职责</b>　我主导需求拆解、指标定义、交互与验收设计，AI 辅助工程实现。一次模拟业务实跑调用了 5 类工具，执行了 19 条受控查询。</div>
+<p class="foot">前两列结合公开案例与我的设计判断，部分步骤需要人工参与。个人作品验证了分析流程，客户部署、业务增长和跨企业复制仍需另行验证。</p>
+<details id="reasoning" class="vFold"><summary>一次真实运行中，为什么要继续查，又为什么停下来？</summary><div class="vBody">
+<div class="trace">
+<div><b>先排除一种解释</b><p>模拟内容产品以注册后 24 小时内首次成功生成为激活。核对两期数据后，渠道来源占比的变化没有解释这次下降。</p></div>
+<div><b>定位发生在哪一步</b><p>按设备和版本看，目标安卓用户的差异值得继续查。再看生成流程，发现用户主要在选好模板后、提交需求前离开。</p></div>
+<div><b>把结论限定到一项改动</b><p>检查同期、同一版本内的功能随机分组，才有依据判断新增必填步骤的影响。建议小范围验证简化或后置该步骤，不把整版改动都算作原因。</p></div>
+</div>
+<p>本次调用了允许范围内的全部 5 类工具。模型依据前一步结果选择工具，程序计算数字，人确认范围和后续行动。单次记录能说明一次真实决策过程，尚不足以比较 Agent 和固定流程的整体效果。</p></div></details>
+<details class="refs vFold"><summary>行业案例有哪些公开依据？哪些环节还要验证？</summary><div class="vBody">
+<p><b>电商</b>　<a href="https://www.pingwest.com/a/320118" target="_blank" rel="noopener">Sandy 团队的上新实践</a>中，千问办公连接第三方生图工具。报道提到 15 天生成约 3.7 万张候选图，筛后留用约 2.4 万张。留用与最终上架分别统计。<a href="https://www.jjckb.cn/20261017/856fad06d57d431a8ccc108069d6c4d1/c.html" target="_blank" rel="noopener">服饰商家访谈</a>介绍了如何从合格图和淘汰图提炼规则。按错误类型选择重做或请人核实，是我建议验证的做法。</p>
+<p><b>教育</b>　<a href="https://tidenews.com.cn/news.html?id=3626445" target="_blank" rel="noopener">富阳春江中心小学</a>用千问办公归类错题、跟踪订正。另一个案例中，<a href="https://timeline.sohu.com/news/sNqmfiApi2" target="_blank" rel="noopener">教师王易泽</a>结合课堂记录与作答情况，请千问办公区分共性与个别问题，再决定下堂课怎么讲。两处实践各有分工，未验证同一套方案已在不同学校稳定复制。</p></div></details>
+<div class="nineNext"><span>知道 Agent 可以做什么之后，再决定哪些问题值得投入产品研发。</span><a href="#product">产品取舍 ↓</a></div></div>
+</section>
+<section id="product"><div class="wrap">
+<div class="eyebrow"><em>06</em> 产品运营与需求取舍 <a class="nexttopic" href="#discovery">教师选工具 · 设计演示</a></div><h2><span class="keep">需求很多，</span><span class="keep">先解决哪一个？</span></h2>
+<p class="lead">先确认用户在哪一步做不下去，再比较各种解法能带来多少改善。<strong>影响安全、信任或任务能否完成的严重问题先处理。</strong></p>
+<ol class="flow12" aria-label="行业产品运营的四个环节">
+<li><h3>识别真实需求</h3><p>访谈、走访，核对使用数据与失败样本。找出谁受阻、多久一次、代价多大。</p></li>
+<li><h3>选择解决方式</h3><p>共用能力做产品，样式做模板，方法做 Skill，固定步骤做工作流，本地适配找伙伴。</p></li>
+<li><h3>确定优先级</h3><p>结合当前增长目标比较覆盖、收益、证据和成本。先用模板或 Skill 验证不确定的需求。</p></li>
+<li><h3>验证上线效果</h3><p>跟踪功能使用、任务完成、成果采用和下次复用。回访未采用的用户，再决定推广或改进。</p></li>
+</ol>
+<div class="rankbox" id="priority">
+<p class="ranktitle">需求优先级参考值</p>
+<div class="rankline"><span>＝ 预计受益用户数</span><span> × 人均预期收益</span><span> × 判断置信度</span><span> ÷ 总投入成本</span></div>
+<p class="rankcaption">同一目标、相同周期、统一收益单位下比较。人均收益已计入频次，成本包括开发、培训与维护。证据薄弱时先小范围验证。</p>
+</div>
+<h3 class="nineSub">把实测发现排个先后</h3><p class="nineIntro">以下是建议的验证顺序。实际排期还要看一线反馈、影响范围和投入。</p><div class="nineLines ninePick"><div><b>先核实并修正</b><span><strong>讲评名单与汇总要对得上。</strong>实测通过 30 条，千问汇总为 29 条。先逐条对照明细，定位差异，再换一批数据检查。总数冲突时提示教师复核。</span></div><div><b>小批试用</b><span><strong>把上新时反复做的检查留下来。</strong>千问第二款已能沿用模特和规格。再试跨批保存店铺要求，标出印花比例和织标差异，看每张采用图能省多少复核时间。</span></div><div><b>先验证需求</b><span><strong>教师选工具时是否容易迷路？</strong>同屏出现小学和高考工具是观察，影响选择仍是推测。先试可跳过的学段与任务筛选，看首次选对率和完成时间，再决定是否做个性化推荐。</span></div></div><details id="teacher-demo" class="nineTeacher vFold"><summary>体验发现与设计演示 · 换一位老师，推荐顺序怎样变？</summary><div class="vBody"><article id="discovery" aria-labelledby="discovery-heading">
   <div class="ds-title"><strong>体验发现</strong><h2 id="discovery-heading">优先推荐适合老师所教学段和当前任务的工具</h2></div>
   <div class="ds-body">
     <p class="ds-point"><strong>保留场景入口，把老师已说明的任教信息用到工具排序上。</strong>选科可跳过、可更改。结合年级和任务，优先展示一项合适的工具，讲清推荐理由和所需材料，保留全部入口。</p>
@@ -806,113 +980,30 @@ html:has(#edu-modal[open]){overflow:hidden}
       </div>
     </div>
     <p class="ds-outcome"><b>先验证一次选择</b>　同样的教学任务，老师能否更快找到合适的工具？再看首次进入教育版的教师中，7 天内确认将成果用于备课或课堂的比例，以及下次同类任务的独立复用率。</p>
-    <details><summary>现场核对过哪些入口？看六类场景、技能和连接器的实际名称</summary>
+    <details class="vFold vChild"><summary>现场核对过哪些入口？看六类场景、技能和连接器的实际名称</summary><div class="vBody">
       <p><b>「新任务」</b>　作业学情、家校共育、课堂教学、备课教研、学生成长、校务管理。实际切换「作业学情」「备课教研」「课堂教学」时，示例和卡片随场景变化。「课堂教学」同屏可见英语、化学和生物的示例。</p>
       <p><b>「技能 · 扩展」</b>　顶部为「专家套件」「技能」「连接器」。其中「技能」下有「精选」「技能市场」「已安装」。「精选」可切换「全部」「官方精选」「教育精选」。「教育精选」中既有「班级错题工作台」，也有「学校驾驶舱」。</p>
       <p><b>两个不同的入口</b>　「技能市场」的横向分类向右展开可见「教育学习」，其中有「教案生成助手」等。「连接器 → 市场」的「知识文档」分组可见「21世纪教育网」「试题网」。工具详情涉及的接入条件，仍要逐项确认。</p>
-    </details>
-    <details><summary>分类还能怎么细分？第一次使用和再次使用怎么引导？</summary>
+    </div></details>
+    <details class="vFold vChild"><summary>分类还能怎么细分？第一次使用和再次使用怎么引导？</summary><div class="vBody">
       <p><b>让老师少选一次。</b> 保留首页六类场景。老师已说「给三年级出一页竖式练习」，就直接带入年级和任务。只说「数学」时，再让他选学段或跳过。教材版本只在章节或课标确实影响结果时再问。教务人员可直接从校务任务开始。</p>
       <p><b>让三个入口互相接得上。</b> 在「教育精选」和「教育学习」补充适用角色、学段学科、任务和产出标签，支持按需筛选。把适用条件、成果样例和所需材料放在同一处。只有缺资源时才提示相关连接器、权限与可能的费用。</p>
       <p><b>学科相同，任务也可能不同。</b> 高三数学老师要看全班共性错题时，应把「班级错题工作台」排在单题讲解前。其详情写有按知识点聚类、布置变式练习、追踪订正，并区分钉钉通路和本地演示。可提前提示数据条件，演示结果不当作真实班级诊断。</p>
       <p><b>下次少走几步。</b> 老师确认后再保存任教偏好，允许兼任多科、一键改回、临时使用不改默认。下次先问是否沿用上次确认的讲评方式。电商版也可沿用这一思路，首次做「服装上身」先选图，已有合格样图时优先沿用模特和规格。</p>
-    </details>
-    <details><summary>先查哪一步？怎样判断值得改排序，还是先补工具质量？</summary>
+    </div></details>
+    <details class="vFold vChild"><summary>先查哪一步？怎样判断值得改排序，还是先补工具质量？</summary><div class="vBody">
       <p><b>先验证现状。</b> 在相同账号条件下，对照未说明任教信息、明确说明、换一次任务、再次进入四种情况。分别记录首页卡片、技能列表和对话里建议的工具。访谈不同学段教师，观察是否反复搜索、返回或选错。已有匹配若足够好，优先查实际使用障碍。</p>
       <p><b>先用现有工具做小试点。</b> 请教研伙伴审核工具标签和合格样例。用同一批工具，按教师随机分组，对照原有排序和结合任教信息的排序。两组采用同样的确认方式，观察满 7 天，另看未反馈比例。时间从进入场景计到首次启动适合该任务的工具，同时统计未启动人数。</p>
       <p><b>按结果决定投入。</b> 找得快却卡在授权，先讲清接入条件并给替代路径。能生成却不采用，抽查题目准确性、学段适配和教师修改量。采用提高后，再看下一次确有同类任务的教师能否独立完成。</p>
-    </details>
+    </div></details>
     <p class="ds-limit">核对范围为 2026 年 12 月 29 日千问办公 Windows 客户端 2.9.4。本段记录选工具时的界面观察。后续已用模拟作业完成<a href="#education">三轮错题讲评实测</a>。填写后是否已有个性化排序、教师是否普遍选择困难，均待验证。</p>
   </div>
 </article>
-</div></section>
-<section id="users"><div class="wrap">
-<div class="eyebrow"><em>04</em> 行业路径</div>
-<h2>先找用户聚在哪里，再找谁能推动第一次尝试</h2>
-<p class="lead">目标用户已经聚集在平台、组织、行业服务商和专业社群里。先找到能影响决策的人，再和一线使用者一起验证成果能否用进日常工作。</p>
-<div class="paths">
-<article class="path"><h3><span>电商</span>老板推动与运营带动，两条路相互促进</h3>
-<div class="item"><h4>自上而下 · 中小商家老板</h4><p class="pathline">平台小二、服务商、商家专场 → 店主 → 店铺团队</p><p>拿经营复盘帮助店主判断哪些商品值得继续投。店主确认判断有用，再邀请运营持续跟踪效果。</p></div>
-<div class="item"><h4>自下而上 · 电商运营人员</h4><p class="pathline">灵感库、代运营团队、实操课 → 运营 → 同事和店主</p><p>用一款真实商品做出经审核能上架的素材。下一批上新复用同一标准，把有效做法介绍给团队。</p></div></article>
-<article class="path edu"><h3><span>教育</span>组织推动试用，同行示范带动日常使用</h3>
-<div class="item"><h4>学校教研 · 一线教师</h4><p class="pathline">区域教研、学校 → 备课组长 → 同学科教师</p><p>请骨干教师示范如何用错题安排补讲。另一位老师用本班作答独立整理，核对后带进下一堂课。</p></div>
-<div class="item"><h4>机构服务 · 教育机构运营人员</h4><p class="pathline">连锁总部、软件商培训 → 校区负责人 → 一线运营</p><p>围绕服务交接找出遗漏，由校区运营安排跟进。下次例会复查处理结果，再交给另一校区试用。</p></div></article>
-</div>
-<div class="note"><b>扩大投入前先验证两件事　</b>同一用户能否独立再做一次？换一家店或另一个教研组，能否用更少的指导达到同样的质量？ <a href="#scale">看推广路径 ↓</a></div>
-<p class="foot">以上为建议路径。开通、到场和实际采用分别统计。教育机构的软件商渠道需另行洽谈。</p>
-<details class="refs"><summary>公开依据与适用边界</summary>
-<p><b>电商</b>　<a href="https://docs.qwenwork.cn/release-notes/web" target="_blank" rel="noopener">小二邀请码</a>和<a href="https://startup.aliyun.com/info/1093779.html" target="_blank" rel="noopener">商家专场招募</a>说明可触达的入口。<a href="https://docs.qwenwork.cn/activity/ecommerce-certification-benefit" target="_blank" rel="noopener">认证规则</a>允许同店多人分别认证。<a href="https://docs.qwenwork.cn/ecommerce/core/inspiration-library" target="_blank" rel="noopener">灵感库</a>支持从行业案例开始制作。渠道效果须再验证。</p>
-<p><b>教育</b>　<a href="https://www.dskb.cn/articles/2026-12-17/E1zOYveXXT0" target="_blank" rel="noopener">余杭教研合作</a>展示了区域与学校的推广路径。<a href="https://www.xiaobaoonline.com/news/detail/69083c223e4a7903bbf8fda2" target="_blank" rel="noopener">校宝的机构实训</a>与<a href="https://helpcenter.xiaogj.com/help-list/detail-456.html" target="_blank" rel="noopener">校管家的多岗位培训</a>仅作行业渠道参考，未确认与千问联合推广。</p></details>
-</div></section>
-<section id="agent"><div class="wrap">
-<div class="eyebrow"><em>05</em> Agent 实践 <a class="nexttopic" href="#scale">从 0 到 100 怎么推进 ↓</a><a class="nexttopic" href="#same-task">回看两行业实测 ↑</a></div>
-<h2><span class="keep">行业里的判断，</span><span class="keep">怎样交给 Agent？</span></h2>
-<p class="lead">电商把选图经验变成可复用的标准，教育用错题辅助教学决策。<strong class="lineofthought">我的 Copilot 同样要根据证据选择下一步，并明确哪些决定由人确认。</strong></p>
-<table class="match" aria-label="两类行业任务与个人增长分析 Agent 的六项能力对照">
-<thead><tr><th scope="col">核心能力</th><th scope="col">电商 · 服饰上新</th><th scope="col">教育 · 错题讲评</th><th scope="col">我的作品 · 增长分析 Copilot</th></tr></thead>
-<tbody>
-<tr><th scope="row">明确目标</th><td>挑出符合品牌和商品要求的上新图</td><td>决定下节课全班补讲什么</td><td>查明 24 小时激活率为何下降</td></tr>
-<tr><th scope="row">获取信息</th><td>商品资料、品牌规范、好图与淘汰图</td><td>原题、实际作答、课堂记录</td><td>注册渠道、行为记录、设备版本和实验分组</td></tr>
-<tr class="reason"><th scope="row">判断下一步</th><td>风格偏差可重做，规格冲突先核实</td><td>共性问题全班讲，个别问题单独练</td><td>渠道构成解释不了，继续查版本和流失环节</td></tr>
-<tr><th scope="row">调用工具</th><td>连接生图工具，批量生成和筛选</td><td>整理错题，关联知识点与订正记录</td><td>按证据选择分析工具，用受控 SQL 取数计算</td></tr>
-<tr><th scope="row">核验结果</th><td>对照实物检查颜色、版型和文字。<a href="#tryon">看两款实测</a></td><td>对照原答，分清错在哪和可能的原因。<a href="#education">看三轮实测</a></td><td>用同版本内的随机分流核验单项改动的影响</td></tr>
-<tr><th scope="row">人工决策</th><td>运营审核后决定哪些图上架</td><td>教师确认错因，安排补讲和练习</td><td>业务负责人决定是否简化或后置必填步骤</td></tr>
-</tbody></table>
-<div class="note proof"><b>我的职责</b>　我主导需求拆解、指标定义、交互与验收设计，AI 辅助工程实现。一次模拟业务实跑调用了 5 类工具，执行了 19 条受控查询。</div>
-<p class="foot">前两列结合公开案例与我的设计判断，部分步骤需要人工参与。个人作品验证了分析流程，客户部署、业务增长和跨企业复制仍需另行验证。</p>
-<details id="reasoning"><summary>一次真实运行中，为什么要继续查，又为什么停下来？</summary>
-<div class="trace">
-<div><b>先排除一种解释</b><p>模拟内容产品以注册后 24 小时内首次成功生成为激活。核对两期数据后，渠道来源占比的变化没有解释这次下降。</p></div>
-<div><b>定位发生在哪一步</b><p>按设备和版本看，目标安卓用户的差异值得继续查。再看生成流程，发现用户主要在选好模板后、提交需求前离开。</p></div>
-<div><b>把结论限定到一项改动</b><p>检查同期、同一版本内的功能随机分组，才有依据判断新增必填步骤的影响。建议小范围验证简化或后置该步骤，不把整版改动都算作原因。</p></div>
-</div>
-<p>本次调用了允许范围内的全部 5 类工具。模型依据前一步结果选择工具，程序计算数字，人确认范围和后续行动。单次记录能说明一次真实决策过程，尚不足以比较 Agent 和固定流程的整体效果。</p></details>
-<details class="refs"><summary>行业案例有哪些公开依据？哪些环节还要验证？</summary>
-<p><b>电商</b>　<a href="https://www.pingwest.com/a/320118" target="_blank" rel="noopener">Sandy 团队的上新实践</a>中，千问办公连接第三方生图工具。报道提到 15 天生成约 3.7 万张候选图，筛后留用约 2.4 万张。留用与最终上架分别统计。<a href="https://www.jjckb.cn/20261017/856fad06d57d431a8ccc108069d6c4d1/c.html" target="_blank" rel="noopener">服饰商家访谈</a>介绍了如何从合格图和淘汰图提炼规则。按错误类型选择重做或请人核实，是我建议验证的做法。</p>
-<p><b>教育</b>　<a href="https://tidenews.com.cn/news.html?id=3626445" target="_blank" rel="noopener">富阳春江中心小学</a>用千问办公归类错题、跟踪订正。另一个案例中，<a href="https://timeline.sohu.com/news/sNqmfiApi2" target="_blank" rel="noopener">教师王易泽</a>结合课堂记录与作答情况，请千问办公区分共性与个别问题，再决定下堂课怎么讲。两处实践各有分工，未验证同一套方案已在不同学校稳定复制。</p></details>
-</div>
-<article class="growth" id="scale" aria-labelledby="scale-title"><div class="wrap">
-<div class="eyebrow"><em>0 → 100</em> 三阶段推广 <a class="nexttopic" href="#agent">回到能力对照 ↑</a></div>
-<h2 id="scale-title"><span class="keep">一个成功案例，</span><span class="keep">怎样推广到更多客户？</span></h2>
-<p class="lead">先和用户做成一件真实的工作，再把共性需求做成<strong>产品功能、模板和 Skill</strong>，最后让伙伴带更多客户独立使用。</p>
-<table class="spread" aria-label="从第一家试用到通过伙伴推广的三个阶段">
-<thead><tr><th scope="col">推进阶段</th><th scope="col">电商 · 商家和服务商</th><th scope="col">教育 · 教师和教研组</th><th scope="col">扩大前先确认</th></tr></thead>
-<tbody>
-<tr><th scope="row"><em>0 → 1</em>验证业务价值</th><td>跟商家做完一批上新图，确认哪些真正上架。下批由店内运营独立完成。</td><td>和教师核对错题，让分析结果用于课堂讲评。下次由教师独立完成。</td><td>成果实际采用，算上审核和返工仍值得用，用户愿意再用。</td></tr>
-<tr><th scope="row"><em>1 → 10</em>验证可复制性</th><td>把选图和验收方法做成 Skill，交给服务商带新店。每家换入自己的商品资料和品牌规范。</td><td>把归类和复核步骤做成模板，让骨干教师带同组试用。各班保留自己的教学目标和作答材料。</td><td>换一批用户，伙伴也能教会。质量保持稳定，单家指导时间减少。</td></tr>
-<tr><th scope="row"><em>10 → 100</em>规模化推广</th><td>借助平台小二、服务商和标杆商家分批招募。按渠道跟踪上架、复用和服务成本。</td><td>通过区域教研和校内备课组推广。先看教师复用，再看同组和跨组扩用。</td><td>持续采用的用户和组织增加，关键错误受控，单家服务成本逐步降低。</td></tr>
-</tbody></table>
-<div class="scale-watch" aria-label="贯穿三个阶段的四项观察"><div><b>用户规模</b>多少人实际采用？</div><div><b>使用深度</b>人均完成多少次有效任务？</div><div><b>独立复用</b>第二次是谁做的？</div><div><b>增长效率</b>多服务一家要花多少？</div></div>
-<p class="foot">阶段数字为推广示例。第二次任务区分独立完成、有人指导和伙伴代做。商家与学校分开统计，校内一位教师复用只说明该校已有活跃教师。</p>
-<details><summary>怎样确认有 100 家组织持续在用？</summary>
-<p><b>先定口径。</b> 商家按独立经营主体去重，学校按学校去重。约定两次相邻的同类任务机会，组织内至少有一位相同的一线使用者两次实际采用成果，且第二次独立完成，才计入这批持续采用的组织。未等到下次任务的单列。</p>
-<p><b>倒推渠道需要带来多少家。</b> 同批持续采用组织数 ＝ 已观察完两个任务机会的去重目标组织数 × 首次实际采用组织占比 × 首用组织中达成独立复用的比例。新批次未观察完时，另报等待中的组织数。实际节奏按商品上新或作业讲评确定。</p>
-<p><b>再检查组织内的使用深度。</b> 同一商家多家店共用时，另看活跃店铺与运营人数。学校另看独立复用教师数、活跃备课组占比。个人留存和组织扩展分别记录。</p></details>
-<details><summary>交给伙伴什么？什么情况下要暂停扩量？</summary>
-<p>给伙伴一套能直接教的材料，包括脱敏示例、准备清单、操作模板、合格与退回样例、需要人工确认的异常。商家换品牌规范，学校换教学标准，不跨组织复制原始业务资料。</p>
-<p>先让伙伴能从中受益。电商服务商看审核返工能否减少、同样的人力能否服务更多店铺。教研组看共性错题能否直接用于集体备课、教师能否少做一次重复整理。</p>
-<p>若支持成本只是从自营团队转移给伙伴，实际并未省力。按同批组织统计双方培训、答疑、代做和返工的总工时，除以独立复用组织数。错误频发、伙伴仍要逐单代做或单家成本持续上升时，先处理共性问题，再决定是否扩大。</p></details>
-</div></article></section>
-<section id="product"><div class="wrap">
-<div class="eyebrow"><em>06</em> 产品运营 <a class="ds-go" href="#discovery">看教育版入口怎么改</a></div>
-<h2><span class="keep">需求很多，</span><span class="keep">先解决哪一个？</span></h2>
-<p class="lead">先确认用户在哪一步做不下去，再比较各种解法能带来多少改善。<strong>影响安全、信任或任务能否完成的严重问题先处理。</strong></p>
-<div class="rankbox" id="priority">
-<p class="ranktitle">需求优先级参考值</p>
-<div class="rankline"><span>＝ 预计受益用户数</span><span> × 人均预期收益</span><span> × 判断置信度</span><span> ÷ 总投入成本</span></div>
-<p class="rankcaption">同一目标、相同周期、统一收益单位下比较。人均收益已计入频次，成本包括开发、培训与维护。证据薄弱时先小范围验证。</p>
-</div>
-<ol class="flow12" aria-label="行业产品运营的四个环节">
-<li><h3>识别真实需求</h3><p>访谈、走访，核对使用数据与失败样本。找出谁受阻、多久一次、代价多大。</p></li>
-<li><h3>选择解决方式</h3><p>共用能力做产品，样式做模板，方法做 Skill，固定步骤做工作流，本地适配找伙伴。</p></li>
-<li><h3>确定优先级</h3><p>结合当前增长目标比较覆盖、收益、证据和成本。先用模板或 Skill 验证不确定的需求。</p></li>
-<li><h3>验证上线效果</h3><p>跟踪功能使用、任务完成、成果采用和下次复用。回访未采用的用户，再决定推广或改进。</p></li>
-</ol>
-<details><summary>同样是“核对太费时”，电商和教育分别怎么做？</summary>
+</div></details><details class="vFold"><summary>同样是“核对太费时”，电商和教育分别怎么做？</summary><div class="vBody">
 <p><b>电商上新</b>　若店铺运营反复翻找商品原图，先试用选图检查清单。仍然需要逐张查找，就评估将候选图与原始资料并排展示。请服务商配置品牌要求，跟踪实际发布、审核时间和商品信息错误。</p>
 <p><b>教师讲评</b>　若教师需要逐项翻找学生作答，先试用带原题编号的归类模板。若多所学校都遇到查证困难，再评估从归类结果返回原题与作答的功能。看建议是否用于讲评、教师核对用时和错因误判。</p>
-<p>以上是拟验证的方向。可按店铺或备课组分批上线，对比同一时期未上线的相似团队。使用量上升后，仍要追到最终采用和独立复用。</p></details>
-<details id="ranktrial"><summary>试算优先级 · 同一季度，每投入一人天能节省多少核对时间？</summary>
+<p>以上是拟验证的方向。可按店铺或备课组分批上线，对比同一时期未上线的相似团队。使用量上升后，仍要追到最终采用和独立复用。</p></div></details>
+<details id="ranktrial" class="vFold"><summary>试算优先级 · 同一季度，每投入一人天能节省多少核对时间？</summary><div class="vBody">
 <p class="foot">模拟假设，比较目标均为减少人工核对时间。人数只算去重受益用户，人均收益为一季度内预计节省的总分钟数，置信度按证据强弱估算。</p>
 <form id="rankcalc">
 <div class="rankinputs">
@@ -924,11 +1015,30 @@ html:has(#edu-modal[open]){overflow:hidden}
 <div class="rankanswer"><output id="rankvalue" aria-live="polite">每投入 1 人天，预计节省 12 小时</output><button type="reset">恢复示例</button></div>
 </form>
 <p id="rankdetail" class="foot"></p>
-<p class="foot">参考值用于比较同类机会。上线后再实测节省时间、成果采用率和关键错误，避免只提速却增加返工。</p></details>
-</div></section>
-<section id="metrics"><div class="wrap">
-<div class="eyebrow"><em>07</em> 增长指标 <a class="nexttopic" href="#diagnosis">从指标到问题诊断 ↓</a></div>
-<h2>先看规模、质量和效率，再决定资源投向</h2>
+<p class="foot">参考值用于比较同类机会。上线后再实测节省时间、成果采用率和关键错误，避免只提速却增加返工。</p></div></details>
+<div class="nineNext"><span>当一个用户能独立做成，下一步是看另一家店或另一个教研组能否照着做。</span><a href="#scale">规模推广 ↓</a></div></div></section>
+<section class="growth" id="scale" aria-labelledby="scale-title"><div class="wrap">
+<div class="eyebrow"><em>07</em> 规模化推广 </div><h2 id="scale-title"><span class="keep">一个成功案例，</span><span class="keep">怎样推广到更多客户？</span></h2>
+<p class="lead">先和用户做成一件真实的工作，再把共性需求做成<strong>产品功能、模板和 Skill</strong>，最后让伙伴带更多客户独立使用。</p>
+<table class="spread" aria-label="从第一家试用到通过伙伴推广的三个阶段">
+<thead><tr><th scope="col">推进阶段</th><th scope="col">电商 · 商家和服务商</th><th scope="col">教育 · 教师和教研组</th><th scope="col">扩大前先确认</th></tr></thead>
+<tbody>
+<tr><th scope="row"><em>0 → 1</em>验证业务价值</th><td>跟商家做完一批上新图，确认哪些真正上架。下批由店内运营独立完成。</td><td>和教师核对错题，让分析结果用于课堂讲评。下次由教师独立完成。</td><td>成果实际采用，算上审核和返工仍值得用，用户愿意再用。</td></tr>
+<tr><th scope="row"><em>1 → 10</em>验证可复制性</th><td>把选图和验收方法做成 Skill，交给服务商带新店。每家换入自己的商品资料和品牌规范。</td><td>把归类和复核步骤做成模板，让骨干教师带同组试用。各班保留自己的教学目标和作答材料。</td><td>换一批用户，伙伴也能教会。质量保持稳定，单家指导时间减少。</td></tr>
+<tr><th scope="row"><em>10 → 100</em>规模化推广</th><td>借助平台小二、服务商和标杆商家分批招募。按渠道跟踪上架、复用和服务成本。</td><td>通过区域教研和校内备课组推广。先看教师复用，再看同组和跨组扩用。</td><td>持续采用的用户和组织增加，关键错误受控，单家服务成本逐步降低。</td></tr>
+</tbody></table>
+<div class="scale-watch" aria-label="贯穿三个阶段的四项观察"><div><b>用户规模</b>多少人实际采用？</div><div><b>使用深度</b>人均完成多少次有效任务？</div><div><b>独立复用</b>第二次是谁做的？</div><div><b>增长效率</b>多服务一家要花多少？</div></div>
+<p class="foot">阶段数字为推广示例。第二次任务区分独立完成、有人指导和伙伴代做。商家与学校分开统计，校内一位教师复用只说明该校已有活跃教师。</p>
+<details class="vFold"><summary>怎样确认有 100 家组织持续在用？</summary><div class="vBody">
+<p><b>先定口径。</b> 商家按独立经营主体去重，学校按学校去重。约定两次相邻的同类任务机会，组织内至少有一位相同的一线使用者两次实际采用成果，且第二次独立完成，才计入这批持续采用的组织。未等到下次任务的单列。</p>
+<p><b>倒推渠道需要带来多少家。</b> 同批持续采用组织数 ＝ 已观察完两个任务机会的去重目标组织数 × 首次实际采用组织占比 × 首用组织中达成独立复用的比例。新批次未观察完时，另报等待中的组织数。实际节奏按商品上新或作业讲评确定。</p>
+<p><b>再检查组织内的使用深度。</b> 同一商家多家店共用时，另看活跃店铺与运营人数。学校另看独立复用教师数、活跃备课组占比。个人留存和组织扩展分别记录。</p></div></details>
+<details class="vFold"><summary>交给伙伴什么？什么情况下要暂停扩量？</summary><div class="vBody">
+<p>给伙伴一套能直接教的材料，包括脱敏示例、准备清单、操作模板、合格与退回样例、需要人工确认的异常。商家换品牌规范，学校换教学标准，不跨组织复制原始业务资料。</p>
+<p>先让伙伴能从中受益。电商服务商看审核返工能否减少、同样的人力能否服务更多店铺。教研组看共性错题能否直接用于集体备课、教师能否少做一次重复整理。</p>
+<p>若支持成本只是从自营团队转移给伙伴，实际并未省力。按同批组织统计双方培训、答疑、代做和返工的总工时，除以独立复用组织数。错误频发、伙伴仍要逐单代做或单家成本持续上升时，先处理共性问题，再决定是否扩大。</p></div></details>
+<div class="nineNext"><span>推广到更多组织后，需要知道增长来自哪里，下一笔钱该投到哪一步。</span><a href="#metrics">数据诊断 ↓</a></div></div></section><section id="metrics"><div class="wrap">
+<div class="eyebrow"><em>08</em> 数据诊断与资源投入 <a class="nexttopic" href="#diagnosis">问题诊断</a><a class="nexttopic" href="#model">投入推演</a></div><h2>先看规模、质量和效率，再决定资源投向</h2>
 <p class="lead"><strong>建议用“有效活跃用户”衡量增长。</strong>在约定周期内，至少一次把关键任务成果实际用进工作的人，按人去重。比如运营把素材正式上架，教师根据错题调整课堂讲评。</p>
 <div class="outcome head" aria-hidden="true"><span>要拿到的业务结果</span><span>持续监控的指标</span><span>指标之间的关系</span></div>
 <div class="outcome"><h3><span>规模</span>有多少人真正在用？</h3><p>首次采用人数、有效活跃人数、连续采用人数、回流人数。单列有实际使用的店铺、学校或校区数。</p>
@@ -943,43 +1053,26 @@ html:has(#edu-modal[open]){overflow:hidden}
 <small>跟踪一批此前未在该行业采用过成果的用户。每一步都用上一步的人数作分母。完成任务只表示拿到结果，实际用于工作才算采用。</small>
 </div>
 <p class="foot">以上为面试讨论建议。全行业总量与单批用户分开看，复用者已计入相应周期的活跃人数。实际统计单位和周期需与团队确认。</p>
-<details><summary>规模怎么拆？新增很多，为什么总人数还可能下降？</summary>
-<p><b>本期净增 ＝ 首次采用 ＋ 回流 − 上期采用但本期未采用。</b> 比较同一行业、同一有效使用定义、两个相邻等长周期。首次看历史首次，连续指上期和本期均采用，回流指更早采用过、上期未采用、本期再次采用。历史不足的用户单列未知，不能统一算新。</p>
-<p>如果新增抵不过暂时未再使用的人，先查本期还有没有同类任务、成果是否稳定，再决定要不要追加渠道投入。同一人有多个岗位，在行业合计里只计一次。</p>
-<p><b>有效任务数 ＝ 有效活跃人数 × 人均实际采用的任务数。</b> 同一任务反复修改只算一次。结合返工情况看，人均次数提高是否真的意味着帮用户完成了更多工作。</p></details>
-<details><summary>怎么验证成果真的被采用了？</summary>
-<p>先和使用者约定什么结果算采用。能核对授权范围内的上架记录，就看素材是否实际发布。课堂使用难以直接观察，可抽样回访教师，确认讲评时采用了哪些建议、还改了什么。下载和导出只能说明可能使用，单独记录。</p>
-<p>向团队说明能核实多少人、哪些人暂时看不到。只能抽样时，报告样本和估计范围，避免把每次生成都算成有效使用。</p></details>
-<details><summary>怎么区分“没机会再用”和“有机会却没用”？</summary>
-<p><b>次期复用率 ＝ 次期有同类任务的比例 × 有任务者的再次采用率。</b> 这里按同一个场景跟踪，有任务的人包含实际再次采用者。分母依次是首次采用人数、次期有任务人数。只有在能识别任务机会时才这样拆。</p>
-<p>固定一个适合该任务的观察周期。上新和备课的节奏可以不同。跟足两个周期再比较，尚未观察完的用户不当作流失。没有新的任务时，先看需求节奏。有任务却没再用，优先查质量、授权和返工成本。</p></details>
-<details><summary>渠道贡献怎么比较？</summary>
-<p><b>每名首次采用用户的平均成本 ＝ 截至首次采用期的可归集投入 ÷ 首次采用人数。</b> 先按约定的渠道归属规则去重，跟踪到次期再计算复用成本。两项均按对应观察窗口计入投放、实际权益成本和可归集的培训、服务人力，避免重复记账。</p>
-<p>归属给某个渠道的人，不一定都由这个渠道额外带来。决定放大投入前，用分批试点和可比对照估计自然增长。<b>每名增量复用用户成本 ＝ 增量投入 ÷ 估计新增的复用人数</b>。增量人数不为正时，不报告正向获客效率。</p></details>
-</div></section>
-<section id="diagnosis"><div class="wrap">
-<div class="eyebrow"><em>07</em> 问题诊断 <a class="nexttopic" href="#metrics">回到增长指标 ↑</a></div>
-<h2><span class="keep">用户在哪一步停了？</span><span class="keep">接下来做什么？</span></h2>
-<p class="lead">看同类用户、同一任务、相同周期的变化。<strong>先用真实样本查原因，再选动作，最后看用户行为有没有改变。</strong></p>
+<p class="nineNote"><strong>复用下降，先看用户有没有下一次任务。</strong>跟完同一批首次采用者的完整周期后，若能识别任务机会，就把次期复用率拆成「有同类任务的人数占比 × 其中再次采用的比例」。前者下降先查季节和任务节奏，后者下降再查质量、返工和服务。</p><div id="diagnosis"><h3 class="nineSub">做完却没采用，用过却没再用，该先改哪里？</h3><p class="lead">看同类用户、同一任务、相同周期的变化。<strong>先用真实样本查原因，再选动作，最后看用户行为有没有改变。</strong></p>
 <table class="dx" aria-label="六种增长问题及对应的核实和验证方法">
+<thead><tr><th scope="col">看到了什么</th><th scope="col">先问一句</th><th scope="col">查明原因后怎么做</th><th scope="col">怎样算有改善</th></tr></thead>
+<tbody>
+<tr class="focus"><th scope="row"><span>04</span>做完了，没采用</th><td>结果哪里不合要求？改起来比重做还费时吗？</td><td>请使用者标出退回原因，和产品、算法、工程一起改，换一批材料复测。</td><td>成果采用率提高，核对和返工时间减少，关键错误率不升。</td></tr>
+<tr><th scope="row"><span>05</span>用过了，没再用</th><td>下次任务还没来，还是来了却换回老办法？</td><td>按真实周期回访。若重复准备太费事，就保留已确认的资料和设置。</td><td>有同类任务的人中，再次采用的比例提高。</td></tr>
+</tbody></table>
+<details class="vFold"><summary>另外四种情况 · 触达、启动、完成和推广效率</summary><div class="vBody"><table class="dx" aria-label="六种增长问题及对应的核实和验证方法">
 <thead><tr><th scope="col">看到了什么</th><th scope="col">先问一句</th><th scope="col">查明原因后怎么做</th><th scope="col">怎样算有改善</th></tr></thead>
 <tbody>
 <tr><th scope="row"><span>01</span>找不到足够的人</th><td>渠道触达到的是实际做这件事的人吗？</td><td>请伙伴按具体任务邀约，换一个渠道做小范围对比。</td><td>同样投入，触达的目标用户更多，首次采用人数也增加。</td></tr>
 <tr><th scope="row"><span>02</span>看到了，没动手</th><td>用户看得出能做成什么、从哪开始吗？</td><td>把功能介绍换成成果样例，点开就能开始做同类任务。</td><td>启动率提高，进入后能完成任务的比例不下降。</td></tr>
 <tr><th scope="row"><span>03</span>动手了，没做完</th><td>缺资料、缺权限，还是工具执行失败？</td><td>回看失败步骤。缺材料就提前提示，工具报错就修复并复测。</td><td>任务完成率提高，同一环节的失败率下降。</td></tr>
-<tr class="focus"><th scope="row"><span>04</span>做完了，没采用</th><td>结果哪里不合要求？改起来比重做还费时吗？</td><td>请使用者标出退回原因，和产品、算法、工程一起改，换一批材料复测。</td><td>成果采用率提高，核对和返工时间减少，关键错误率不升。</td></tr>
-<tr><th scope="row"><span>05</span>用过了，没再用</th><td>下次任务还没来，还是来了却换回老办法？</td><td>按真实周期回访。若重复准备太费事，就保留已确认的资料和设置。</td><td>有同类任务的人中，再次采用的比例提高。</td></tr>
 <tr><th scope="row"><span>06</span>有人常用，推广慢</th><td>换一家店、换一组教师，伙伴能独立带起来吗？</td><td>交给伙伴一套模板和检查清单，请另一家店或教研组独立试用。</td><td>新增活跃组织变多，单家辅导时间减少，采用率不降。</td></tr>
 </tbody></table>
-<details><summary>为什么重点看第 4 步？从“生成成功”追到“实际采用”</summary>
+</div></details><details class="vFold"><summary>为什么重点看第 4 步？从“生成成功”追到“实际采用”</summary><div class="vBody">
 <p><b>电商上新</b>　商品图做出来了，运营却没发布。先看是商品参数有误、风格不合要求，还是上新排期未到。三种原因需要不同动作。</p>
 <p><b>教师讲评</b>　教师没有采用补讲建议。先看错题识别是否准确、问题是否具有代表性，以及老师是否已经讲过。</p>
-<p>如果原来的工具已经能做好，先保留原流程。若要核对多份材料、按结果决定下一步、出错时回到上一步检查，再考虑用 Agent。关键结论由使用者确认。</p></details>
-</div></section>
-<section id="model"><div class="wrap">
-<div class="eyebrow"><em>08</em> 投入取舍 <span class="example">模拟数据 · 只用于比较方案</span></div>
-<h2><span class="keep">同样多留 24 人，</span><span class="keep">怎么投更合算？</span></h2>
-<p class="lead"><strong>两种方案都让次期复用从 120 人增到 144 人。只算这两期，2,400 元是投入分界点。</strong>在这组模拟条件下，提高复用的投入低于它就更省，超过它则扩大触达更省。</p>
+<p>如果原来的工具已经能做好，先保留原流程。若要核对多份材料、按结果决定下一步、出错时回到上一步检查，再考虑用 Agent。关键结论由使用者确认。</p></div></details>
+</div><details id="model" class="vFold"><summary>投入推演 · 同样多留 24 人，扩渠道还是改产品？</summary><div class="vBody"><p class="nineNote"><strong>模拟数据</strong>　只调整方案 B 的投入，看同样多留 24 人时，哪个方案成本更低。</p><p class="lead"><strong>两种方案都让次期复用从 120 人增到 144 人。只算这两期，2,400 元是投入分界点。</strong>在这组模拟条件下，提高复用的投入低于它就更省，超过它则扩大触达更省。</p>
 <table class="versus" aria-label="扩大触达和提高复用的投入与结果比较">
 <thead><tr><th scope="col">对比项</th><th scope="col">当前</th><th scope="col">A<span class="space"> · </span><span>扩大触达</span></th><th scope="col">B<span class="space"> · </span><span>提高复用</span></th></tr></thead>
 <tbody>
@@ -997,13 +1090,13 @@ html:has(#edu-modal[open]){overflow:hidden}
 <div class="readout" aria-live="polite"><strong id="winner">只看这两期，B 少花 1,200 元</strong><div id="why">同样多留 24 人，B 每人多花 50 元，A 要 100 元。</div></div>
 </div>
 <p class="foot">同一任务观察两期。假设 A 扩大渠道后各步转化率不变，B 只提高复用率。实际决策前，先用小范围对照验证效果，并计入产品改进、培训和持续服务的成本。</p>
-<details><summary>两个方案为什么都留下 144 人？</summary>
+<details class="vFold vChild"><summary>两个方案为什么都留下 144 人？</summary><div class="vBody">
 <p>启动率 50% × 完成率 80% × 成果采用率 60% ＝ 触达后首次采用的比例 24%。</p>
 <p>当前　1,000 人 × 24% × 50% ＝ 120 人，投入 12,000 元。</p>
 <p><b>A 扩大触达</b>　1,200 人 × 24% × 50% ＝ 144 人，投入 14,400 元。</p>
 <p><b>B 提高复用</b>　1,000 人 × 24% × 60% ＝ 144 人，投入 <span id="bTotal">13,200</span> 元。</p>
-<p>平均每名复用用户成本用全部投入除以全部复用人数。表格比较的是为了多留下这 24 人要多花多少钱，所以只用追加投入除以 24。若更关心首次采用，A 多带来 48 人。若 B 能持续惠及后面的用户，还要比较更长时间内的收益。</p></details>
-<details id="calculator"><summary>自行调整触达人数、转化率和成本</summary>
+<p>平均每名复用用户成本用全部投入除以全部复用人数。表格比较的是为了多留下这 24 人要多花多少钱，所以只用追加投入除以 24。若更关心首次采用，A 多带来 48 人。若 B 能持续惠及后面的用户，还要比较更长时间内的收益。</p></div></details>
+<details id="calculator" class="vFold vChild"><summary>自行调整触达人数、转化率和成本</summary><div class="vBody">
 <p class="foot">下面单独试算一批用户，调整参数只改变这里的结果。点击“代入方案 B”可沿用上方选择的费用。</p>
 <div class="results" aria-live="polite">
 <div><p>首次采用</p><b id="first">240</b><span>人</span></div>
@@ -1030,9 +1123,22 @@ html:has(#edu-modal[open]){overflow:hidden}
 <div class="note" id="implication" aria-live="polite"></div>
 <div class="math"><strong id="chain"></strong><small id="costLine"></small></div>
 <p class="foot">漏斗只跟踪触达前从未在该行业采用过成果的用户，次期复用率的分母是全部首次采用者。人数为期望值，通常展示两位以内的小数，极小值保留更多位，成本按未舍入数计算。若无复用，平均成本无定义。</p>
-</details>
-</div></section>
-</main>
+</div></details>
+</div></details><details class="vFold"><summary>规模怎么拆？新增很多，为什么总人数还可能下降？</summary><div class="vBody">
+<p><b>本期净增 ＝ 首次采用 ＋ 回流 − 上期采用但本期未采用。</b> 比较同一行业、同一有效使用定义、两个相邻等长周期。首次看历史首次，连续指上期和本期均采用，回流指更早采用过、上期未采用、本期再次采用。历史不足的用户单列未知，不能统一算新。</p>
+<p>如果新增抵不过暂时未再使用的人，先查本期还有没有同类任务、成果是否稳定，再决定要不要追加渠道投入。同一人有多个岗位，在行业合计里只计一次。</p>
+<p><b>有效任务数 ＝ 有效活跃人数 × 人均实际采用的任务数。</b> 同一任务反复修改只算一次。结合返工情况看，人均次数提高是否真的意味着帮用户完成了更多工作。</p></div></details>
+<details class="vFold"><summary>怎么验证成果真的被采用了？</summary><div class="vBody">
+<p>先和使用者约定什么结果算采用。能核对授权范围内的上架记录，就看素材是否实际发布。课堂使用难以直接观察，可抽样回访教师，确认讲评时采用了哪些建议、还改了什么。下载和导出只能说明可能使用，单独记录。</p>
+<p>向团队说明能核实多少人、哪些人暂时看不到。只能抽样时，报告样本和估计范围，避免把每次生成都算成有效使用。</p></div></details>
+<details class="vFold"><summary>怎么区分“没机会再用”和“有机会却没用”？</summary><div class="vBody">
+<p><b>次期复用率 ＝ 次期有同类任务的比例 × 有任务者的再次采用率。</b> 这里按同一个场景跟踪，有任务的人包含实际再次采用者。分母依次是首次采用人数、次期有任务人数。只有在能识别任务机会时才这样拆。</p>
+<p>固定一个适合该任务的观察周期。上新和备课的节奏可以不同。跟足两个周期再比较，尚未观察完的用户不当作流失。没有新的任务时，先看需求节奏。有任务却没再用，优先查质量、授权和返工成本。</p></div></details>
+<details class="vFold"><summary>渠道贡献怎么比较？</summary><div class="vBody">
+<p><b>每名首次采用用户的平均成本 ＝ 截至首次采用期的可归集投入 ÷ 首次采用人数。</b> 先按约定的渠道归属规则去重，跟踪到次期再计算复用成本。两项均按对应观察窗口计入投放、实际权益成本和可归集的培训、服务人力，避免重复记账。</p>
+<p>归属给某个渠道的人，不一定都由这个渠道额外带来。决定放大投入前，用分批试点和可比对照估计自然增长。<b>每名增量复用用户成本 ＝ 增量投入 ÷ 估计新增的复用人数</b>。增量人数不为正时，不报告正向获客效率。</p></div></details>
+<div class="nineNext"><span>根据损失最大、又能改变的环节，选出第一件要做的事。</span><a href="#action">行动计划 ↓</a></div></div></section>
+<section id="action"><div class="wrap"><div class="eyebrow"><em>09</em> 优先行动计划 </div><h2>如果接手一个行业，我会先验证什么？</h2><p class="nineIntro"><strong>先查首次采用和独立复用，找到损失最大的一步，再集中验证一个任务。</strong>电商和教育是用于说明方法的两个例子，具体行业和目标以团队实际分工为准。</p><div class="nineLines ninePlan"><div><b>01　摸清现状</b><span><strong>先和团队对齐目标。</strong>确认重点行业、用户和成功标准。对照已采用、做完却放弃、下次未再用的用户，走访一线，找出损失最大的一步。交付一份有数据和原始样本支撑的问题清单。</span></div><div><b>02　验证一项任务</b><span><strong>选一个高频任务做小范围对照。</strong>若上新卡在审核，就试店铺模板和差异提示。若讲评卡在可信度，就先做明细复核。与原流程比采用率、人工用时和关键错误，再等下一次任务验证独立复用。</span></div><div><b>03　再扩大推广</b><span><strong>请伙伴带另一批同类用户独立完成。</strong>交付可替换的模板、合格样例和异常处理说明。复用稳定、严重错误受控且每名持续用户的服务成本可接受，就增加渠道投入。若仍靠伙伴代做，先改产品或培训。</span></div></div><div class="nineClose"><b>想和团队确认</b><p>未来三到六个月，最希望这个岗位先解决哪个行业的什么问题？看到哪个结果，您会认为它解决了？</p></div></div></section></main>
 <dialog id="reportView" aria-labelledby="reportTitle">
 <div class="reportHead"><span id="reportTitle"></span><button type="button" id="leaveReport" autofocus>关闭报告 ×</button></div>
 <iframe sandbox="allow-scripts" title="已保存的分析报告"></iframe>
@@ -1229,4 +1335,67 @@ pop.addEventListener('close',()=>{frame.removeAttribute('src')});
  pop.addEventListener('close',()=>{frame.removeAttribute('srcdoc');frame.removeAttribute('src');restoreTitle()});
 })();
 </script>
-</body></html>
+<script id="nine-reader">
+(()=>{
+const bar=document.createElement("div");
+bar.id="nineTrail";bar.hidden=true;bar.setAttribute("aria-label","正在阅读的展开内容");
+bar.innerHTML='<button type="button" title="回到本节标题"></button><button type="button">收起 ↑</button>';
+document.body.appendChild(bar);
+const pub=!document.getElementById("mast"),folds=[...document.querySelectorAll('main details.vFold')];
+const mast=document.querySelector('header'),side=document.querySelector('aside');
+let current=null,wait=false;
+function draw(){
+ wait=false;
+ const top=Math.max(mast.getBoundingClientRect().bottom,side&&innerWidth<=865?side.getBoundingClientRect().bottom:0);
+ let chosen=null,rect=null;
+ for(let el of folds){
+  if(!el.open||!el.getClientRects().length)continue;
+  const b=el.getBoundingClientRect();
+  if(b.top<top&&b.bottom>top+56&&el.firstElementChild.getBoundingClientRect().bottom<=top+1){
+   chosen=el;rect=b;
+  }
+ }
+ if(chosen){
+  const child=chosen.classList.contains('vChild');
+  if(current!==chosen){
+   bar.dataset.level=child?'child':chosen.classList.contains('nineTeacher')?'demo':'main';
+   const title=chosen.firstElementChild.textContent.trim().replace(/\s+/g,' ');
+   bar.firstElementChild.textContent=(child?'子节　':'')+title;
+   bar.firstElementChild.setAttribute('aria-label','回到标题 '+title);
+   bar.lastElementChild.setAttribute('aria-label','收起 '+title);
+  }
+  bar.style.left=rect.left+'px';bar.style.width=rect.width+'px';bar.style.top=top+'px';
+ }
+ current=chosen;bar.hidden=!chosen;
+ const link=document.querySelector("header nav [aria-current]");
+ if(link&&link.parentElement.scrollWidth>link.parentElement.clientWidth+2){
+  const outer=link.parentElement,r=link.getBoundingClientRect(),p=outer.getBoundingClientRect();
+  if(r.right>p.right||r.left<p.left)outer.scrollLeft+=r.left-p.left+(r.width-p.width)/2;
+ }
+}
+function refresh(){if(!wait){wait=true;requestAnimationFrame(draw)}}
+function go(back){
+ if(!current)return;
+ const focus=current; if(back)focus.open=false;
+ focus.firstElementChild.focus({preventScroll:true});focus.scrollIntoView({block:'start'});refresh();
+}
+bar.firstElementChild.onclick=()=>go(false);bar.lastElementChild.onclick=()=>go(true);
+document.addEventListener('toggle',refresh,true);
+document.addEventListener('click',ev=>{
+ const anchor=ev.target.closest('a[href^="#"]');
+ if(pub&&anchor&&anchor.hash&&anchor.hash===location.hash&&!ev.defaultPrevented&&!ev.ctrlKey&&!ev.metaKey){
+  ev.preventDefault();exposeTarget();const tg=document.getElementById(anchor.hash.slice(1));if(tg)tg.scrollIntoView({block:'start'});
+ }
+ const sum=ev.target.closest('summary');
+ if(sum&&sum.parentElement.classList.contains('vFold')&&sum.parentElement.open){
+  const holder=sum.parentElement;
+  requestAnimationFrame(()=>{if(!holder.open&&sum.getBoundingClientRect().top<mast.offsetHeight)holder.scrollIntoView({block:'start'})});
+ }
+ refresh();
+});
+for(const e of ['scroll','load','resize','hashchange'])window.addEventListener(e,refresh,{passive:true});
+new ResizeObserver(refresh).observe(document.querySelector("main"));
+refresh();
+})();
+</script></html>
+</body>
