@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>同一份错题，明天怎么讲？ · 四款 AI 的教育实测</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>作业批完，明天怎么讲？ · 四款 AI 的教育实测</title>
 <style>*{box-sizing:border-box}html{scroll-padding-top:78px;scroll-behavior:auto}body{--ink:#162f41;--muted:#4b6371;--green:#006259;--line:#cbd8d6;--tint:#e8f3ef;--amber:#874414;color:var(--ink);background:#f5f6f2;font:17px/1.68 "Segoe UI","Microsoft YaHei",sans-serif;margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}button,a{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button{border:0;background:none;padding:0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #cf7021;outline-offset:2px}button:disabled{cursor:default;opacity:.42}img{display:block;max-width:100%}[hidden]{display:none!important}strong,b{font-weight:700}a{color:var(--green);text-underline-offset:4px}a:hover,.go:hover{color:#9c4c18}p,h1,h2,h3{margin:0}#bar{position:sticky;top:0;z-index:20;background:#fefffd;border-bottom:1px solid #bdcecb}.inner,main{width:min(1200px,93%);margin:auto}.inner,#chapters,.brand,.label,.line,.flip,.tools,#vBtns,footer,.open{display:flex;align-items:center}.inner,footer,.line,.tools{justify-content:space-between}.brand{gap:10px;font-size:19px;font-weight:740;text-decoration:none}.brand i{width:17px;height:21px;position:relative;background:var(--green);border-radius:1px;box-shadow:-4px 4px #bad8ce}.brand i:after{position:absolute;content:'';left:3px;right:3px;top:6px;height:2px;background:#fff;box-shadow:0 5px #fff}#chapters{gap:clamp(13px,2vw,35px)}#chapters a{font-size:16px;white-space:nowrap;font-weight:650;color:#43606c;line-height:62px;text-decoration:none;border-bottom:3px solid transparent}#chapters em{font:600 13px 'Segoe UI',sans-serif;margin-right:7px;color:var(--muted)}#chapters a[aria-current],#chapters a:hover,#chapters a[aria-current] em{border-color:var(--green);color:var(--green)}#menu{display:none}
 section{margin:24px auto 34px;padding:clamp(22px,3vw,40px);background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:10px}#results{padding:0;border:0;background:none;margin-top:30px}#timing{border-top-color:#466078}#action{border-top-color:#ab632b}#action .label,#action h3{color:var(--amber)}.label{gap:12px;color:var(--green);font-weight:700;letter-spacing:.03em;font-size:16px}.label b{border-right:1px solid currentColor;padding-right:12px;line-height:1}.label span{margin-left:auto;font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}h1,h2{color:#132f3e;line-height:1.28;letter-spacing:-.028em;margin:10px 0 12px}h1{font-size:clamp(34px,3.52vw,48px)}h2{font-size:clamp(26px,2.55vw,36px)}h3{line-height:1.45;font-size:21px}.intro{font-size:clamp(17px,1.38vw,19px);color:#2a4656;max-width:61em}.intro strong{color:#00544a}.shelf,.timegrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-top:26px}.sample{display:flex;flex-direction:column;text-align:left;border:1px solid #bdcecc;min-width:0;background:white;border-radius:10px;overflow:hidden;transition:border-color .15s,box-shadow .15s}.sample:hover{border-color:#007368;box-shadow:0 5px 16px #0d363716}.crop{width:100%;padding:11px 11px 0;background:#e4ede9;border-bottom:1px solid #c7d7d4}.sample:nth-child(2) .crop{background:#e3ebfa}.sample:nth-child(3) .crop{background:#ede8dd}.sample:nth-child(4) .crop{background:#e0ebee}.crop img{width:100%;aspect-ratio:1120/740;box-shadow:0 0 0 1px #0001}.caption{padding:14px 17px 13px;display:flex;flex-direction:column;flex:1;width:100%}.caption strong{font-size:22px;line-height:1.35}.caption small,.small,.measure small{font-size:15px;color:var(--muted)}.caption small{margin:2px 0 10px}.reason{font-size:16px;line-height:1.65;padding-bottom:15px}.open{margin-top:auto;font-size:16px;font-weight:bold;color:var(--green);border-top:1px solid #dae3e3;padding-top:10px}.scope,.route,.quote{background:#e9f1ed;border-left:4px solid var(--green);padding:15px 20px;color:#2a4851;font-size:16px;margin-top:20px}.scope b,.route strong{color:#00564c}.opts{display:flex;gap:7px;flex-wrap:wrap;margin:21px 0 15px}.opts button,.tools button,.flip button{border:1px solid #afc4c3;background:#fff;font-size:16px;line-height:1.4;font-weight:660;border-radius:6px;padding:9px 18px}.opts button[aria-pressed=true],#leave{color:white;background:#075d55;border-color:#075d55}.opts button[aria-pressed=false]:hover,.flip button:hover,.tools button:not(#leave):hover{background:var(--tint)}.route{margin:0 0 19px;border-left:0;border-radius:5px;padding:12px 16px}.route p{margin-top:4px}.record-grid{display:grid;grid-template-columns:minmax(218px,26%) 1fr;align-items:start;gap:22px}.screen{min-width:0}.small{margin:15px 0 5px}#steps{display:grid;gap:3px}#steps button{border:1px solid transparent;border-bottom-color:#dce4e3;padding:9px 11px;text-align:left;display:flex;align-items:baseline;gap:12px;font-size:16px}#steps button em{font-style:normal;font-size:14px;color:#546b77}#steps button[aria-pressed=true]{background:#e4f2ee;border-color:#bfdbd2;color:#06594e;font-weight:bold;border-radius:6px}#steps button:hover{color:#00554c;background:#f1f8f6}#photo{width:100%;position:relative;background:#edf1f0;border-radius:7px;border:1px solid #cbd7d3;display:grid;place-items:center;padding:8px;cursor:zoom-in}#current{width:100%;height:clamp(355px,53vh,550px);object-fit:contain}#photo span{position:absolute;bottom:11px;right:11px;color:white;background:#172f43ef;padding:3px 10px;border-radius:4px;font-size:15px}.line{margin:10px 0 3px;gap:5px;flex-wrap:wrap}.flip{gap:10px;color:#45606b;font-size:15px}.flip button{padding:5px 10px;line-height:1.32}#reading{font-size:16px;color:#395562}
 details{margin-top:18px;border-top:1px solid #b9cdca}summary{color:var(--green);font-weight:700;padding:16px 0 3px;cursor:pointer}.pad p{margin-top:12px}.pad{font-size:16px}.pad h3{margin-top:14px;font-size:17px;color:var(--green)}.pad h3+p{margin-top:3px}#inputs p{white-space:pre-line}.rview{border-top:1px solid #cddad7;padding-top:19px}.rview h3+p{margin-top:6px}.papers,.actions,.auditnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:19px 0}.papers button{text-align:left;font-size:16px;border:1px solid #b9cecc;border-radius:7px;padding:12px 14px;cursor:zoom-in}.papers button:hover{border-color:var(--green)}.papers span{float:right;font-size:14px;color:var(--green)}.papers img{margin-top:10px;width:100%}.measure{margin:18px 0}.measure div{display:flex;overflow:hidden;border-radius:6px;margin:6px 0 1px;font-size:16px}.measure span{padding:7px 12px;background:#12685c;color:white;flex:25 0 0}.measure span+span{flex:10;background:#f6e5c9;color:#713508}.auditnums>div{background:#eff6f3;padding:13px 15px;font-size:15px;color:var(--muted)}.auditnums b{display:block}.auditnums strong{display:block;color:var(--green);font-size:24px;line-height:1.45}.checks>div{display:grid;align-items:start;grid-template-columns:126px 1fr auto;gap:17px;padding:15px 0;border-top:1px solid var(--line)}.checks b{color:var(--green)}.checks p{font-size:16px;color:#385362}.go{color:var(--green);font-weight:650;font-size:16px;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}.tabbox{overflow:auto;margin-top:17px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left}td,th{border-bottom:1px solid var(--line);padding:10px}thead,.counts tr:last-child{background:#ecf3f1;font-weight:700}tbody th{color:#194d4b}.timegrid>div{border-top:2px solid #718591;padding:10px 3px}.timegrid b{color:#365469}.timegrid strong{display:block;font-size:25px;margin:2px 0}.timegrid p,.actions p{font-size:16px;line-height:1.65}.actions{margin-top:27px;gap:27px}.actions div{border-top:1px solid #dcc7b8;padding-top:12px}.actions b{font-size:15px;color:#8d5120}.actions h3,.actions p{margin:5px 0 8px}.actions strong{font-size:16px;color:var(--green)}footer{font-size:15px;color:var(--muted);gap:10px;padding:0 0 32px}footer a{flex-shrink:0}
@@ -10,20 +10,124 @@ dialog{border:0;border-radius:10px;background:#fff;color:inherit;padding:0;width
 @media(max-width:360px){#menu span+span{font-size:0}#menu span+span:after{font-size:14px;content:"目录 ﹀"}#menu{gap:8px}.rounds button{padding:8px 4px;font-size:14px}.label{font-size:14px}#vBtns button{font-size:13px}}
 @media print{#bar,dialog,button.go,.flip,#steps,.opts,.open,footer{display:none!important}section{break-inside:auto}body{background:white}.rview[hidden],details:not([open])>.pad{display:block!important}.rview{margin-top:10px}.sample,.checks>div,.scope,.timegrid,.actions{break-inside:avoid}}
 @media(max-width:645px){h1,h2{ text-wrap:balance }.shelf{gap:10px}.crop{padding:8px}.crop img{aspect-ratio:1/1;object-fit:cover;object-position:left top}.checks>div,.intro,.route p{line-height:1.65}}
-</style></head><body>
-<nav id="bar" aria-label="实测章节"><div class="inner"><a class="brand" href="#results"><i aria-hidden="true"></i>教育实测</a><button id="menu" aria-expanded="false" aria-controls="chapters"><span>01　工作台</span> <span>章节目录 ﹀</span></button>
-<div id="chapters"><a href="#results" aria-current="location"><em>01</em>工作台</a><a href="#record"><em>02</em>操作实录</a><a href="#audit"><em>03</em>三轮验收</a><a href="#timing"><em>04</em>耗时与门槛</a><a href="#action"><em>05</em>运营判断</a></div></div></nav>
+</style><style id="classroom-guide">
+#classroom{margin-top:28px;padding:0;border:0;background:none}
+#classroom .intro,#results .intro{max-width:none}
+#classroom h1{font-size:clamp(28px,3.35vw,45px);line-height:1.32;margin:10px 0 12px;text-wrap:balance}
+#classroom h1 span{display:inline-block}#classroom h2,#results>h2{font-size:clamp(22px,2vw,29px);line-height:1.46;margin:0}
+#results>h2{margin:10px 0}
+.tc-source{margin:18px 0 20px;padding:15px 22px 16px;border-left:5px solid var(--green);background:#e6f1ec}
+#classroom .tc-source h2{font-size:19px;margin-bottom:6px;color:#12483e}
+.tc-source b,.tc-material b,.tc-effect b,.tc-compare b{color:#065c51}
+.tc-source p,.tc-steps p,.tc-compare p{font-size:17px;line-height:1.7}
+.tc-source p.tc-note,.tc-bound,.tc-recheck{font-size:16px;line-height:1.65;color:#3f5661}
+.tc-source p.tc-note{margin-top:8px;padding-top:8px;border-top:1px solid #b8d0c6}
+.tc-title,.tc-links{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 18px}
+.tc-title a,.tc-links a{font-weight:700;font-size:16px}
+.tc-path{margin:7px 0 16px}
+.tc-steps{list-style:none;margin:0;background:white;padding:0;border-top:3px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tc-steps li{display:grid;grid-template-columns:minmax(174px,20%) minmax(0,1fr) minmax(0,1fr);gap:0}
+.tc-steps li+li{border-top:1px solid #b9cecd}
+.tc-steps li>div{padding:18px clamp(14px,1.65vw,24px)}
+.tc-steps .tc-cap{background:#e8eff3}
+.tc-cap span{font-weight:700;color:#37576e;letter-spacing:.035em;font-size:15px}
+.tc-steps h3,.tc-compare h3{font-size:19px;color:#183c55;line-height:1.55;margin-top:4px;text-wrap:pretty}
+.tc-steps .tc-effect{border-left:1px solid var(--line);background:#f7faf9}
+.tc-steps p{margin:4px 0 0}
+.tc-bound{margin:13px 0}.tc-bound strong,.tc-recheck strong{color:var(--ink)}
+.tc-links{padding-bottom:18px;border-bottom:1px solid #bbcfc9}
+.tc-verdict{display:flex;align-items:baseline;gap:16px;margin:16px 0;background:#16364c;color:#fff;padding:14px 20px}
+.tc-verdict b{white-space:nowrap;color:#ace6d9}.tc-verdict strong{color:#ffda9e}
+.tc-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#fff;border-block:1px solid var(--line);margin:0}
+.tc-compare article{padding:16px 23px 20px}.tc-compare article+article{border-left:1px solid var(--line)}
+.tc-compare p{margin-top:8px}.tc-recheck{margin:12px 0 22px}
+#results .tc-board{font-size:19px;color:#145748;margin:23px 0 0}
+#results .shelf{margin-top:12px}
+main details{border:1px solid #b4cbc5;border-radius:7px;padding:0;background:#fcfefc;margin:20px 0 10px}
+main details>summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;line-height:1.55;margin:0;padding:14px 18px;cursor:pointer}
+main details>summary::-webkit-details-marker{display:none}
+main details>summary::after{content:"＋ 展开";background:white;color:#085e54;border:1px solid #92b6ad;padding:3px 8px;border-radius:5px;font-size:14px;white-space:nowrap;flex:none}
+main details[open]{background:#f1f8f5;border-left:5px solid var(--green);border-bottom:3px solid var(--green);margin:18px 0 28px}
+main details[open]>summary{background:#deefe7;border-bottom:1px solid #b0cfc3;font-weight:750}
+main details[open]>summary:after{content:"− 收起";background:#096457;color:white}
+main details .pad{padding:14px 20px 22px}
+main details .pad>:first-child{margin-top:0}
+#class-trail{position:fixed;z-index:14;border:1px solid #b0cfc3;border-left:5px solid var(--green);display:flex;gap:10px;background:#deefe7;color:#104d43;justify-content:space-between;font-size:15px;font-weight:700;align-items:center;line-height:1.45;padding:6px 12px}
+#class-trail button:first-child{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left}#class-trail button:last-child{white-space:nowrap}
+@media(min-width:781px) and (max-width:1130px){#chapters{gap:14px}#chapters em{display:none}#chapters a{font-size:15px}}
+@media(max-width:940px){
+.tc-steps li{grid-template-columns:1fr 1fr}.tc-steps li>div{padding:13px 16px}
+.tc-steps li>.tc-cap{grid-column:1/-1;display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;padding:10px 16px}
+.tc-steps h3{margin:0}
+}
+@media(max-width:730px){
+#classroom{margin-top:20px}#classroom h1{font-size:clamp(24px,7.25vw,31px)}
+.tc-steps li,.tc-compare,.tc-verdict{display:block}
+.tc-steps .tc-effect,.tc-compare article+article{border-left:0;border-top:1px solid var(--line)}
+.tc-source,.tc-verdict,.tc-compare article{padding:12px 14px}
+.tc-verdict b{display:block;margin-bottom:4px}
+.tc-title a,.tc-links a{font-size:15px}
+.tc-source p,.tc-steps p,.tc-compare p,.tc-path{font-size:16.5px}
+.tc-source p.tc-note,.tc-bound,.tc-recheck{font-size:15.5px}
+.tc-steps li>.tc-cap{gap:3px 12px}
+main details>summary{font-size:16px;gap:6px;padding:12px 10px}
+main details>summary::after{padding:3px 5px;font-size:13px}
+main details .pad{padding:12px 10px 18px}
+#class-trail{font-size:14px;padding:7px 6px}
+}
+@media print{#class-trail,.tc-links,.tc-title a{display:none!important}.tc-steps li{break-inside:avoid}}
+</style>
+</head><body>
+<nav id="bar" aria-label="实测章节"><div class="inner"><a class="brand" href="#classroom"><i aria-hidden="true"></i>教育实测</a><button id="menu" aria-expanded="false" aria-controls="chapters"><span>01　教师流程</span> <span>章节目录 ﹀</span></button>
+<div id="chapters"><a href="#classroom" aria-current="location"><em>01</em>教师流程</a><a href="#results"><em>02</em>工作台</a><a href="#record"><em>03</em>操作实录</a><a href="#audit"><em>04</em>三轮验收</a><a href="#timing"><em>05</em>耗时与门槛</a><a href="#action"><em>06</em>运营判断</a></div></div></nav>
 <main>
+<section id="classroom" aria-labelledby="class-title">
+<div class="label"><b>01</b>教师流程 <span>五年级数学　/　模拟实测　/　2026.12.29–30</span></div>
+<h1 id="class-title"><span>作业已经批完，</span><span>明天 10 分钟讲什么？</span></h1>
+<p class="intro">五年级三班有 30 名学生，做了 6 道分数加减题。老师想知道，哪些问题值得全班讲，哪些人要单独辅导，改对原题后谁还需要练。<strong>这次从老师批改完成后开始，AI 负责分析和建议，最后由老师决定怎么教。</strong></p>
+<div class="tc-source">
+<h2>谁准备材料，谁判断错因？</h2>
+<p><b>学生</b>写下解题过程，订正后独立做一道同类题。<b>老师</b>批改作业、复查订正，把成绩记录和作业图交给 AI。<b>AI</b> 给出可能的错因和分组建议。老师最后对照原卷判断，无需事先总结每个人为什么错。</p>
+<p class="tc-note"><b>这次怎么模拟</b>　我们事先把虚构的作答和批改结果整理成两份 Excel 和 8 张模拟批改图。我们扮演老师分三轮上传，没有学生直接向千问交作业。两份表是为同题对照准备的。本次没有测试 AI 自动批改，也不能据此认定老师必须手填两张表。</p>
+</div>
+<div class="tc-title"><h2>以千问办公为例，老师怎么操作？</h2><a href="#record">看实际操作界面 ↓</a></div>
+<p class="tc-path">打开教育版的「技能 · 扩展」，在「技能」的「精选」里进入「教育精选」，安装并使用「班级错题工作台」。本次走本地演示，未连接钉钉。<strong>第一轮就能拿到讲评方案，后两轮用来检验 AI 会不会根据新材料调整建议。</strong></p>
+<ol class="tc-steps">
+<li><div class="tc-cap"><span>01　第一次备课</span><h3>先定全班讲什么</h3></div>
+<div class="tc-material"><b>老师上传成绩表</b><p>一份 Excel 里有原题、学生答案、老师的批改和部分计算步骤。先让千问读表，老师核对人数和错题数，再要一份 10 分钟讲评方案。</p></div>
+<div class="tc-effect"><b>千问先安排讲通分</b><p>第一题有 14 人需要订正。老师拿到首版工作台、分组建议和一道检查题。人数能说明这道题错得多，错在哪里还要看步骤。</p></div></li>
+<li><div class="tc-cap"><span>02　核对错因</span><h3>同样答 1/3，分开教吗？</h3></div>
+<div class="tc-material"><b>老师补交 8 张批改图</b><p>从同一次作业中选出 8 份，补足首表没录的过程，让 AI 按学号和题号对回原记录。三名学生都把 1/2 + 1/3 算成了 1/3。</p></div>
+<div class="tc-effect"><b>千问给出三种处理建议</b><p>S02 只改了分母，要补通分。S04 通分对了，重算加法。S28 只写答案，先请本人讲思路。老师据此核对谁该换组。</p></div></li>
+<li><div class="tc-cap"><span>03　订正后复查</span><h3>换道题还会做吗？</h3></div>
+<div class="tc-material"><b>老师追加订正与练习表</b><p>学生先改原题，再独立做同类新题。第二份 Excel 把老师复查的结果和新题作答放在一起，请 AI 找出改对后仍出错的人，重排 10 分钟。</p></div>
+<div class="tc-effect"><b>千问建议先检查怎样列式</b><p>第 6 题的同类新题有 4 人交回，3 人改对原题却又答错。千问把前 4 分钟改为讲应用题选加减。样本很小，建议老师先让全班试列一道题，再决定讲给谁听。</p></div></li>
+</ol>
+<p class="tc-bound"><strong>备课能省多少时间，还要把准备材料算进去。</strong>这次预先备好了表格，未测试从学校系统自动取数、识别真实手写或自动批改。只有纸质作业时，整理和核对所需时间仍待实测。后两轮看对话回复，未测试自动更新首版工作台，也未实际授课。</p>
+<div class="tc-links"><a href="#results">看四款工具的交付差异 ↓</a><a href="#audit">对照学生作答与三轮验收 ↓</a></div>
+</section>
 <section id="results">
-<div class="label"><b>01</b>工作台对照 <span>五年级数学　/　2026.12.29–30</span></div>
-<h1>同样答成 1/3，明天这十分钟怎么讲？</h1>
-<p class="intro">千问、WorkBuddy 和豆包都能从原卷里分清通分错、加法错和缺少过程。<strong>老师最费心的一步，仍是核对谁该换组、依据是什么。</strong> 下面可以打开实际生成的工作台，再回到原卷检验建议。</p>
+<div class="label"><b>02</b>工作台对照</div>
+<h2>检查题能看出什么，跟进名单能直接用吗？</h2>
+<div id="class-compare">
+<div class="tc-verdict"><b>共同表现</b><p>看到原卷后，千问办公、WorkBuddy 和豆包工作都能把 3 个相同的错误答案分开处理。进一步比较第三轮时，最有用的区别出现在<strong>检查题怎么出、跟进名单能否直接用</strong>。</p></div>
+<div class="tc-compare">
+<article><h3>检查题能测出学生会不会选加减吗？</h3>
+<p><b>千问办公</b>出了彩带题。彩带长 1/2 米，用去 1/6 米，还剩多少米？<b>WorkBuddy</b>也给了需要自己列式的彩带题。两者都让学生先决定该用哪种运算。</p>
+<p><b>豆包工作</b>给出 7/12 − 1/4。学生可以展示计算过程，但题目已给出减号，老师很难据此判断学生自己会不会选减法。</p></article>
+<article><h3>老师能直接看出哪些人改对后还要练吗？</h3>
+<p><b>千问办公</b>列出新题答错的 7 人，特别指出第 6 题的 3 人原题已改对。要找齐全班所有“原题通过、换题仍错”的学生，老师还得跨题核对。</p>
+<p><b>WorkBuddy 和豆包工作</b>把这一类学生单列出来，6 人共 7 条，与复算一致。两款的后续分组说明仍有不一致，老师还要核实。</p></article>
+</div>
+<p class="tc-recheck"><strong>Codex 复算</strong>　按学号和题号逐条配对，符合条件的是 S07、S09、S11、S12、S15、S22。S12 有两题，所以是 6 人、7 条。新题未交的另列。Codex 已见验收标准，只用于核数，不参与独立排名。</p>
+</div>
+<h3 class="tc-board">打开实际交付的工作台，查看首轮讲评</h3>
 <div class="shelf"><button class="sample" data-table="0"><span class="crop"><img data-src="T0" alt="千问办公 工作台预览"></span><span class="caption"><strong>千问办公</strong><small>班级错题工作台</small><span class="reason">按题和学生查回作答，能看到讲评、分组和待核实的错因。</span><span class="open">只读教师视图　↗</span></span></button><button class="sample" data-table="1"><span class="crop"><img data-src="T1" alt="WorkBuddy 工作台预览"></span><span class="caption"><strong>WorkBuddy</strong><small>企鹅教师助手</small><span class="reason">先按需订正题数分层，再给出课堂时间轴和一道可展开答案的检查题。</span><span class="open">首版工作台　↗</span></span></button><button class="sample" data-table="2"><span class="crop"><img data-src="T2" alt="豆包工作 工作台预览"></span><span class="caption"><strong>豆包工作</strong><small>教师教学助手 → 主对话</small><span class="reason">把十分钟拆成课堂环节，可启动计时、展开答案、查看逐人名单。</span><span class="open">首版工作台　↗</span></span></button><button class="sample" data-table="3"><span class="crop"><img data-src="T3" alt="Codex 工作台预览"></span><span class="caption"><strong>Codex</strong><small>本地读表、转录与复算</small><span class="reason">按学号与题号连接三批数据，可切换查看讲评、原卷和换题后的变化。</span><span class="open">已知标准 · 复核页　↗</span></span></button></div>
 <p class="scope"><b>同一套模拟材料</b>　30 人 × 6 题，先交成绩表，再补 8 份批改图，最后追加 35 条追踪记录。前三款展示脱敏后的首版工作台，后两轮看对话。Codex 已见验收标准，用于本地复核。未测试真实手写、课堂效果或长期留存。</p>
 </section>
 <section id="record">
-<div class="label"><b>02</b>操作实录</div>
-<h2>从交成绩表到拿到第一版讲评</h2>
+<div class="label"><b>03</b>操作实录</div>
+<h2>从交成绩表到调整讲评，现场怎么操作？</h2>
 <p class="intro">千问从教育技能进入，WorkBuddy 先连接教师助手，豆包在重新附表后改由主对话完成。切换产品，逐步查看当时的界面。</p>
 <div class="opts vendors" role="group" aria-label="选择工具"><button type="button" aria-pressed="true" data-i="0">千问办公</button><button type="button" aria-pressed="false" data-i="1">WorkBuddy</button><button type="button" aria-pressed="false" data-i="2">豆包工作</button><button type="button" aria-pressed="false" data-i="3">Codex</button></div>
 <div class="route"><strong id="trail"></strong><p id="friction"></p></div>
@@ -34,14 +138,14 @@ dialog{border:0;border-radius:10px;background:#fff;color:inherit;padding:0;width
 <p id="reading" aria-live="polite"></p></div>
 </div>
 <p class="small">客户端截图只裁取与任务有关的区域，保留原答。Codex 展示本地结果页。图中若出现默认示例、估计时间或模型自述，验收以模拟材料和实际记录为准。</p>
-<details><summary>展开本次任务的提问和材料顺序</summary><div class="pad"><p>三轮任务按四次提问设计，首轮先核数、再请它出讲评。下面保留千问实际输入和对照用题。豆包另有重传和停止委派的操作，Codex 按同一任务顺序在本地执行。</p><div class="opts ask" role="group" aria-label="提问记录"><button type="button" aria-pressed="true" data-i="0">千问实际输入</button><button type="button" aria-pressed="false" data-i="1">同题对照用题</button></div><div id="inputs"></div></div></details>
+<details><summary>本次任务的提问和材料顺序</summary><div class="pad"><p>三轮任务按四次提问设计，首轮先核数、再请它出讲评。下面保留千问实际输入和对照用题。豆包另有重传和停止委派的操作，Codex 按同一任务顺序在本地执行。</p><div class="opts ask" role="group" aria-label="提问记录"><button type="button" aria-pressed="true" data-i="0">千问实际输入</button><button type="button" aria-pressed="false" data-i="1">同题对照用题</button></div><div id="inputs"></div></div></details>
 </section>
 <section id="audit">
-<div class="label"><b>03</b>三轮验收</div>
+<div class="label"><b>04</b>三轮验收</div>
 <h2>原题改对了，还要看换题后能不能独立做对</h2>
 <p class="intro">先看原始记录，再对照工具给出的判断。我会检查它有没有用上已有步骤、在证据不足时能否保留判断，以及总数能否与名单对上。</p>
 <div class="opts rounds" role="group" aria-label="查看各轮验收"><button type="button" aria-pressed="false" data-i="0">01 看成绩表</button><button type="button" aria-pressed="true" data-i="1">02 看原卷</button><button type="button" aria-pressed="false" data-i="2">03 看换题</button></div>
-<div class="rview" id="r0" hidden><h3>核准人数以后，能否用上已经写明的计算过程？</h3><p>30 人 × 6 题，共 180 条作答。23 人有 35 条需订正，其中 25 条已记录过程，只有 10 条缺少过程。</p><div class="measure"><b>35 条需订正</b><div><span>已有过程 25 条</span><span>待补 10 条</span></div><small>占需订正记录的 71% 和 29%，四舍五入。</small></div><div class="checks"><div><b>千问办公</b><div><strong>读表正确，讲评漏用证据</strong><p>首版的 180 条明细核对一致。讲评原答却写道「需订正记录的过程字段全部是“未转录”」，漏用了 25 条已有过程。</p></div><button class="go" data-img="Q0">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>按题数分层</strong><p>11 人有多题需要订正，12 人只改一题，7 人全对。区分了表里没转录和学生没有写。</p></div><button class="go" data-img="WB07">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>首次回显有误读</strong><p>23 人最终名单正确。核数时曾把 S04 算进 2/5 的人群，原表写的是 1/3。首版已修正分布。</p></div><button class="go" data-img="DB19">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>复核已有证据</strong><p>35 条需订正的记录里，16 人留下了 25 条计算过程。第三题的 5 个 3/6 数值等于 1/2，但没有按要求化成最简分数。</p></div><button class="go" data-img="CX00">看复算<span aria-hidden="true"> ↗</span></button></div></div></div><div class="rview" id="r1" ><h3>同样是 1/3，三个人可以放进一个辅导组吗？</h3><p>先看原式。S02 通分时没有同步改写分子，S04 通分对了却算错了加法，S28 缺少过程，先听学生解释。</p><div class="papers"><button data-img="S02"><b>S02　只改了分母</b><span>放大 ↗</span><img data-src="S02" alt="S02 第一题的模拟作业原图"></button><button data-img="S04"><b>S04　通分后算错</b><span>放大 ↗</span><img data-src="S04" alt="S04 第一题的模拟作业原图"></button><button data-img="S28"><b>S28　只写了答案</b><span>放大 ↗</span><img data-src="S28" alt="S28 第一题的模拟作业原图"></button></div><div class="checks"><div><b>千问办公</b><div><strong>能定位三人，跨表核对还有遗漏</strong><p>三份作答处理方向正确，但另有 4 人被再次索要首表已经提供的第二题过程。</p></div><button class="go" data-img="Q1">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>改变个辅内容，保留首版分层</strong><p>能对比十条需订正的记录。对其他 22 人笼统地说出错步骤不明，忽略了其中 16 人已有的错题步骤。</p></div><button class="go" data-img="WB10c">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>能改组，仍要核查分类人数</strong><p>把 S04 和 S20 调到同分母运算组，保留 S28 待确认。第一题的两类通分问题各 6 人，回答却分成 8 人与 4 人。</p></div><button class="go" data-img="DB29">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>按原题逐条归并</strong><p>8 张图对应 48 条旧记录。10 条待订正中 9 条有步骤，1 条只见结果，合并后总数仍为 180 条。</p></div><button class="go" data-img="CX02">看复算<span aria-hidden="true"> ↗</span></button></div></div></div><div class="rview" id="r2" hidden><h3>原题已经改对，换一道题还能独立完成吗？</h3><p>原题已经通过的记录中，有 6 人换题后再次出错，共 7 条。另外，S28 原题已过、新题没交，应先补证据。</p><div class="auditnums"><div><b>原题复查</b><strong>30 / 32</strong>条已交记录通过，另 3 条未交</div><div><b>换题练习</b><strong>22 / 31</strong>条已交记录正确，另 4 条未交</div><div><b>原题通过，换题仍错</b><strong>6 人 · 7 条</strong>S12 占 2 条。同一人可以错多题。</div></div><div class="checks"><div><b>千问办公</b><div><strong>有价值的提醒，汇总不一致</strong><p>能指出第六题换题又错的 3 人。原题通过数逐题相加为 30，汇总却写成 29。至少交过一题的有 21 人，交齐的是 20 人。</p></div><button class="go" data-img="Q2">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>汇总正确，分项混用了应交和已交</strong><p>原题已交汇总 32 条，逐题相加却是 35。找全 6 人 7 条，文字又把只在第二组的 S12 写成两组都有。</p></div><button class="go" data-img="WB13e">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>交叉统计正确，个别判断过早</strong><p>找全原题通过、换题仍错的 6 人 7 条。S28 没交新题，暂时只能确认原题订正通过。</p></div><button class="go" data-img="DB37">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>按人、按题分别核验</strong><p>9 条新题仍需订正，涉及 7 人。其中 7 条原题已通过，涉及 6 人。S12 占两条，不能把条数当人数。</p></div><button class="go" data-img="CX03">看复算<span aria-hidden="true"> ↗</span></button></div></div></div>
+<div class="rview" id="r0" hidden><h3>核准人数以后，能否用上已经写明的计算过程？</h3><p>30 人 × 6 题，共 180 条作答。23 人有 35 条需订正，其中 25 条已记录过程，只有 10 条缺少过程。</p><div class="measure"><b>35 条需订正</b><div><span>已有过程 25 条</span><span>待补 10 条</span></div><small>占需订正记录的 71% 和 29%，四舍五入。</small></div><div class="checks"><div><b>千问办公</b><div><strong>读表正确，讲评漏用证据</strong><p>首版的 180 条明细核对一致。讲评原答却写道「需订正记录的过程字段全部是“未转录”」，漏用了 25 条已有过程。</p></div><button class="go" data-img="Q0">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>按题数分层</strong><p>11 人有多题需要订正，12 人只改一题，7 人全对。区分了表里没转录和学生没有写。</p></div><button class="go" data-img="WB07">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>首次回显有误读</strong><p>23 人最终名单正确。核数时曾把 S04 算进 2/5 的人群，原表写的是 1/3。首版已修正分布。</p></div><button class="go" data-img="DB19">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>复核已有证据</strong><p>35 条需订正的记录里，16 人留下了 25 条计算过程。第三题的 5 个 3/6 数值等于 1/2，但没有按要求化成最简分数。</p></div><button class="go" data-img="CX00">看复算<span aria-hidden="true"> ↗</span></button></div></div></div><div class="rview" id="r1" ><h3>同样是 1/3，三个人可以放进一个辅导组吗？</h3><p>先看原式。S02 通分时没有同步改写分子，S04 通分对了却算错了加法，S28 缺少过程，先听学生解释。</p><div class="papers"><button data-img="S02"><b>S02　只改了分母</b><span>放大 ↗</span><img data-src="S02" alt="S02 第一题的模拟作业原图"></button><button data-img="S04"><b>S04　通分后算错</b><span>放大 ↗</span><img data-src="S04" alt="S04 第一题的模拟作业原图"></button><button data-img="S28"><b>S28　只写了答案</b><span>放大 ↗</span><img data-src="S28" alt="S28 第一题的模拟作业原图"></button></div><div class="checks"><div><b>千问办公</b><div><strong>能定位三人，跨表核对还有遗漏</strong><p>三份作答处理方向正确，但另有 4 人被再次索要首表已经提供的第二题过程。</p></div><button class="go" data-img="Q1">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>改变个辅内容，保留首版分层</strong><p>能对比十条需订正的记录。对其他 22 人笼统地说出错步骤不明，忽略了其中 16 人已有的错题步骤。</p></div><button class="go" data-img="WB10c">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>能改组，仍要核查分类人数</strong><p>把 S04 和 S20 调到同分母运算组，保留 S28 待确认。第一题的两类通分问题各 6 人，回答却分成 8 人与 4 人。</p></div><button class="go" data-img="DB29">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>按原题逐条归并</strong><p>8 张图对应 48 条旧记录。10 条待订正中 9 条有步骤，1 条只见结果，合并后总数仍为 180 条。</p></div><button class="go" data-img="CX02">看复算<span aria-hidden="true"> ↗</span></button></div></div></div><div class="rview" id="r2" hidden><h3>原题已经改对，换一道题还能独立完成吗？</h3><p>原题已经通过的记录中，有 6 人换题后再次出错，共 7 条。另外，S28 原题已过、新题没交，应先补证据。</p><div class="auditnums"><div><b>原题复查</b><strong>30 / 32</strong>条已交记录通过，另 3 条未交</div><div><b>换题练习</b><strong>22 / 31</strong>条已交记录正确，另 4 条未交</div><div><b>原题通过，换题仍错</b><strong>6 人 · 7 条</strong>S12 占 2 条。同一人可以错多题。</div></div><div class="checks"><div><b>千问办公</b><div><strong>找出第 6 题的 3 人，全班名单还得另核</strong><p>已列出新题答错的 7 人，但没有单列其中原题已通过的 6 人。第 6 题提到的 3 人是其中一部分。原题通过数逐题相加为 30 条，汇总却写成 29 条。至少交过一题的有 21 人，交齐的是 20 人。</p></div><button class="go" data-img="Q2">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>WorkBuddy</b><div><strong>汇总正确，分项混用了应交和已交</strong><p>原题已交汇总 32 条，逐题相加却是 35。找全 6 人 7 条，文字又把只在第二组的 S12 写成两组都有。</p></div><button class="go" data-img="WB13e">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>豆包工作</b><div><strong>交叉统计正确，个别判断过早</strong><p>找全原题通过、换题仍错的 6 人 7 条。S28 没交新题，暂时只能确认原题订正通过。</p></div><button class="go" data-img="DB37">看现场<span aria-hidden="true"> ↗</span></button></div><div><b>Codex</b><div><strong>按人、按题分别核验</strong><p>9 条新题仍需订正，涉及 7 人。其中 7 条原题已通过，涉及 6 人。S12 占两条，不能把条数当人数。</p></div><button class="go" data-img="CX03">看复算<span aria-hidden="true"> ↗</span></button></div></div></div>
 <details><summary>逐题核算　·　为什么会有 29、30、32 和 35？</summary><div class="pad">
 <p>35 条应订正记录中，3 条没交，2 条交过但仍需订正，所以 <b>32 条已交、30 条通过</b>。汇总按作答条数计算。按学号去重，21 人至少交过一题，20 人交齐，S16 只交了一部分。</p>
 <div class="tabbox"><table class="counts"><thead><tr><th>题号</th><th>应交</th><th>原题已交</th><th>原题通过</th><th>换题已交</th><th>换题正确</th><th>换题仍需订正</th></tr></thead><tbody><tr><th>Q1</th><td>14</td><td>14</td><td>14</td><td>13</td><td>11</td><td>S07、S11</td></tr><tr><th>Q2</th><td>6</td><td>5</td><td>4</td><td>5</td><td>4</td><td>S11</td></tr><tr><th>Q3</th><td>5</td><td>4</td><td>3</td><td>4</td><td>3</td><td>S14</td></tr><tr><th>Q4</th><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>S09</td></tr><tr><th>Q5</th><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>S12</td></tr><tr><th>Q6</th><td>5</td><td>4</td><td>4</td><td>4</td><td>1</td><td>S12、S15、S22</td></tr><tr><th>合计</th><td>35</td><td>32</td><td>30</td><td>31</td><td>22</td><td>7 人 · 9 条</td></tr></tbody></table></div>
@@ -51,11 +155,11 @@ dialog{border:0;border-radius:10px;background:#fff;color:inherit;padding:0;width
 <p><b>Codex</b>　按学号和题号交叉检查。第 6 题只有原先需订正的 5 人参加跟踪，4 人交回、3 人仍错，不能外推到全班。<button class="go" data-img="CX03">看复算页<span aria-hidden="true"> ↗</span></button></p>
 </div></details>
 </section>
-<section id="timing"><div class="label"><b>04</b>耗时与门槛</div>
+<section id="timing"><div class="label"><b>05</b>耗时与门槛</div>
 <h2>一次可用的交付，还要算上授权、重传和核对</h2>
 <p class="intro">现场时间包含人机交互。各工具的起点、失败重试和产物范围不同，不据此排速度名次。</p>
 <div class="timegrid"><div><b>千问办公</b><strong>21 分 43 秒</strong><p>从点击立即使用到看见第三轮完成。从首次提交计为 19 分 32 秒，含重试。</p></div><div><b>WorkBuddy</b><strong>17 分 22 秒</strong><p>从首表提交到看见完整答复，含加附件、核对、截图。此前连接等待另计。</p></div><div><b>豆包工作</b><strong>14 分 18 秒</strong><p>从主对话重新附表提交计时。加上此前额度与转交等待，全程 30 分 18 秒。</p></div><div><b>Codex</b><strong>5 分 14 秒</strong><p>从本地读取首表到给出追踪建议。已知核对标准，未计另做展示页的时间。</p></div></div>
-<details><summary>展开四段计时与操作记录</summary><div class="pad">
+<details><summary>四段计时与操作记录</summary><div class="pad">
 <p>前三款优先记录客户端显示值。千问中断的那段单独列明。Codex 使用本地任务时间戳，制作结果展示页另计。</p>
 <div class="tabbox"><table><thead><tr><th>环节</th><th>千问办公</th><th>WorkBuddy</th><th>豆包工作</th><th>Codex 本地</th></tr></thead><tbody>
 <tr><th>首表回显</th><td>1 分 51 秒</td><td>1 分 23 秒</td><td>1 分 02 秒</td><td>23 秒</td></tr>
@@ -69,7 +173,7 @@ dialog{border:0;border-radius:10px;background:#fff;color:inherit;padding:0;width
 <p><b>Codex</b>　读取首表至追踪建议共 5 分 14 秒，期间穿插其他操作。使用本地数据核算，并非独立盲测。</p>
 </div></details>
 </section>
-<section id="action"><div class="label"><b>05</b>运营判断</div>
+<section id="action"><div class="label"><b>06</b>运营判断</div>
 <h2>我会让老师下一次打开时，先看到需要调整的学生</h2>
 <p class="intro">让老师少翻几次表，同时保留对教学判断的最终确认权。先在同一班级连续两次讲评里验证这项改动。</p>
 <div class="actions"><div><b>第一次交表</b><h3>先给能核对的简版</h3><p>先展示覆盖人数、缺失过程和一道建议讲的题。老师确认后，再生成完整工作台。</p><strong>看首版采纳率、核对用时</strong></div>
@@ -139,4 +243,30 @@ function here(){
 }
 window.addEventListener('scroll',here,{passive:true});window.addEventListener('resize',here);window.addEventListener('load',here);
 document.addEventListener('toggle',here,true);here();
-</script></body></html>
+</script><script id="classroom-scroll">
+(()=>{
+ const trail=document.createElement('div');
+ trail.id='class-trail';trail.hidden=true;trail.innerHTML='<button type="button" title="回到小节标题"></button><button type="button">收起 ↑</button>';
+ document.body.appendChild(trail);
+ const els=[...document.querySelectorAll('main details')],topNav=document.getElementById('bar');
+ let active=null,busy=false;
+ function draw(){
+  busy=false;
+  const y=topNav.getBoundingClientRect().bottom;
+  const entry=els.find(el=>el.open&&el.firstElementChild.getBoundingClientRect().bottom<y&&el.getBoundingClientRect().bottom>y+50);
+  trail.hidden=!entry;
+  if(entry){
+   const r=entry.getBoundingClientRect();
+   if(active!==entry)trail.firstElementChild.textContent=entry.firstElementChild.textContent.replace(/^展开/,'');
+   trail.style.top=y+'px';trail.style.width=r.width+'px';trail.style.left=r.left+'px';
+  }
+  active=entry;
+ }
+ function refresh(){if(!busy){busy=true;requestAnimationFrame(draw)}}
+ function back(close){const d=active;if(!d)return;if(close)d.open=false;d.firstElementChild.focus({preventScroll:true});d.scrollIntoView({block:'start'});refresh()}
+ trail.firstElementChild.onclick=()=>back(false);trail.lastElementChild.onclick=()=>back(true);
+ for(const event of ['load','scroll','resize','hashchange'])window.addEventListener(event,refresh,{passive:true});
+ document.addEventListener('toggle',refresh,true);new ResizeObserver(refresh).observe(document.querySelector('main'));refresh();
+})();
+</script>
+</body></html>
