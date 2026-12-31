@@ -690,6 +690,14 @@ html body main #product .flow12{margin-bottom:22px}
  html body header nav a,html body header nav a:nth-child(n+6){width:auto}
 }
 </style>
+<style id="case-value-styles">
+#market .field-story .case-top .value-call{background:#e5f3ed;border-left:4px solid var(--accent);padding:10px 15px;margin:10px 0 4px;color:#15394a;font-size:clamp(17px,1.58cqi,19px);line-height:1.58;letter-spacing:0;text-wrap:balance}
+#market .field-story #education .case-top .value-call{background:#e8f0fa}
+#market .field-story .case-top .value-call strong{color:var(--accent);font-weight:750}
+@media screen and (max-width:530px){#market .field-story .case-top .value-call{padding:10px 12px;margin-top:8px}}
+@media print{#market .field-story .case-top .value-call{print-color-adjust:exact;break-inside:avoid}}
+@media screen and (max-height:800px) and (min-width:1200px){#market .field-story .case-top .value-call{margin:6px 0 2px;padding-block:7px}#market .field-story .field-case .input-line{padding-bottom:8px}#market .field-story .case-top{padding-top:8px}}
+</style>
 </head>
 <body>
 <header><div class="header wrap">
@@ -798,18 +806,18 @@ html body main #product .flow12{margin-bottom:22px}
 </div></section>
 <section id="market"><div class="wrap">
 <div class="eyebrow"><em>03</em> 千问业务与行业实测 <a class="nexttopic" href="#tryon">电商</a><a class="nexttopic" href="#education">教育</a><a class="nexttopic" href="#adoption">共同启发</a><a class="nexttopic" href="#research-notes">市场与竞品</a></div><h2 class="case-heading"><span>四款 AI 工具能帮商家</span><span>和老师做到哪一步？</span></h2>
-<p class="nineIntro"><strong>千问办公让用户从具体任务开始。</strong>电商经营版可以直接选「服装上身」，教育版可从「作业学情」找到相关工具。通用 AI 也能出图、分析错题，行业版能否让用户少做准备、少返工，下一次还愿意用？我选了两项工作来验证，服饰上新看一批图能否保持一致，错题讲评看新证据能否改变判断。</p><div class="field-story" id="same-task">
+<p class="nineIntro"><strong>通用 AI 也能出图、分析错题，千问办公的行业价值在哪里？</strong>我从电商经营版「服装上身」和教育版「作业学情」入手。</p><div class="field-story" id="same-task">
 <p class="research-line"><span>每项任务使用同一套模拟材料，对照<b>千问办公</b>、<b>WorkBuddy</b>、<b>豆包工作</b>和 <b>Codex</b>。</span><time>2026.12.29–30</time></p>
 <div class="compare-two">
 <article class="field-case" id="tryon" aria-labelledby="tr-name">
-<div class="case-top"><span>电商　/　服饰上新</span><h3 id="tr-name"><span>两款 T 恤上新，</span><span>如何给同一位模特换装？</span></h3></div>
+<div class="case-top"><span>电商　/　服饰上新</span><h3 id="tr-name"><span>两款 T 恤上新，</span><span>如何给同一位模特换装？</span></h3><p class="value-call">电商 AI 的行业价值，在于让商家每次上新都能按店铺标准批量出图，<strong>既保持风格统一，又还原每款商品的细节</strong>，减少逐张核对和返工。</p></div>
 <p class="input-line">商家提供两张商品平铺图和一张模特参考图，要求生成两张构图一致的上身图，保留原来的胸袋和印花。</p>
 <div class="field-fact"><b class="field-label">实测结果</b><p><strong>四款工具首轮都交齐两张图。千问这次没写提示词，第二款沿用了模特和规格。</strong>但米白款的印花比例，WorkBuddy 用美图试衣补测时更接近原图。</p></div>
 <div class="field-choice"><b class="field-label">我的建议</b><p>把商家确认的模特和规格存成店铺模板。交图前标出印花和织标差异，减少逐张核对和返工。</p></div>
 <div class="field-links"><a class="tr-open tr-call full-case" data-part="" href="https://majichuan.github.io/reading/qwen-industry/try-on/" target="_blank" rel="noopener noreferrer">电商实测详情</a><small>看成图、操作和耗时</small></div>
 </article>
 <article class="field-case" id="education" aria-labelledby="edu-name">
-<div class="case-top"><span id="edu-four">教育　/　错题讲评</span><h3 id="edu-name"><span>原题改对了，</span><span>换道题还会做吗？</span></h3></div>
+<div class="case-top"><span id="edu-four">教育　/　错题讲评</span><h3 id="edu-name"><span>原题改对了，</span><span>换道题还会做吗？</span></h3><p class="value-call">教育 AI 的行业价值，在于帮助老师更准确地判断<strong>学生到底哪里没学会、下一步应该怎么教</strong>，同时降低老师整理材料和复核教学建议的成本。</p></div>
 <p class="input-line">作业已批完。五年级数学老师只有 10 分钟讲评，要决定全班讲什么、谁还要单独练。</p>
 <div class="field-fact"><b class="field-label">实测结果</b><p><strong>千问的题能检验学生会不会列式，但老师还得跨题核对名单。</strong>千问和 WorkBuddy 让学生自己选加减，豆包已给出减号。原题改对、换题又错的 6 人，WorkBuddy 和豆包都单列了，千问重点指出其中 3 人。</p></div>
 <div class="field-choice"><b class="field-label">我的建议</b><p>保留情境题，补齐全班跟进表。并排展示两次作答，单列未交，让老师快速确认谁需要补练。</p></div>
