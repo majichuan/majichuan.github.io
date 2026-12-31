@@ -698,6 +698,23 @@ html body main #product .flow12{margin-bottom:22px}
 @media print{#market .field-story .case-top .value-call{print-color-adjust:exact;break-inside:avoid}}
 @media screen and (max-height:800px) and (min-width:1200px){#market .field-story .case-top .value-call{margin:6px 0 2px;padding-block:7px}#market .field-story .field-case .input-line{padding-bottom:8px}#market .field-story .case-top{padding-top:8px}}
 </style>
+<style id="test-reading">
+#same-task .compare-two .field-case{grid-row:span 6}
+#same-task .field-case .input-line{padding:9px 0 15px}
+#same-task .input-line b{color:var(--accent);margin-right:.75em;white-space:nowrap}
+#same-task .field-case .lesson-part{display:block;padding:16px 0 18px;min-width:0;border-top:1px solid #b7cacc}
+#same-task .lesson-part h4{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;text-wrap:pretty;color:var(--s-ink);letter-spacing:0;margin:0 0 8px;border:0;background:none;padding:0;font:700 clamp(18px,1.68cqi,20px)/1.5 var(--sans,system-ui,sans-serif)}
+#same-task .lesson-part h4 span{font-size:16px;line-height:1.55;white-space:nowrap;padding:2px 9px;letter-spacing:.015em;background:#ddefe5;color:#0b5b47;border-radius:4px}
+#same-task .field-gap h4 span{color:#8a4108;background:#fbe9cf}
+#same-task .field-choice h4 span{color:#204b75;background:#dfeefa}
+#same-task .lesson-part p+p{margin-top:8px}
+#same-task .lesson-part .task-example{padding:8px 12px;background:#f1f4f4;color:#163a4c;font-weight:650;border-left:3px solid var(--accent)}
+#same-task .keep-eq{white-space:nowrap}
+#same-task .field-case .field-links{margin-top:0}
+@container(max-width:830px){#same-task .field-case .lesson-part{padding:14px 0 16px}#same-task .field-case .input-line{padding-bottom:14px}}
+@container(max-width:460px){#same-task .lesson-part h4{display:block;font-size:18px}#same-task .lesson-part h4 span{display:table;margin:0 0 6px}#same-task .lesson-part .task-example{padding:8px 10px}}
+@media print{#same-task .field-case{break-inside:auto}#same-task .lesson-part{break-inside:avoid}}
+</style>
 </head>
 <body>
 <header><div class="header wrap">
@@ -811,16 +828,30 @@ html body main #product .flow12{margin-bottom:22px}
 <div class="compare-two">
 <article class="field-case" id="tryon" aria-labelledby="tr-name">
 <div class="case-top"><span>电商　/　服饰上新</span><h3 id="tr-name"><span>两款 T 恤上新，</span><span>如何给同一位模特换装？</span></h3><p class="value-call">电商 AI 的行业价值，在于让商家每次上新都能按店铺标准批量出图，<strong>既保持风格统一，又还原每款商品的细节</strong>，减少逐张核对和返工。</p></div>
-<p class="input-line">商家提供两张商品平铺图和一张模特参考图，要求生成两张构图一致的上身图，保留原来的胸袋和印花。</p>
-<div class="field-fact"><b class="field-label">实测结果</b><p><strong>四款工具首轮都交齐两张图。千问这次没写提示词，第二款沿用了模特和规格。</strong>但米白款的印花比例，WorkBuddy 用美图试衣补测时更接近原图。</p></div>
-<div class="field-choice"><b class="field-label">我的建议</b><p>把商家确认的模特和规格存成店铺模板。交图前标出印花和织标差异，减少逐张核对和返工。</p></div>
+<p class="input-line"><b>实测任务</b>商家有两款 T 恤要上新。我们给四款工具相同的两张商品平铺图和一张模特参考图，要求<strong>模特和构图保持一致，藏蓝款保留胸袋，米白款保留印花。</strong></p>
+<div class="field-fact lesson-part"><h4><span>做得好</span>千问让商家换款时沿用模特和图片规格</h4>
+<p>四款工具首轮都交齐了两张图。在千问的「服装上身」里，我们选好衣服、模特和图片规格，两次都没填文字提示词。</p>
+<p class="task-example">第一张还在生成，点「重新编辑」就能换第二件衣服。</p>
+<p>豆包工作也能在同一段对话里接着换款。千问把选图、换款和对照成图放在同一个工具里，商家可以直接检查沿用了哪些设置。</p></div>
+<div class="field-gap lesson-part"><h4><span>需改善</span>两张图风格一致，印花比例仍要商家核对</h4>
+<p>米白款的落日和山形都在，但千问生成的印花看起来更瘦长。平铺图的印花宽高比约为 <strong>1.71</strong>，千问约为 <strong>1.52</strong>，WorkBuddy 用美图试衣补测时约为 <strong>1.72</strong>，更接近原图。</p>
+<p>衣服上身后的褶皱也会影响比例。这组数能提示商家重点看哪里，最终是否重做，还要对照商品判断。</p></div>
+<div class="field-choice lesson-part"><h4><span>产品建议</span>下次沿用店铺标准，交图前标出细节差异</h4>
+<p>把商家确认过的模特、构图和规格存成店铺模板。生成后自动检查尺寸，把印花、胸袋和织标有差异的地方与原图并排放大，让商家确认是否需要返工。</p></div>
 <div class="field-links"><a class="tr-open tr-call full-case" data-part="" href="https://majichuan.github.io/reading/qwen-industry/try-on/" target="_blank" rel="noopener noreferrer">电商实测详情</a><small>看成图、操作和耗时</small></div>
 </article>
 <article class="field-case" id="education" aria-labelledby="edu-name">
 <div class="case-top"><span id="edu-four">教育　/　错题讲评</span><h3 id="edu-name"><span>原题改对了，</span><span>换道题还会做吗？</span></h3><p class="value-call">教育 AI 的行业价值，在于帮助老师更准确地判断<strong>学生到底哪里没学会、下一步应该怎么教</strong>，同时降低老师整理材料和复核教学建议的成本。</p></div>
-<p class="input-line">作业已批完。五年级数学老师只有 10 分钟讲评，要决定全班讲什么、谁还要单独练。</p>
-<div class="field-fact"><b class="field-label">实测结果</b><p><strong>千问的题能检验学生会不会列式，但老师还得跨题核对名单。</strong>千问和 WorkBuddy 让学生自己选加减，豆包已给出减号。原题改对、换题又错的 6 人，WorkBuddy 和豆包都单列了，千问重点指出其中 3 人。</p></div>
-<div class="field-choice"><b class="field-label">我的建议</b><p>保留情境题，补齐全班跟进表。并排展示两次作答，单列未交，让老师快速确认谁需要补练。</p></div>
+<p class="input-line"><b>实测任务</b>五年级老师批完了分数加减法作业，明天只有 10 分钟讲评。我们把 30 名学生的作业、订正和同类新题的作答交给 AI，请它判断<strong>全班先讲什么，谁还需要单独辅导。</strong></p>
+<div class="field-fact lesson-part"><h4><span>做得好</span>千问用一道应用题检验学生会不会列式</h4>
+<p>有 3 名学生把“还剩多少”的原题改对了，换一道同类题又答错。千问把讲评重点从通分调整为读题列式，并设计了这道当堂检查题。</p>
+<p class="task-example">一根彩带长 1/2 米，用去 1/6 米，还剩多少米？</p>
+<p>千问和 WorkBuddy 都让学生自己决定用加法还是减法。豆包工作直接给出 <span class="keep-eq">7/12 − 1/4</span>，能检查计算是否正确，但减号已经给出，老师看不出学生能否自己选对运算。</p></div>
+<div class="field-gap lesson-part"><h4><span>需改善</span>老师还得逐题核对，才能找全需要补练的人</h4>
+<p>把全班 6 道题的订正和新题作答逐一对照，<strong>共有 6 人出现过“原题改对、换题又错”。</strong>WorkBuddy 和豆包工作都单独列出了这 6 人。</p>
+<p>千问重点指出了“还剩多少”这道题上的 3 人。另 3 人也在千问列出的新题答错名单里，但老师得逐个回查，才能确认他们在对应的原题上已订正通过。</p></div>
+<div class="field-choice lesson-part"><h4><span>产品建议</span>保留应用题，把两次作答放进同一张跟进表</h4>
+<p>系统按学生和题号自动比对，先列出“原题改对、换题又错”的学生，并排展示两次作答。未交记录单列，老师核对后再决定谁要补练、谁先补交。</p></div>
 <div class="field-links"><a class="ed-goto full-case" href="https://majichuan.github.io/reading/qwen-industry/class-review/" target="_blank" rel="noopener noreferrer">教育实测详情</a><small>看老师怎么用、四款怎么答</small></div>
 </article>
 </div>
