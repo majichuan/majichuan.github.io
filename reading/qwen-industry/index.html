@@ -715,6 +715,15 @@ html body main #product .flow12{margin-bottom:22px}
 @container(max-width:460px){#same-task .lesson-part h4{display:block;font-size:18px}#same-task .lesson-part h4 span{display:table;margin:0 0 6px}#same-task .lesson-part .task-example{padding:8px 10px}}
 @media print{#same-task .field-case{break-inside:auto}#same-task .lesson-part{break-inside:avoid}}
 </style>
+<style id="edu-method-inline">
+#same-task .edu-method-line{display:flex;gap:9px 22px;align-items:center;border:1px solid #bccfdf;border-left:4px solid #254e77;background:#f0f5fa;margin:19px 0 0;padding:13px 16px}
+#same-task .edu-method-line p{font:inherit;color:#213d54;font-size:clamp(16px,1.5cqi,18px);line-height:1.65;margin:0;max-width:none;text-wrap:pretty}
+#same-task .edu-method-line strong{color:#1c486c;margin-right:.6em}
+#same-task .edu-method-link{flex:none;color:#164b75;font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:4px;padding-block:5px}
+#same-task .edu-method-link:focus-visible{outline:2px solid #15436b;outline-offset:3px}
+#same-task .edu-method-line+p.sample-limit{margin-top:9px}
+@container(max-width:830px){#same-task .edu-method-line{display:block;padding:12px 14px}#same-task .edu-method-line strong{display:block;margin-bottom:3px}#same-task .edu-method-link{display:inline-block;margin-top:4px}}
+</style>
 </head>
 <body>
 <header><div class="header wrap">
@@ -855,6 +864,7 @@ html body main #product .flow12{margin-bottom:22px}
 <div class="field-links"><a class="ed-goto full-case" href="https://majichuan.github.io/reading/qwen-industry/class-review/" target="_blank" rel="noopener noreferrer">教育实测详情</a><small>看老师怎么用、四款怎么答</small></div>
 </article>
 </div>
+<div class="edu-method-line"><p><strong>错题讲评用了什么？</strong>千问办公选用专门的 Skill，WorkBuddy 进入「企鹅教师助手」应用，豆包工作从教学伙伴转回主对话，Codex 用本地脚本复算。</p><a class="edu-method-link" href="https://majichuan.github.io/reading/qwen-industry/class-review/#record" target="_blank" rel="noopener noreferrer">对照四款教育入口与证据 ↗</a></div>
 <p class="sample-limit">教育实测中，Codex 已看过验收标准，只作复算参照。两组均为模拟任务，未验证真实上架、课堂效果或长期留存。</p>
 </div>
 <article id="adoption" class="case-conclusion" aria-labelledby="adopt-title">
@@ -1354,13 +1364,14 @@ pop.addEventListener('close',()=>{frame.removeAttribute('src')});
  const label=pop.querySelector('b'),prevTitle=label.innerHTML,link=document.querySelector('#education .ed-goto');
  const restoreTitle=()=>{label.innerHTML=prevTitle;frame.title='班级错题工作台三轮实测与独立复核'};
  const relative=location.protocol==='file:'?'./2026-12-30-错题讲评实测-千问办公与WorkBuddy、豆包工作、Codex四款对比.html':'https://majichuan.github.io/reading/qwen-industry/class-review/';
- link.href=relative;
- link.addEventListener('click',ev=>{
+ const methods=document.querySelector('#same-task .edu-method-link');
+ link.href=relative;methods.href=relative+'#record';
+ for(const trigger of [link,methods])trigger.addEventListener('click',ev=>{
    if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||!pop.showModal)return;
    ev.preventDefault();
    label.innerHTML='教育实测<span> · 四款工具对照</span>';
-   frame.title='四款工具的教育实测与讲评工作台';external.href=relative;
-   frame.removeAttribute('srcdoc');frame.src=relative;pop.showModal();
+   frame.title='四款工具的教育实测与讲评工作台';external.href=trigger.href;
+   frame.removeAttribute('srcdoc');frame.src=trigger.href;pop.showModal();
  });
  function launch(part){
   restoreTitle();frame.removeAttribute('src');

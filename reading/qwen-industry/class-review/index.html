@@ -77,6 +77,50 @@ main details .pad{padding:12px 10px 18px}
 }
 @media print{#class-trail,.tc-links,.tc-title a{display:none!important}.tc-steps li{break-inside:avoid}}
 </style>
+<style id="edu-methods">
+#record .method-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#edf4f5;padding:17px 0;margin:21px 0}
+#record .method-key p{font-size:16px;line-height:1.67;margin:0;padding:0 19px;color:#234555}
+#record .method-key p+p{border-left:1px solid #b5cdd0}
+#record .method-key strong{display:block;font-size:17px;color:#07584e;margin-bottom:5px}
+#record .method-compare{border:1px solid #becece;border-bottom:3px solid #9bbab8}
+#record .method-hd,#record .method-compare article{display:grid;grid-template-columns:18% 42% 40%;align-items:stretch}
+#record .method-hd{background:#173e48;color:white;font-size:16px}
+#record .method-hd b{padding:12px 16px}
+#record .method-compare article+article{border-top:1px solid #bdcfcc}
+#record .method-compare h3,#record .method-compare article div{min-width:0;margin:0;padding:16px}
+#record .method-compare h3{color:#173d50;font-size:clamp(17px,1.56vw,20px);line-height:1.45;overflow-wrap:anywhere;background:#eff6f4}
+#record .method-compare small{display:block;color:#145f56;margin:6px 0 0;font-size:16px;line-height:1.65}
+#record .method-compare article div+div{border-left:1px solid #d4dfdf;background:#f7fafc}
+#record .method-compare article b{display:none}
+#record .method-compare article p{font-size:clamp(16px,1.4vw,18px);line-height:1.65;color:#203d52;margin:0 0 7px}
+#record .method-compare a,#record .method-compare button,#record .method-key a{display:inline-block;background:none;color:#175674;border:0;padding:3px 0;margin:0 14px 0 0;font:650 16px/1.6 "Microsoft YaHei",system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#record .method-compare button{color:#00594f}
+#record .method-key a{margin-right:0;font-weight:500}
+#record .method-compare :is(a,button):focus-visible{outline:2px solid #00594f;outline-offset:3px}
+#record .method-note{background:#e8f3ee;padding:15px 19px;border-left:4px solid #086251;margin:20px 0 30px;line-height:1.65}
+#record .method-note strong{font-size:18px;color:#065744}
+#record .method-note p{font-size:17px;line-height:1.65;margin:5px 0 0}
+#record .method-live{padding-top:20px;border-top:1px solid #b5cac9;font-size:clamp(22px,2vw,27px);margin:0 0 8px;line-height:1.45}
+@media(max-width:1000px){
+ #record .method-hd{display:none}
+ #record .method-compare article{grid-template-columns:1fr 1fr}
+ #record .method-compare h3{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:7px 14px;flex-wrap:wrap;font-size:19px;padding:11px 14px}
+ #record .method-compare small{margin:0}
+ #record .method-compare article b{display:block;margin-bottom:4px;color:#30546a;font-size:16px}
+ #record .method-key p{padding-inline:13px}
+}
+@media(max-width:700px){
+ #record .method-key,#record .method-compare article{display:block}
+ #record .method-key{padding:4px 14px}
+ #record .method-key p{padding:12px 0}
+ #record .method-key p+p{border-left:0;border-top:1px solid #b5cdd0}
+ #record .method-compare article div{padding:12px}
+ #record .method-compare article div+div{border:0;border-top:1px dashed #bdd0d8}
+ #record .method-compare article+article{border-top:3px solid #9dbcb9}
+ #record .method-note{padding:11px 13px}
+}
+@media print{#record .method-compare article{break-inside:avoid}#record .method-compare button{display:none}}
+</style>
 </head><body>
 <nav id="bar" aria-label="实测章节"><div class="inner"><a class="brand" href="#classroom"><i aria-hidden="true"></i>教育实测</a><button id="menu" aria-expanded="false" aria-controls="chapters"><span>01　教师流程</span> <span>章节目录 ﹀</span></button>
 <div id="chapters"><a href="#classroom" aria-current="location"><em>01</em>教师流程</a><a href="#results"><em>02</em>工作台</a><a href="#record"><em>03</em>操作实录</a><a href="#audit"><em>04</em>三轮验收</a><a href="#timing"><em>05</em>耗时与门槛</a><a href="#action"><em>06</em>运营判断</a></div></div></nav>
@@ -90,7 +134,7 @@ main details .pad{padding:12px 10px 18px}
 <p><b>学生</b>写下解题过程，订正后独立做一道同类题。<b>老师</b>批改作业、复查订正，把成绩记录和作业图交给 AI。<b>AI</b> 给出可能的错因和分组建议。老师最后对照原卷判断，无需事先总结每个人为什么错。</p>
 <p class="tc-note"><b>这次怎么模拟</b>　我们事先把虚构的作答和批改结果整理成两份 Excel 和 8 张模拟批改图。我们扮演老师分三轮上传，没有学生直接向千问交作业。两份表是为同题对照准备的。本次没有测试 AI 自动批改，也不能据此认定老师必须手填两张表。</p>
 </div>
-<div class="tc-title"><h2>以千问办公为例，老师怎么操作？</h2><a href="#record">看实际操作界面 ↓</a></div>
+<div class="tc-title"><h2>以千问办公为例，老师怎么操作？</h2><a href="#record">四款入口与操作实录 ↓</a></div>
 <p class="tc-path">打开教育版的「技能 · 扩展」，在「技能」的「精选」里进入「教育精选」，安装并使用「班级错题工作台」。本次走本地演示，未连接钉钉。<strong>第一轮就能拿到讲评方案，后两轮用来检验 AI 会不会根据新材料调整建议。</strong></p>
 <ol class="tc-steps">
 <li><div class="tc-cap"><span>01　第一次备课</span><h3>先定全班讲什么</h3></div>
@@ -127,8 +171,39 @@ main details .pad{padding:12px 10px 18px}
 </section>
 <section id="record">
 <div class="label"><b>03</b>操作实录</div>
-<h2>从交成绩表到调整讲评，现场怎么操作？</h2>
-<p class="intro">千问从教育技能进入，WorkBuddy 先连接教师助手，豆包在重新附表后改由主对话完成。切换产品，逐步查看当时的界面。</p>
+<h2>四款工具做同一份错题讲评，老师分别用了什么？</h2>
+<p class="intro">这次只有千问办公能确认直接选用了专门的错题 Skill。WorkBuddy 从教师应用进入，豆包工作先找教学伙伴、后由主对话交付，Codex 用本地脚本复算。没有证据表明这次通过教育 MCP 从学校系统取过数据。</p>
+<div class="method-key" aria-label="三个概念">
+<p><strong>应用、工作台或伙伴</strong>老师从哪里开始、找谁帮忙。一个入口里可以有多位专家和多项技能。</p>
+<p><strong>技能（Skill）</strong>把一类任务的做法写成可重复使用的步骤，例如核对成绩表、分析错题、生成讲评建议。</p>
+<p><strong>连接器与 MCP</strong>连接器负责接入外部资料或工具，MCP 是实现连接的一种协议。<a href="https://help.aliyun.com/zh/qwenwork/qw-connectors-1" target="_blank" rel="noopener noreferrer">查看连接器说明</a></p>
+</div>
+<div class="method-compare">
+<div class="method-hd" aria-hidden="true"><b>产品和本次入口</b><b>实测记录　·　我们实际怎么做</b><b>公开资料　·　老师还能用什么</b></div>
+<article>
+<h3>千问办公<small>专用技能</small></h3>
+<div><b>实测记录</b><p>从教育版「教育精选」选用「班级错题工作台」。名称里有“工作台”，安装页标的是技能。三轮只交模拟表格和批改图，没接钉钉。</p><button type="button" data-img="Q5">看技能入口 ↗</button></div>
+<div><b>公开资料</b><p>钉钉在千问上架了教学技能和专家套件，覆盖教案、分层练习、学情分析。需要题库资源时，还可以另接学科网检索试题和课件。</p><a href="https://docs.qwenwork.cn/release-notes/ecosystem" target="_blank" rel="noopener noreferrer">千问办公 · 生态更新记录</a></div>
+</article>
+<article>
+<h3>WorkBuddy<small>教师专属应用</small></h3>
+<div><b>实测记录</b><p>在「发现应用」连接「企鹅教师助手」，同一任务完成三轮。首轮交付讲评网页，后两轮在对话里调整。记录未显示具体调用了哪位专家或哪项技能。</p><button type="button" data-img="WB02">看提交给教师助手的任务 ↗</button></div>
+<div><b>公开资料</b><p>Buddy 应用能把专家智能体、技能和连接器按教学场景放在一起。企鹅教师助手发布时就提供了教学设计、家校共育和教师专业成长三种模式。</p><a href="https://open.workbuddy.cn/docs/buddy-app" target="_blank" rel="noopener noreferrer">应用说明</a><a href="https://d.youth.cn/newtech/202609/t20260908_16857969.htm" target="_blank" rel="noopener noreferrer">企鹅教师助手发布报道</a></div>
+</article>
+<article>
+<h3>豆包工作<small>工作伙伴 → 主对话</small></h3>
+<div><b>实测记录</b><p>「教师教学助手」列有「教学统计分析」等技能。接单后没返回核数结果，重新附表后由主对话完成。未确认调用该技能，未另装作业批改技能。</p><button type="button" data-img="DB15">看伙伴接单 ↗</button><button type="button" data-img="DB19">看主对话核数 ↗</button></div>
+<div><b>公开资料</b><p>豆包工作另有「教师工作台」，把备课、出题、作业批改和学情分析放进同一界面。它和此次选择的工作伙伴是两个入口。本轮结果不能用来评价教师工作台。</p><a href="https://docs.volcengine.com/docs/force/ai-education?lang=zh" target="_blank" rel="noopener noreferrer">火山引擎 · 教师工作台介绍</a></div>
+</article>
+<article>
+<h3>Codex<small>本地脚本复算</small></h3>
+<div><b>实测记录</b><p>在同一会话里读表、看图转录，用 Python 按学号和题号配对复算，制作本地讲评页。已知验收标准，只用作核对依据，未调用教育插件。</p><button type="button" data-img="CX03">看逐题复核结果 ↗</button></div>
+<div><b>公开资料</b><p>OpenAI 为 Codex 和 ChatGPT 工作推出教育插件。K–12 教师插件可用已有课程资料做分层练习和课堂检查。可用性取决于账号和学校配置，未在本次账号实测。</p><a href="https://openai.com/zh-Hans-CN/index/learn-teach-chatgpt-work-codex/" target="_blank" rel="noopener noreferrer">OpenAI · 教育插件说明</a></div>
+</article>
+</div>
+<div class="method-note"><strong>对千问办公的建议</strong><p>老师手里已有批改结果时，直接推荐「找出原题改对、换题又错的学生」。先用已有文件完成一次讲评，给出能回看两次作答的名单。需要补练时，再提示是否连接题库。用老师首次独立完成率、核对名单用时和下次复用率验证。</p></div>
+<h3 class="method-live" id="task-shots">从提交成绩表到调整讲评，现场怎么操作？</h3>
+<p class="intro">切换产品，逐步查看三轮任务的实际界面。Codex 展示的是本地结果页。</p>
 <div class="opts vendors" role="group" aria-label="选择工具"><button type="button" aria-pressed="true" data-i="0">千问办公</button><button type="button" aria-pressed="false" data-i="1">WorkBuddy</button><button type="button" aria-pressed="false" data-i="2">豆包工作</button><button type="button" aria-pressed="false" data-i="3">Codex</button></div>
 <div class="route"><strong id="trail"></strong><p id="friction"></p></div>
 <div class="record-grid">
