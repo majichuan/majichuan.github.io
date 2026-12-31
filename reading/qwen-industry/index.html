@@ -690,6 +690,101 @@ html body main #product .flow12{margin-bottom:22px}
  html body header nav a,html body header nav a:nth-child(n+6){width:auto}
 }
 </style>
+<style id="group-case-style">
+#group{--mt-ink:#163753;--mt-green:#086254;--mt-rule:#bfd2cd;font-variant-numeric:tabular-nums}
+#group .mt-intro{font-size:clamp(16px,1.31vw,18px);line-height:1.72;margin:8px 0 17px;color:#2e4859;text-wrap:pretty}
+#group .mt-intro strong{color:var(--mt-green)}
+#group .mt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border-block:2px solid var(--mt-ink);padding:16px 0 17px}
+#group .mt-point{padding-inline:clamp(16px,1.8vw,25px);border-left:1px solid var(--mt-rule);min-width:0}
+#group .mt-point:first-child{padding-left:0;border:0}
+#group .mt-point:last-child{padding-right:0}
+#group .mt-point h4{display:flex;align-items:center;gap:10px;color:var(--mt-green);font-size:clamp(16px,1.3vw,18px);line-height:1.5}
+#group .mt-point h4 i{font:italic 19px Georgia;color:var(--mt-green)}
+#group .mt-headline{margin:6px 0 8px;font-size:clamp(22px,1.98vw,28px);line-height:1.38;letter-spacing:.005em;color:var(--mt-ink);font-weight:750}
+#group .mt-headline span{color:var(--mt-green);display:inline-block}
+#group .mt-point:last-child .mt-headline{font-size:clamp(20px,2.03vw,27px);text-wrap:balance}
+#group .mt-point:last-child .mt-headline span{display:inline}
+#group h3.nineSub{text-wrap:balance!important}
+#group .mt-explain{font-size:clamp(16px,1.22vw,17.5px);line-height:1.68;color:#2a4556;text-wrap:pretty}
+#group .mt-bound{font-size:15px;line-height:1.65;color:#4a6174;margin:11px 0 18px;text-wrap:pretty}
+#group .mt-bound b{color:var(--mt-green)}
+#group .mt-focus{color:var(--mt-ink);font-size:clamp(17px,1.4vw,20px);font-weight:650;text-wrap:pretty}
+#group .mt-flow{margin:17px 0 20px;list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--white);border-block:1px solid var(--mt-rule)}
+#group .mt-flow li{position:relative;padding:15px 20px;margin:0;min-width:0;line-height:1.54}
+#group .mt-flow li+li:before{position:absolute;left:-.62em;content:"→";font-size:20px;top:12px;color:var(--mt-green)}
+#group .mt-flow b,#group .mt-flow strong,#group .mt-flow span{display:block}
+#group .mt-flow b{color:var(--mt-green);font-size:16px}
+#group .mt-flow strong{font-size:clamp(17px,1.38vw,20px);margin:4px 0}
+#group .mt-flow span{font-size:16px;color:var(--muted)}
+#group .mt-flow li:last-child{background:#dfeee7}
+#group .mt-list{margin:15px 0 19px}
+#group .mt-list>div{display:grid;grid-template-columns:minmax(124px,17%) minmax(0,1fr);gap:10px 22px;padding:13px 0;border-top:1px solid var(--mt-rule)}
+#group .mt-list dt{color:var(--mt-green);font-weight:700}
+#group .mt-list dd{margin:0;text-wrap:pretty}
+#group .mt-conclusion{padding:12px 16px 13px;margin-top:15px;font-size:clamp(16px,1.22vw,18px);border-left:3px solid #378372;background:#fffefa;color:#243f4d;text-wrap:pretty}
+#group .mt-conclusion strong{color:var(--mt-green)}
+#group .mt-viz{margin:17px 0 14px;background:var(--white);border:1px solid #c8d8d7;padding:16px 22px 10px}
+#group .mt-viz figcaption{font-size:clamp(16px,1.24vw,18px);color:var(--mt-ink);font-weight:700}
+#group .mt-legend{display:flex;align-items:center;flex-wrap:wrap;gap:5px 22px;margin:8px 0 12px;font-size:15px;color:#3b586b}
+#group .mt-legend span{display:inline-flex;align-items:center;gap:7px}
+#group .mt-legend span:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #4b6580}
+#group .mt-legend span:last-child:before{background:#096659;border-color:#096659}
+#group .mt-data{display:grid;align-items:center;grid-template-columns:4.2em 1fr 9.2em 8.4em;gap:20px;padding:14px 0;border-top:1px solid #d4dfdb}
+#group .mt-data .mt-num{font-size:18px;color:var(--mt-ink);font-weight:600;text-align:right}
+#group .mt-data .mt-gain{text-align:right;color:var(--mt-green);font-weight:700}
+#group .mt-track{position:relative;background:repeating-linear-gradient(to right,#d6e2e3 0 1px,transparent 1px 25%);height:25px;border-right:1px solid #d6e2e3}
+#group .mt-track i{position:absolute;height:4px;top:calc(50% - 2px);background:#478f82;border-radius:3px;left:var(--start);right:calc(100% - var(--end))}
+#group .mt-track i:before,#group .mt-track i:after{content:"";position:absolute;height:12px;width:12px;box-sizing:border-box;top:50%;transform:translate(-50%,-50%);border:2px solid #4b6580;background:white;border-radius:50%}
+#group .mt-track i:after{background:#096659;border-color:#096659;left:100%;height:14px;width:14px}
+#group .mt-axis{grid-column:2;display:flex;justify-content:space-between;margin-inline:-10px;font-size:14px;color:#526979}
+#group .mt-data.mt-scale{padding:4px 0 2px;border:none}
+#group .mt-axis span{flex:0 0 auto;white-space:nowrap;line-height:1.35}
+@media screen and (max-width:1000px){
+ #group .mt-grid{grid-template-columns:1fr;padding:0}
+ #group .mt-point,#group .mt-point:first-child{display:grid;grid-template-columns:minmax(248px,35%) minmax(0,1fr);column-gap:20px;align-items:center;padding:13px 0;border:0}
+ #group .mt-point+.mt-point{border-top:1px solid var(--mt-rule)}
+ #group .mt-headline{grid-column:1;grid-row:2;margin:4px 0 0}
+ #group .mt-explain{grid-column:2;grid-row:1/3}
+ #group .mt-flow li{padding:13px 15px}
+}
+@media screen and (max-width:800px){
+ #group .mt-flow{display:block}
+ #group .mt-flow li{display:grid;grid-template-columns:1fr 1.05fr;column-gap:9px;padding:11px 14px}
+ #group .mt-flow li+li{border-top:1px solid #d0dfde}
+ #group .mt-flow li+li:before{display:none}
+ #group .mt-flow span{grid-column:1/-1}
+ #group .mt-flow strong{margin:0}
+ #group .mt-viz{padding:13px 14px 12px}
+ #group .mt-data{grid-template-columns:3.7em 1fr 1.3fr;gap:10px 5px}
+ #group .mt-track,#group .mt-axis{grid-column:1/-1;grid-row:2;margin-inline:13px}
+ #group .mt-axis{margin-inline:3px}
+ #group .mt-data .mt-num,#group .mt-data .mt-gain{font-size:16px;text-align:left}
+ #group .mt-data .mt-gain{text-align:right}
+}
+@media screen and (max-width:640px){
+ #group .mt-point,#group .mt-point:first-child{display:block;padding-block:14px}
+ #group .mt-headline,#group .mt-point:last-child .mt-headline{font-size:23px;margin:4px 0}
+ #group .mt-list>div{display:block}
+ #group .mt-list dt{margin-bottom:4px}
+ #group .mt-conclusion{padding:11px 12px}
+ #group .mt-flow li{display:block}
+ #group .mt-flow strong{margin:2px 0}
+ #group .mt-data{grid-template-columns:auto 1fr;gap:5px 10px}
+ #group .mt-data .mt-num{grid-column:1/-1;grid-row:2;font-size:18px}
+ #group .mt-data .mt-gain{grid-row:1;grid-column:2}
+ #group .mt-track{grid-row:3}
+ #group .mt-legend{gap:6px 13px}
+ #group .mt-viz{margin-inline:0}
+}
+@media print{
+ html body main #fit #group.workcase{break-before:auto;break-inside:avoid;margin:12pt 0}
+ html body main #fit #group details.vFold:not([open]){display:none!important}
+ #fit #group .mt-headline{font-size:15pt}
+ #fit #group .mt-point{padding-inline:8pt}
+ #fit #group .mt-point h4,#fit #group .mt-bound,#fit #group .mt-explain,#fit #group .mt-intro{font-size:11pt}
+ #group .mt-viz,#group .mt-list>div,#group .mt-flow{break-inside:avoid}
+}
+</style>
 <style id="case-value-styles">
 #market .field-story .case-top .value-call{background:#e5f3ed;border-left:4px solid var(--accent);padding:10px 15px;margin:10px 0 4px;color:#15394a;font-size:clamp(17px,1.58cqi,19px);line-height:1.58;letter-spacing:0;text-wrap:balance}
 #market .field-story #education .case-top .value-call{background:#e8f0fa}
@@ -785,18 +880,57 @@ html body main #product .flow12{margin-bottom:22px}
 <div class="eyebrow"><em>02</em> 匹配经历与作品 <a href="#works" class="nexttopic">两件 AI 作品 ↓</a><a href="#market" class="nexttopic">进入千问业务 ↓</a></div>
 <h2>我怎样把一线问题变成可复用的工具？</h2>
 <p class="lead">我有 7 年以上互联网运营经验，做过社区电商、在线教育和零售。我在美团优选推动团长使用群接龙。两件个人 AI 作品分别展示如何根据证据调整分析、怎样把重复工作做成可复用流程。</p><div id="group" class="workcase">
-<h3 class="nineSub">美团优选群接龙 · 团长愿意发起，群成员就会买吗？</h3>
-<p class="lead">我负责群接龙的运营迭代和推广。前两期活动表现低于预期，我把选品是否合适、团长是否愿意用、用户是否购买分开复盘。</p>
-<div class="route">
-<div class="step"><div class="q">工具效果</div><h3>什么商品值得推？</h3><p>走访团长、研究竞品，再把群内反馈与日常数据对照，给算法团队提供补贴和选品调整的依据。</p></div>
-<div class="step"><div class="q">工具采用</div><h3>谁愿意试一次？</h3><p>我设计区域激励赛，联合 BD 和产品内触点推广。潮州 8 月 15 日至 16 日，单日参与渗透率从 <b>1.6% 到 6.8%</b>。</p></div>
-<div class="step"><div class="q">业务价值</div><h3>如何判断选品效果？</h3><p>平峰期我建议先看算法选品带来的购买人数，大促期再看人工低价选品的销售贡献。两种策略分别验证。</p></div></div>
-<p class="foot">渗透率按当日参与接龙团长数除以应接龙团长数计算。两日对比能说明短期参与变化，活动后的持续使用和净增仍需另验。</p>
+<h3 class="nineSub">美团优选群接龙 · 团长分享一次，能带来多少人购买？</h3>
+<p class="mt-intro">2023 年，我负责群接龙的迭代和推广。团长在微信群里推荐低价商品，前两期活动表现低于预期，我分三步找原因。</p>
+<div class="mt-grid" role="list" aria-label="群接龙项目的三个业务问题">
+<div class="mt-point" role="listitem"><h4><i>01</i> 工具效果 · 接龙效率</h4><p class="mt-headline">约 2% <span>→ 8%–10%</span></p><p class="mt-explain">我走访团长，把群内反馈与每天接龙成功、失败的数据对照，为算法团队调整选品和补贴提供依据。</p></div>
+<div class="mt-point" role="listitem"><h4><i>02</i> 工具采用 · 潮州单日渗透率</h4><p class="mt-headline">1.6% <span>→ 6.8%</span></p><p class="mt-explain">我设计三地团长激励赛，联动一线 BD 和产品内入口推广。8 月 15 日至 16 日，潮州提高了 5.2 个百分点。</p></div>
+<div class="mt-point" role="listitem"><h4><i>03</i> 业务价值 · 选品策略</h4><p class="mt-headline">平峰看人数，<span>大促看销售额</span></p><p class="mt-explain">我复盘商品表现和团长画像，建议平峰期靠算法选品吸引更多买家，大促期人工精选低价商品拉动销售额。</p></div>
 </div>
-<div class="projectbar">
-<a href="#group"><small>业务实践</small><strong>美团优选 · 群接龙</strong><span class="nineDesc">走访团长、推动工具使用，区分短期参与和购买增量。</span><span>回看项目判断 ↑</span></a>
-<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener"><small>模拟业务 · 受控分析原型</small><strong>增长分析 Copilot</strong><span class="nineDesc">按新证据选择分析路径，保留可核验的判断依据。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="co">离线报告</button></div></div>
-<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener"><small>合成零售数据 · 已发布的工作流</small><strong>Excel 分析与 PPT Skill</strong><span class="nineDesc">把分析与交付做成可复用流程。下载超过 3000 次，使用人数另计。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="xl">离线报告</button></div></div></div>
+<p class="mt-bound"><b>结果口径</b>　接龙效率取自工具迭代期的项目记录，具体计算方式和统计周期待核。三地渗透率反映两天的参与变化，活动后的留存和净增购买还需单独验证。</p>
+<details id="group-flow" class="vFold"><summary>业务与工具迭代 · 从一次分享中，怎样找到问题？</summary><div class="vBody">
+<p class="mt-focus">团推团队最关心的是分享次均 DTU，也就是团长每分享一次，能带来多少位购买用户。</p>
+<p class="mt-intro">美团优选的顾客线上下单，次日到团点自提。团长既要分拣、交付商品，也要在自己的微信群里推品。群接龙让团长可以用更低的商品价格吸引群成员参与。</p>
+<ol class="mt-flow" aria-label="从团长分享到购买的四个观察指标">
+<li><b>01　团长分享</b><strong>分享次数</strong><span>团长实际发了多少次？</span></li>
+<li><b>02　群成员访问</b><strong>分享次均 UV</strong><span>平均每次有多少人点进来？</span></li>
+<li><b>03　访问后购买</b><strong>分享访购率</strong><span>访问的人里有多大比例购买？</span></li>
+<li><b>04　每次分享的产出</b><strong>分享次均 DTU</strong><span>平均每次带来多少位买家？</span></li>
+</ol>
+<dl class="mt-list">
+<div><dt>接手时的难题</dt><dd>2023 年 3 月 22 日接手时，前两期人工运营活动的渗透率和爆发系数都低于预期。我先梳理接龙机制和观测指标，区分团长是否发起、发起后能否成功，以及群成员有没有购买。</dd></div>
+<div><dt>我的调研与分析</dt><dd>我跟一线 BD 走访团长，了解他们怎么决定推什么商品，收集群里反馈的使用问题。同时研究竞品玩法，每天对照成功与失败的接龙记录，梳理选品和价格上值得核查的差异。</dd></div>
+<div><dt>与算法团队协作</dt><dd>在群接龙 2.0、3.0 迭代中，我把一线问题和数据整理成选品、补贴建议，供算法团队调整模型。迭代期间记录的接龙效率从约 2% 提升到 8%–10%，这是多方协作的结果。</dd></div>
+</dl>
+<p class="mt-conclusion"><strong>怎样决定下一步</strong>　如果分享次数上升，每次分享带来的购买人数却没变，我会分开看点击和访购。点进来的人少，先查商品吸引力。访问增加、购买没跟上，再查价格和参与过程。</p>
+</div></details>
+<details id="group-cities" class="vFold"><summary>区域激励赛 · 潮州、揭阳、梅州的团长参与有何变化？</summary><div class="vBody">
+<p class="mt-focus">三地单日接龙渗透率均有提高，增幅在 4.1 到 5.2 个百分点之间。</p>
+<p class="mt-intro">我负责设计和推进团长激励赛。一线 BD 直接触达团长，星链和产品弹窗提供线上活动入口。我按地区核对每天应参与的团长中，有多少人实际参与了接龙。</p>
+<figure class="mt-viz">
+<figcaption>单日接龙渗透率 ＝ 当日参与接龙的团长数 ÷ 当日应接龙的团长数</figcaption>
+<div class="mt-legend"><span>2023 年 8 月 15 日</span><span>8 月 16 日</span></div>
+<div class="mt-data"><strong>潮州</strong><div class="mt-track" aria-hidden="true" style="--start:20%;--end:85%"><i></i></div><span class="mt-num">1.6% → 6.8%</span><span class="mt-gain">+5.2 个百分点</span></div>
+<div class="mt-data"><strong>揭阳</strong><div class="mt-track" aria-hidden="true" style="--start:17.5%;--end:68.75%"><i></i></div><span class="mt-num">1.4% → 5.5%</span><span class="mt-gain">+4.1 个百分点</span></div>
+<div class="mt-data"><strong>梅州</strong><div class="mt-track" aria-hidden="true" style="--start:25%;--end:88.75%"><i></i></div><span class="mt-num">2.0% → 7.1%</span><span class="mt-gain">+5.1 个百分点</span></div>
+<div class="mt-data mt-scale" aria-hidden="true"><div class="mt-axis"><span>0%</span><span>2%</span><span>4%</span><span>6%</span><span>8%</span></div></div>
+</figure>
+<p class="mt-conclusion"><strong>这两天能看出什么</strong>　三个地区的参与比例都提高了。要判断激励结束后能否持续，我会继续跟踪同一批团长，看下次有合适的商品时，他们还会不会主动发起。</p>
+</div></details>
+<details id="group-selection" class="vFold"><summary>选品复盘 · 为什么平峰期和大促期要用不同的选品策略？</summary><div class="vBody">
+<p class="mt-focus">同一款工具可能带来更多买家，也可能让每位买家买得更多。先明确当期最想改善的结果，才能比较两种选品方式。</p>
+<dl class="mt-list">
+<div><dt>看商品</dt><dd>把算法选品和人工选品的商品明细分开看，结合品类、价格和补贴，比较哪些商品能让群成员愿意参与、下单。</dd></div>
+<div><dt>看整体效果</dt><dd>沿着分享、访问、购买看各环节表现，再分别看购买用户数和销售额。这样才能判断访问增加后，实际购买有没有跟上。</dd></div>
+<div><dt>看团长画像</dt><dd>复盘参与接龙的团长有哪些特征，用来判断哪些团长适合优先推广，以及哪些结果还需要换一批团长验证。</dd></div>
+</dl>
+<div class="nineLines">
+<div><b>平峰期 · 算法选品</b><span>日常经营需要持续找到合适的商品。我建议优先看能否带动更多用户购买，用购买人数（DTU）判断选品效果。</span></div>
+<div><b>大促期 · 人工选品</b><span>大促期间，我建议人工挑选价格有吸引力的商品，对照销售额与补贴投入，再判断是否扩大推广。</span></div>
+</div>
+<p class="mt-conclusion"><strong>复盘之后</strong>　我据此提出产品优化、补贴调整和扩大推广的建议。若要评估新增贡献，还需要在可比条件下拆开选品、补贴和活动本身各自的影响。</p>
+</div></details>
+</div>
 <details id="transfer" class="vFold"><summary>把群接龙的经验用到千问办公，哪些环节需要重新验证？</summary><div class="vBody">
 <table class="evidence shift" aria-label="群接龙与千问办公行业应用的七个环节"><thead><tr><th scope="col">业务环节</th><th scope="col">群接龙 · 实际经历</th><th scope="col">千问办公 · 我的设想</th></tr></thead><tbody>
 <tr><th scope="row">目标用户</th><td data-k="群接龙">团长向群成员推荐商品</td><td data-k="千问办公">店主和运营备货上新，教师和教务安排讲评与跟进</td></tr>
@@ -807,6 +941,10 @@ html body main #product .flow12{margin-bottom:22px}
 <tr><th scope="row">首次采用</th><td data-k="群接龙">分开发起参与和接龙成功</td><td data-k="千问办公">运营采用素材上架，教师采纳建议并实际讲评</td></tr>
 <tr><th scope="row">长期价值</th><td data-k="群接龙">看后续使用与购买贡献，活动后留存尚未验证</td><td data-k="千问办公">下一批任务能否独立完成，伙伴能否教会另一家店或另一个备课组</td></tr>
 </tbody></table></div></details>
+<div class="projectbar">
+<a href="#group"><small>业务实践</small><strong>美团优选 · 群接龙</strong><span class="nineDesc">走访团长、推动工具使用，区分短期参与和购买增量。</span><span>回看项目判断 ↑</span></a>
+<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener"><small>模拟业务 · 受控分析原型</small><strong>增长分析 Copilot</strong><span class="nineDesc">按新证据选择分析路径，保留可核验的判断依据。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/copilot.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="co">离线报告</button></div></div>
+<div class="webEntry"><a class="webMain" href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener"><small>合成零售数据 · 已发布的工作流</small><strong>Excel 分析与 PPT Skill</strong><span class="nineDesc">把分析与交付做成可复用流程。下载超过 3000 次，使用人数另计。</span></a><div class="webWays"><a href="https://majichuan.github.io/works/excel.html" target="_blank" rel="noopener">查看作品页 ↗</a><button type="button" data-show="xl">离线报告</button></div></div></div>
 <details id="works" class="vFold"><summary>两件 AI 作品 · 分析过程、交付样例与离线报告</summary><div class="vBody"><h2>哪些判断交给 Agent，哪些方法做成 Skill？</h2>
 <p class="lead"><strong>分析路径会随证据变化，交给 Agent 判断下一步。重复且规则清楚的交付，做成 Skill。</strong>两者都要让业务人员能回查依据、确认关键决策。</p><div class="pair portfolio">
 <article><small>01　受控分析 Agent 原型</small><h3>激活率下降，下一步查什么？</h3><p>我设计了问题澄清、指标口径、分析范围和结果验收，借助 AI 实现。渠道构成解释不了下降，就继续查设备、版本和漏斗，再用同版本随机分组核验新增必填步骤的影响。</p><p><b>一次模拟业务实跑</b>　5 类工具、19 条受控查询。业务人员确认分析范围和最终改动，原型尚未验证客户部署效果。</p>
